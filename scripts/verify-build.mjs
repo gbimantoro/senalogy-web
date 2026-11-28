@@ -62,11 +62,19 @@ assert.ok(samplePost.includes('"@type":"BlogPosting"'), 'Blog article must conta
 assert.ok(samplePost.includes('"@type":"BreadcrumbList"'), 'Blog article must contain BreadcrumbList JSON-LD');
 assert.ok(samplePost.includes('wa.me/6287888871011'), 'Blog article must contain WhatsApp CTA');
 
-// 7. Verify JSON-LD parses cleanly on homepage
+// 7. Verify cropped Senalogy logo, VISTA Mobile showcase images, software meta & relative internal links
+assert.ok(home.includes('data-type="software"'), 'Homepage must declare data-type="software"');
+assert.ok(home.includes('/images/senalogy-logo.png'), 'Homepage must use cropped /images/senalogy-logo.png');
+assert.ok(home.includes('/images/vista-mobile-gestures.webp'), 'Homepage must include VISTA Mobile gestures screenshot');
+assert.ok(home.includes('/images/vista-mobile-tools.webp'), 'Homepage must include VISTA Mobile tools screenshot');
+assert.ok(home.includes('/images/vista-mobile-report.webp'), 'Homepage must include VISTA Mobile report screenshot');
+assert.ok(!/<a\s[^>]*href="https:\/\/www\.senalogy\.com\//.test(home), 'Internal <a> links on homepage must be relative');
+
+// 8. Verify JSON-LD parses cleanly on homepage
 const jsonLdMatches = [...home.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
 assert.ok(jsonLdMatches.length >= 2, 'Homepage should have Organization/WebSite + FAQPage JSON-LD');
 for (const m of jsonLdMatches) {
   JSON.parse(m[1]);
 }
 
-console.log(`PASS: All SEO, GEO, AIO, WhatsApp pricing, Google Calendar, and ${blogDirs.length} blog build checks succeeded.`);
+console.log(`PASS: All SEO, GEO, AIO, WhatsApp pricing, Google Calendar, VISTA Mobile, relative-link, and ${blogDirs.length} blog build checks succeeded.`);

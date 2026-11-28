@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import ClinicalSimulator from '@/components/islands/ClinicalSimulator';
+import VistaMobileShowcase from '@/components/islands/VistaMobileShowcase';
 import WhatsAppCtaBlock from '@/components/WhatsAppCtaBlock.astro';
 import { CORE_PRODUCTS, ECOSYSTEM_MODULES, SITE } from '@/data/site';
 import { buildWhatsAppUrl } from '@/utils/whatsapp';
@@ -59,17 +60,17 @@ const faqSchema = {
   extraSchema={faqSchema}
 >
   <!-- Split-screen clinical hero -->
-  <section class="border-b border-slate-200/80 bg-white">
+  <section data-enter class="border-b border-slate-200/80 bg-white">
     <div class="mx-auto grid max-w-7xl items-center gap-10 px-4 py-12 sm:px-6 lg:grid-cols-12 lg:py-20 lg:px-8">
       <div class="lg:col-span-6">
-        <p class="inline-flex items-center gap-2 rounded-full border border-teal-200 bg-teal-50 px-3 py-1 font-mono text-xs font-semibold text-teal-800">
-          DICOM 3.0 · HL7 v2 / FHIR R4 · SATUSEHAT READY
+        <p class="inline-flex items-center gap-2 rounded-full border border-cyan-200 bg-cyan-50 px-3 py-1 font-mono text-xs font-semibold text-cyan-800">
+          DICOM 3.0 · MOBILE VIEWER · SATUSEHAT READY
         </p>
         <h1 class="mt-5 font-display text-3xl font-extrabold leading-tight text-slate-950 sm:text-5xl">
           Platform Radiologi Digital untuk Rumah Sakit dan Klinik di Indonesia
         </h1>
         <p class="mt-5 text-base leading-relaxed text-slate-600 sm:text-lg">
-          Senalogy adalah penyedia platform radiologi digital di Indonesia yang menghubungkan PACS cloud dan lokal (VISTA), RIS (APEX), integrasi modalitas & SATUSEHAT (AXON), teleradiologi, serta AI klinis dalam satu alur kerja terpadu.
+          Senalogy adalah penyedia platform radiologi digital di Indonesia yang menghubungkan PACS cloud, lokal &amp; mobile viewer (VISTA), RIS (APEX), integrasi modalitas &amp; SATUSEHAT (AXON), teleradiologi, serta AI klinis dalam satu alur kerja terpadu.
         </p>
 
         <div class="mt-8 flex flex-wrap items-center gap-3">
@@ -84,9 +85,7 @@ const faqSchema = {
             Diskusi PACS via WhatsApp
           </a>
           <a
-            href={SITE.calendarUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+            href="/demo/"
             class="clinical-btn-primary"
           >
             Jadwalkan Demo 30 Menit
@@ -98,22 +97,43 @@ const faqSchema = {
 
         <dl class="mt-10 grid grid-cols-3 gap-4 border-t border-slate-200 pt-6">
           <div>
-            <dt class="font-mono text-[11px] uppercase tracking-wider text-slate-500">Viewer Web</dt>
+            <dt class="font-mono text-[11px] uppercase tracking-wider text-slate-500">Web &amp; Mobile</dt>
             <dd class="mt-1 font-display text-sm font-bold text-slate-900">Tanpa Instalasi</dd>
           </div>
           <div>
             <dt class="font-mono text-[11px] uppercase tracking-wider text-slate-500">Deployment</dt>
-            <dd class="mt-1 font-display text-sm font-bold text-slate-900">Cloud & Lokal</dd>
+            <dd class="mt-1 font-display text-sm font-bold text-slate-900">Cloud &amp; Lokal</dd>
           </div>
           <div>
             <dt class="font-mono text-[11px] uppercase tracking-wider text-slate-500">Standar</dt>
-            <dd class="mt-1 font-display text-sm font-bold text-slate-900">DICOM & FHIR</dd>
+            <dd class="mt-1 font-display text-sm font-bold text-slate-900">DICOM &amp; FHIR</dd>
           </div>
         </dl>
       </div>
 
       <div class="lg:col-span-6">
         <ClinicalSimulator client:visible lang="id" />
+      </div>
+    </div>
+  </section>
+
+  <!-- NEW HIGHLIGHT: VISTA Mobile DICOM Viewer & Instant Template Reporting -->
+  <section id="vista-mobile" class="border-b border-slate-800 bg-clinical-dark py-16 text-white sm:py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <p class="font-mono text-xs font-semibold uppercase tracking-wider text-cyan-400">
+          Fitur Unggulan · VISTA Mobile DICOM Viewer
+        </p>
+        <h2 class="mt-2 font-display text-2xl font-extrabold text-white sm:text-4xl">
+          Tinjau Citra DICOM &amp; Buat Laporan Ekspertise Langsung dari Smartphone
+        </h2>
+        <p class="mt-3 text-base leading-relaxed text-slate-300">
+          Dokter spesialis radiologi dapat membuka studi DICOM, membandingkan Prior Studies, memakai alat klinis (W/L, Measure, CTR, MPR, Cine), hingga menulis dan mengirim laporan ekspertise dengan pilihan template langsung dari ponsel.
+        </p>
+      </div>
+
+      <div class="mt-10">
+        <VistaMobileShowcase client:visible lang="id" />
       </div>
     </div>
   </section>

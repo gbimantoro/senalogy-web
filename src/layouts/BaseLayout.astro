@@ -44,7 +44,7 @@ const orgAndWebsiteSchema = {
       name: SITE.name,
       legalName: SITE.legalName,
       url: `${SITE.url}/`,
-      logo: `${SITE.url}/favicon.svg`,
+      logo: `${SITE.url}/images/senalogy-logo.png`,
       description:
         'Platform radiologi digital untuk rumah sakit dan klinik di Indonesia: PACS cloud dan lokal, RIS, integrasi modalitas & SATUSEHAT, teleradiologi, serta AI klinis.',
       email: SITE.email,
@@ -89,10 +89,12 @@ const orgAndWebsiteSchema = {
 ---
 
 <!doctype html>
-<html lang={lang === 'en' ? 'en' : 'id-ID'}>
+<html lang={lang === 'en' ? 'en' : 'id-ID'} data-type="software">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="page-type" content="software" />
+    <meta name="site-kind" content="software" />
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />

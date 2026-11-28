@@ -1,26 +1,28 @@
 ---
 import SolutionLayout from '@/layouts/SolutionLayout.astro';
+import VistaMobileShowcase from '@/components/islands/VistaMobileShowcase';
 ---
 
 <SolutionLayout
-  title="PACS Cloud Indonesia untuk RS & Klinik — VISTA | Senalogy"
-  description="VISTA adalah PACS cloud berbasis web dengan viewer DICOM 3.0 tanpa instalasi. Tanpa beli server fisik, skema paket berbasis volume studi. Diskusi via WhatsApp."
+  title="PACS Cloud & Mobile DICOM Viewer untuk RS & Klinik — VISTA | Senalogy"
+  description="VISTA adalah PACS cloud berbasis web dan Mobile DICOM Viewer tanpa instalasi: tinjau studi DICOM di smartphone dan buat laporan ekspertise dengan template langsung."
   canonicalPath="/solusi/cloud-pacs/"
   code="VISTA"
-  h1="PACS Cloud untuk Rumah Sakit dan Klinik di Indonesia (VISTA)"
-  shortAnswer="VISTA adalah PACS cloud dengan viewer DICOM 3.0 berbasis peramban tanpa instalasi, dijalankan pada node cloud privat dengan failover berlapis agar dokter dapat meninjau studi radiologi dari lokasi mana pun secara aman."
+  h1="PACS Cloud & Mobile DICOM Viewer untuk RS dan Klinik (VISTA)"
+  shortAnswer="VISTA adalah PACS cloud dengan viewer DICOM 3.0 berbasis web dan Mobile DICOM Viewer tanpa instalasi, memungkinkan dokter meninjau citra, mengakses Prior Studies, memakai alat klinis (W/L, Measure, CTR, MPR), serta menulis laporan ekspertise dengan template langsung dari smartphone."
   appCategory="HealthApplication"
-  appSubCategory="Cloud PACS (Picture Archiving and Communication System)"
+  appSubCategory="Cloud PACS & Mobile DICOM Viewer"
   problemsSolved={[
     'Ketergantungan pada film cetak dan CD yang mahal, lambat, dan rawan hilang.',
+    'Dokter spesialis radiologi kesulitan meninjau studi cito dan menerbitkan ekspertise cepat saat berada di luar ruang baca.',
     'Investasi awal server on-premise yang tinggi serta beban perawatan perangkat keras oleh tim IT.',
     'Arsip citra radiologi terpisah-pisah antar cabang atau sulit diakses dokter perujuk.',
   ]}
   features={[
-    'Viewer DICOM 3.0 berbasis web (zero-footprint) tanpa instalasi aplikasi klien.',
-    'Pengaturan window/level, pengukuran klinis, dan navigasi seri studi yang responsif.',
-    'Arsip studi terkelola dengan redundansi dan konsolidasi multi-lokasi (tingkat Platinum).',
-    'Berbagi hasil digital aman ke pasien dan dokter perujuk melalui modul PAVI / VISU.',
+    'VISTA Mobile DICOM Viewer: baca citra di smartphone dengan gestur sentuh (swipe, pinch zoom, 2-finger pan, W/L) dan tombol Prior Studies.',
+    'Pelaporan Ekspertise Mobile: panel Expertise langsung di bawah citra lengkap dengan pilihan Template terstruktur dan tombol Submit.',
+    'Alat diagnostik lengkap: Zoom, Pan, W/L, Measure, Invert, Rotate, Flip H/V, Cine, Marker, CTR, MPR, Brightness & Contrast.',
+    'Arsip studi terkelola dengan redundansi dan konsolidasi multi-lokasi (tingkat Platinum) serta portal pasien PAVI / VISU.',
   ]}
   integrations={[
     'Menerima citra dari modalitas berstandar DICOM (CR, DR, CT, MRI, USG, Mamografi).',
@@ -34,12 +36,27 @@ import SolutionLayout from '@/layouts/SolutionLayout.astro';
   ]}
   faqs={[
     {
-      q: 'Apakah dokter perlu menginstal software khusus untuk membuka gambar di VISTA?',
-      a: 'Tidak. VISTA menggunakan viewer DICOM berbasis peramban web (zero-footprint) sehingga dokter dapat meninjau citra dari komputer atau workstation dengan akses yang sah.',
+      q: 'Apakah dokter dapat membaca citra DICOM dan membuat laporan langsung dari smartphone?',
+      a: 'Ya. VISTA Mobile DICOM Viewer berjalan langsung di peramban smartphone tanpa instalasi aplikasi. Dokter dapat mengatur W/L, Measure, CTR, MPR, membuka Prior Studies, lalu membuka panel Expertise untuk memilih template laporan dan klik Submit.',
     },
     {
       q: 'Berapa biaya langganan VISTA PACS Cloud?',
       a: 'Biaya VISTA PACS Cloud menggunakan skema paket berbasis volume studi bulanan. Hubungi tim Senalogy melalui WhatsApp dengan jenis faskes dan estimasi studi per bulan untuk menerima penawaran.',
     },
   ]}
-/>
+>
+  <section class="mt-12 rounded-2xl border border-slate-800 bg-clinical-dark p-6 text-white sm:p-8">
+    <p class="font-mono text-xs font-semibold uppercase tracking-wider text-cyan-400">
+      Showcase Produk · VISTA Mobile DICOM Viewer
+    </p>
+    <h2 class="mt-2 font-display text-2xl font-bold text-white">
+      Studi Citra &amp; Pelaporan Ekspertise Terstruktur di Smartphone
+    </h2>
+    <p class="mt-2 max-w-2xl text-sm leading-relaxed text-slate-300">
+      Klik tiap tahap di bawah untuk melihat tampilan asli VISTA Mobile DICOM Viewer mulai dari gestur sentuh, perangkat diagnostik lengkap, hingga penulisan laporan dengan pilihan template.
+    </p>
+    <div class="mt-8">
+      <VistaMobileShowcase client:visible lang="id" />
+    </div>
+  </section>
+</SolutionLayout>

@@ -9,12 +9,14 @@ export default {
         clinical: {
           canvas: '#F8FAFC',
           surface: '#FFFFFF',
-          ink: '#0F172A',
+          ink: '#0A1633',
           muted: '#475569',
-          dark: '#0B1120',
-          teal: '#0D9488',
-          'teal-hover': '#0F766E',
+          dark: '#020617',
+          // Aligned to www.senalogy.com & Senalogy_logo2.png brand cyan/blue
+          teal: '#0891B2',
+          'teal-hover': '#0E7490',
           cyan: '#06B6D4',
+          blue: '#2563EB',
         },
       },
       fontFamily: {
