@@ -4,28 +4,28 @@ import WhatsAppCtaBlock from '@/components/WhatsAppCtaBlock.astro';
 
 const solutions = [
   {
-    code: 'VISTA Cloud PACS',
+    code: 'VNA & VISTA Cloud PACS',
     href: '/solusi/cloud-pacs/',
-    title: 'PACS Cloud & Web Viewer DICOM',
-    desc: 'Arsip dan viewer DICOM 3.0 berbasis web tanpa instalasi di atas node cloud privat dengan failover berlapis.',
+    title: 'Vendor Neutral Archive (VNA) & Cloud PACS',
+    desc: 'Solusi utama menyatukan modalitas multi-merek dalam satu VNA terintegrasi dengan Web & Mobile DICOM Viewer tanpa instalasi.',
   },
   {
-    code: 'Sovereign Local PACS',
+    code: 'On-Premise & Hybrid PACS',
     href: '/solusi/on-premise-pacs/',
-    title: 'PACS On-Premise / Lokal Rumah Sakit',
-    desc: 'Implementasi server lokal berkecepatan tinggi di jaringan internal RS untuk kontrol penuh dan kedaulatan data.',
+    title: 'On-Premise, Hybrid PACS & 3D Workstation',
+    desc: 'Server lokal berkecepatan tinggi di jaringan RS, opsi Hybrid (Cloud + On-Premise), serta Workstation 3D Advanced Visualization (segmentasi, kardiologi & pembuluh darah).',
   },
   {
-    code: 'APEX RIS',
+    code: 'Senalogy RIS · APEX',
     href: '/solusi/ris/',
     title: 'Radiology Information System (RIS)',
     desc: 'Pendaftaran, Modality Worklist (DICOM MWL), pelaporan ekspertise terstruktur, dan pemantauan turnaround time.',
   },
   {
-    code: 'AXON Bridge',
+    code: 'SATUSEHAT · AXON',
     href: '/solusi/integrasi-satusehat-simrs/',
     title: 'Integrasi Modalitas, SIMRS & SATUSEHAT',
-    desc: 'Jembatan DICOM 3.0 dan HL7 v2/FHIR R4 untuk menyinkronkan modalitas, PACS, SIMRS, dan kesiapan SATUSEHAT.',
+    desc: 'Jembatan DICOM 3.0 dan HL7 v2/FHIR R4 untuk menyinkronkan modalitas multi-merek, VNA/PACS, SIMRS, dan kesiapan SATUSEHAT.',
   },
   {
     code: 'Teleradiologi',
@@ -37,34 +37,34 @@ const solutions = [
     code: 'SENAVISION AI',
     href: '/solusi/ai-clinical/',
     title: 'AI Clinical Diagnostics & Triage',
-    desc: 'Dukungan triase dan analisis citra klinis terprogram yang terhubung langsung ke alur kerja viewer PACS.',
+    desc: 'Dukungan triase dan analisis citra klinis terprogram yang terhubung langsung ke alur kerja Senalogy PACS RIS.',
   },
 ];
 ---
 
 <BaseLayout
-  title="Solusi Radiologi Digital: PACS, RIS, SATUSEHAT & AI — Senalogy"
-  description="Jelajahi 6 solusi radiologi digital Senalogy: VISTA Cloud PACS, Sovereign Local PACS, APEX RIS, AXON SATUSEHAT/SIMRS, Teleradiologi, dan SENAVISION AI."
+  title="Solusi Senalogy PACS RIS: VNA, Cloud, On-Premise, Hybrid & SATUSEHAT"
+  description="Jelajahi solusi Senalogy PACS RIS: Vendor Neutral Archive (VNA), VISTA Cloud & Mobile PACS, On-Premise & Hybrid PACS, 3D Visualization Workstation, RIS, dan integrasi SATUSEHAT."
   canonicalPath="/solusi/"
 >
   <section class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
     <div class="max-w-3xl">
       <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">
-        Ekosistem Radiologi Digital
+        Ekosistem Senalogy PACS RIS
       </p>
       <h1 class="mt-2 font-display text-3xl font-extrabold text-slate-950 sm:text-4xl">
-        Solusi PACS, RIS, dan Integrasi SATUSEHAT untuk Faskes Indonesia
+        Vendor Neutral Archive (VNA), PACS RIS, dan Integrasi SATUSEHAT
       </h1>
       <p class="mt-4 text-base leading-relaxed text-slate-600">
-        Setiap modul Senalogy dapat diterapkan secara bertahap sesuai kebutuhan rumah sakit, klinik, atau pusat diagnostik Anda — mulai dari PACS cloud tanpa server hingga integrasi penuh ke SIMRS dan SATUSEHAT.
+        Dimulai dari Vendor Neutral Archive (VNA) untuk menyatukan modalitas multi-merek hingga Cloud, On-Premise, dan Hybrid PACS, Web &amp; Mobile DICOM Viewer, Workstation 3D Advanced Visualization, serta integrasi penuh ke SIMRS dan SATUSEHAT.
       </p>
     </div>
 
     <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
       {solutions.map((s) => (
-        <a href={s.href} class="clinical-card group flex flex-col justify-between p-6 transition hover:border-clinical-teal">
+        <a href={s.href} class="clinical-card group flex flex-col justify-between p-6">
           <div>
-            <span class="inline-block rounded bg-slate-900 px-2.5 py-1 font-mono text-xs font-semibold text-teal-400">
+            <span class="inline-block rounded bg-slate-900 px-2.5 py-1 font-mono text-xs font-semibold text-cyan-400">
               {s.code}
             </span>
             <h2 class="mt-4 font-display text-xl font-bold text-slate-950 group-hover:text-clinical-teal">

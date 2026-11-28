@@ -3,36 +3,36 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import ClinicalSimulator from '@/components/islands/ClinicalSimulator';
 import VistaMobileShowcase from '@/components/islands/VistaMobileShowcase';
 import WhatsAppCtaBlock from '@/components/WhatsAppCtaBlock.astro';
-import { CORE_PRODUCTS, ECOSYSTEM_MODULES, SITE } from '@/data/site';
+import { CORE_PRODUCTS, ECOSYSTEM_MODULES } from '@/data/site';
 import { buildWhatsAppUrl } from '@/utils/whatsapp';
 
 const heroWaUrl = buildWhatsAppUrl({ page: 'home', pos: 'hero' });
 const pricingWaUrl = buildWhatsAppUrl({
   page: 'home',
   pos: 'pricing-callout',
-  message: 'Halo Senalogy, saya ingin mengetahui penawaran harga PACS & RIS untuk fasilitas kesehatan kami.',
+  message: 'Halo Senalogy, saya ingin mengetahui penawaran harga Senalogy PACS RIS (VNA, Cloud, On-Premise, atau Hybrid) untuk fasilitas kesehatan kami.',
 });
 
 const faqs = [
   {
-    q: 'Apa itu PACS dan apa fungsinya untuk rumah sakit atau klinik?',
-    a: 'PACS (Picture Archiving and Communication System) adalah sistem untuk menyimpan, mengirim, dan menampilkan citra radiologi (DICOM) secara digital sehingga rumah sakit dan klinik tidak lagi bergantung pada film cetak atau CD.',
+    q: 'Mengapa Vendor Neutral Archive (VNA) penting untuk rumah sakit dengan modalitas multi-merek?',
+    a: 'Vendor Neutral Archive (VNA) menyatukan seluruh citra radiologi dari berbagai merek modalitas (CT, MRI, CR/DR, USG, Cath Lab) ke dalam satu arsip berstandar DICOM yang netral. Rumah sakit tidak terkunci pada format proprietary satu vendor dan mudah terintegrasi dengan web viewer, RIS, maupun SATUSEHAT.',
   },
   {
-    q: 'Apa perbedaan PACS cloud dan PACS on-premise (sovereign local)?',
-    a: 'PACS cloud dijalankan pada node cloud privat terkelola tanpa perlu membeli dan merawat server fisik sendiri, sedangkan PACS on-premise (sovereign local) ditempatkan pada infrastruktur lokal rumah sakit untuk kontrol jaringan internal penuh.',
+    q: 'Apa perbedaan PACS Cloud, On-Premise, dan Hybrid di Senalogy?',
+    a: 'PACS Cloud berjalan pada node cloud privat terkelola tanpa beli server fisik; PACS On-Premise ditempatkan di server internal rumah sakit untuk akses LAN penuh; sedangkan Hybrid menggabungkan kecepatan server lokal dengan replikasi cloud untuk backup dan teleradiologi.',
   },
   {
-    q: 'Apakah PACS Senalogy dapat menerima citra dari semua merek modalitas?',
-    a: 'Selama modalitas radiologi (CR, DR, CT-Scan, MRI, USG, atau mamografi) mendukung standar DICOM, citra dapat dikirim ke VISTA PACS melalui AXON Modality Linker. Tim kami akan memverifikasi daftar modalitas fasilitas Anda pada sesi demo.',
+    q: 'Apakah Advanced Visualization 3D Senalogy berjalan di web viewer atau workstation khusus?',
+    a: 'Advanced Visualization 3D Senalogy (GRANDE) adalah aplikasi berbasis workstation khusus (bukan web viewer) yang dirancang untuk rekonstruksi 3D berat seperti segmentasi lanjutan, analisis kardiologi, serta rekonstruksi pembuluh darah (vaskular).',
   },
   {
     q: 'Bagaimana integrasi radiologi ke SIMRS dan SATUSEHAT dilakukan?',
-    a: 'AXON menghubungkan modalitas, PACS, dan SIMRS menggunakan standar DICOM 3.0 serta HL7 v2 dan FHIR R4 agar data pemeriksaan radiologi (seperti ImagingStudy dan DiagnosticReport) siap disinkronkan ke ekosistem SATUSEHAT.',
+    a: 'AXON menghubungkan modalitas multi-merek, VNA/PACS, dan SIMRS menggunakan standar DICOM 3.0 serta HL7 v2 dan FHIR R4 agar data pemeriksaan radiologi (seperti ImagingStudy dan DiagnosticReport) siap disinkronkan ke ekosistem SATUSEHAT.',
   },
   {
-    q: 'Bagaimana skema harga PACS dan RIS Senalogy?',
-    a: 'Senalogy menggunakan skema paket berbasis volume studi (Silver, Gold, dan Platinum) baik untuk mode Cloud maupun Sovereign Local. Hubungi tim kami melalui WhatsApp dengan informasi jenis fasilitas dan estimasi studi per bulan untuk penawaran resmi.',
+    q: 'Bagaimana skema harga Senalogy PACS RIS?',
+    a: 'Senalogy menggunakan skema paket berbasis volume studi (Silver, Gold, dan Platinum) untuk mode Cloud, On-Premise, maupun Hybrid. Hubungi tim kami melalui WhatsApp dengan informasi jenis fasilitas dan estimasi studi per bulan untuk penawaran resmi.',
   },
 ];
 
@@ -51,8 +51,8 @@ const faqSchema = {
 ---
 
 <BaseLayout
-  title="Senalogy: PACS, RIS & AI Radiologi untuk RS Indonesia"
-  description="Platform radiologi digital terintegrasi: PACS cloud & lokal (VISTA), RIS (APEX), dan integrasi SATUSEHAT & SIMRS (AXON). Jadwalkan demo atau diskusi via WhatsApp."
+  title="Senalogy PACS RIS: VNA, Cloud & On-Premise PACS, Integrasi SATUSEHAT"
+  description="Senalogy PACS RIS menghadirkan Vendor Neutral Archive (VNA) untuk modalitas multi-merek, Web & Mobile DICOM Viewer (VISTA), Cloud/On-Premise/Hybrid PACS, Workstation 3D, dan integrasi SATUSEHAT."
   lang="id"
   canonicalPath="/"
   altIdPath="/"
@@ -62,15 +62,15 @@ const faqSchema = {
   <!-- Split-screen clinical hero -->
   <section data-enter class="border-b border-slate-200/80 bg-white">
     <div class="mx-auto grid max-w-7xl items-center gap-10 px-4 py-12 sm:px-6 lg:grid-cols-12 lg:py-20 lg:px-8">
-      <div class="lg:col-span-6">
-        <p class="inline-flex items-center gap-2 rounded-full border border-cyan-200 bg-cyan-50 px-3 py-1 font-mono text-xs font-semibold text-cyan-800">
-          DICOM 3.0 · MOBILE VIEWER · SATUSEHAT READY
+      <div class="min-w-0 lg:col-span-6">
+        <p class="inline-flex max-w-full flex-wrap items-center gap-2 rounded-full border border-cyan-200 bg-cyan-50 px-3.5 py-1.5 font-mono text-[11px] font-semibold leading-snug text-cyan-900">
+          VENDOR NEUTRAL ARCHIVE (VNA) • CLOUD &amp; ON-PREMISE PACS • SATUSEHAT INTEGRATION
         </p>
         <h1 class="mt-5 font-display text-3xl font-extrabold leading-tight text-slate-950 sm:text-5xl">
-          Platform Radiologi Digital untuk Rumah Sakit dan Klinik di Indonesia
+          Senalogy PACS RIS untuk Rumah Sakit dan Klinik di Indonesia
         </h1>
         <p class="mt-5 text-base leading-relaxed text-slate-600 sm:text-lg">
-          Senalogy adalah penyedia platform radiologi digital di Indonesia yang menghubungkan PACS cloud, lokal &amp; mobile viewer (VISTA), RIS (APEX), integrasi modalitas &amp; SATUSEHAT (AXON), teleradiologi, serta AI klinis dalam satu alur kerja terpadu.
+          Mulai dari <strong>Vendor Neutral Archive (VNA)</strong> untuk menyatukan modalitas multi-merek hingga Web &amp; Mobile DICOM Viewer (VISTA), RIS (APEX), integrasi SIMRS &amp; SATUSEHAT (AXON), serta Workstation 3D Advanced Visualization — tersedia dalam mode <strong>Cloud, On-Premise, maupun Hybrid</strong>.
         </p>
 
         <div class="mt-8 flex flex-wrap items-center gap-3">
@@ -84,10 +84,7 @@ const faqSchema = {
           >
             Diskusi PACS via WhatsApp
           </a>
-          <a
-            href="/demo/"
-            class="clinical-btn-primary"
-          >
+          <a href="/demo/" class="clinical-btn-primary">
             Jadwalkan Demo 30 Menit
           </a>
           <a href="/solusi/" class="clinical-btn-secondary">
@@ -97,12 +94,12 @@ const faqSchema = {
 
         <dl class="mt-10 grid grid-cols-3 gap-4 border-t border-slate-200 pt-6">
           <div>
-            <dt class="font-mono text-[11px] uppercase tracking-wider text-slate-500">Web &amp; Mobile</dt>
-            <dd class="mt-1 font-display text-sm font-bold text-slate-900">Tanpa Instalasi</dd>
+            <dt class="font-mono text-[11px] uppercase tracking-wider text-slate-500">Fondasi</dt>
+            <dd class="mt-1 font-display text-sm font-bold text-slate-900">VNA Multi-Merek</dd>
           </div>
           <div>
             <dt class="font-mono text-[11px] uppercase tracking-wider text-slate-500">Deployment</dt>
-            <dd class="mt-1 font-display text-sm font-bold text-slate-900">Cloud &amp; Lokal</dd>
+            <dd class="mt-1 font-display text-sm font-bold text-slate-900">Cloud, On-Prem &amp; Hybrid</dd>
           </div>
           <div>
             <dt class="font-mono text-[11px] uppercase tracking-wider text-slate-500">Standar</dt>
@@ -111,7 +108,7 @@ const faqSchema = {
         </dl>
       </div>
 
-      <div class="lg:col-span-6">
+      <div class="min-w-0 lg:col-span-6">
         <ClinicalSimulator client:visible lang="id" />
       </div>
     </div>
@@ -128,7 +125,7 @@ const faqSchema = {
           Tinjau Citra DICOM &amp; Buat Laporan Ekspertise Langsung dari Smartphone
         </h2>
         <p class="mt-3 text-base leading-relaxed text-slate-300">
-          Dokter spesialis radiologi dapat membuka studi DICOM, membandingkan Prior Studies, memakai alat klinis (W/L, Measure, CTR, MPR, Cine), hingga menulis dan mengirim laporan ekspertise dengan pilihan template langsung dari ponsel.
+          Terhubung langsung ke arsip VNA Senalogy, dokter spesialis radiologi dapat membuka studi DICOM, membandingkan Prior Studies, memakai alat klinis (W/L, Measure, CTR, MPR, Cine), hingga menulis dan mengirim laporan ekspertise dengan pilihan template langsung dari ponsel.
         </p>
       </div>
 
@@ -138,17 +135,17 @@ const faqSchema = {
     </div>
   </section>
 
-  <!-- 3 Core Products (paired with Indonesian descriptors) -->
+  <!-- VNA First + Core Senalogy PACS RIS Ecosystem -->
   <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
     <div class="max-w-3xl">
       <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">
-        Tiga Pilar Utama Ekosistem Senalogy
+        Arsitektur Senalogy PACS RIS
       </p>
       <h2 class="mt-2 font-display text-2xl font-bold text-slate-950 sm:text-3xl">
-        Apa saja produk inti dalam platform radiologi Senalogy?
+        Vendor Neutral Archive (VNA) sebagai Solusi Pertama untuk Modalitas Multi-Merek
       </h2>
       <p class="mt-3 text-base leading-relaxed text-slate-600">
-        Platform Senalogy terdiri dari tiga produk inti yang saling terhubung: VISTA untuk PACS dan viewer DICOM berbasis web, APEX untuk sistem informasi radiologi (RIS), serta AXON untuk integrasi modalitas, SIMRS, dan SATUSEHAT.
+        Banyak rumah sakit memiliki CT-Scan, MRI, CR/DR, USG, dan Cath Lab dari berbagai merek yang arsipnya terpisah-pisah. Senalogy PACS RIS menempatkan <strong>Vendor Neutral Archive (VNA)</strong> terintegrasi dengan Web &amp; Mobile DICOM Viewer (VISTA) sebagai fondasi tunggal, diperkuat Senalogy RIS (APEX) dan integrasi SIMRS/SATUSEHAT (AXON).
       </p>
     </div>
 
@@ -156,7 +153,7 @@ const faqSchema = {
       {CORE_PRODUCTS.map((product) => (
         <article class="clinical-card flex flex-col justify-between p-6">
           <div>
-            <span class="inline-block rounded-md bg-slate-900 px-2.5 py-1 font-mono text-xs font-semibold text-teal-400">
+            <span class="inline-block rounded-md bg-slate-900 px-2.5 py-1 font-mono text-xs font-semibold text-cyan-400">
               {product.code}
             </span>
             <h3 class="mt-4 font-display text-xl font-bold text-slate-950">{product.name}</h3>
@@ -182,8 +179,33 @@ const faqSchema = {
       ))}
     </div>
 
+    <!-- Dedicated Advanced Visualization 3D Workstation Callout -->
+    <div class="mt-10 rounded-2xl border border-slate-800 bg-slate-950 p-6 text-white sm:p-8">
+      <div class="grid items-center gap-6 lg:grid-cols-12">
+        <div class="lg:col-span-8">
+          <p class="font-mono text-xs font-semibold uppercase tracking-wider text-cyan-400">
+            Advanced Visualization · Berbasis Workstation Khusus (Bukan Web Viewer)
+          </p>
+          <h3 class="mt-2 font-display text-xl font-bold text-white sm:text-2xl">
+            Rekonstruksi 3D Lanjutan untuk Segmentasi, Kardiologi &amp; Pembuluh Darah
+          </h3>
+          <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+            Berbeda dari viewer DICOM berbasis web untuk pembacaan harian, modul Advanced Visualization Senalogy (<strong>GRANDE</strong>) berjalan pada <strong>workstation khusus berkinerja tinggi</strong> untuk pemrosesan rekonstruksi 3D kompleks: segmentasi organ lanjutan, evaluasi kardiologi &amp; arteri koroner, serta pemetaan pembuluh darah (vaskular / angiografi).
+          </p>
+        </div>
+        <div class="flex flex-col gap-2.5 lg:col-span-4">
+          <a href="/solusi/on-premise-pacs/" class="clinical-btn-primary w-full">
+            Lihat On-Premise &amp; 3D Workstation
+          </a>
+          <a href="/demo/" class="inline-flex w-full items-center justify-center rounded-lg border border-slate-700 bg-slate-900 px-4 py-2.5 text-sm font-semibold text-slate-200 transition hover:border-cyan-400 hover:text-white">
+            Jadwalkan Demo 3D Workstation
+          </a>
+        </div>
+      </div>
+    </div>
+
     <!-- Ecosystem Add-on Modules -->
-    <div class="mt-10 rounded-xl border border-slate-200 bg-white p-6">
+    <div class="mt-8 rounded-xl border border-slate-200 bg-white p-6">
       <p class="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500">
         Modul Ekosistem Terintegrasi
       </p>
@@ -199,7 +221,7 @@ const faqSchema = {
     </div>
   </section>
 
-  <!-- Cloud vs Sovereign Local & Who It's For -->
+  <!-- Cloud, On-Premise & Hybrid Architecture -->
   <section class="border-y border-slate-200/80 bg-white py-16">
     <div class="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
       <div class="lg:col-span-6">
@@ -207,14 +229,14 @@ const faqSchema = {
           Arsitektur Fleksibel
         </p>
         <h2 class="mt-2 font-display text-2xl font-bold text-slate-950 sm:text-3xl">
-          Mengapa memilih PACS Cloud atau Sovereign Local?
+          Pilihan Deployment: Cloud, On-Premise, atau Hybrid PACS
         </h2>
         <p class="mt-3 text-base leading-relaxed text-slate-600">
-          Tanpa harus membeli server fisik di awal, fasilitas kesehatan dapat menggunakan VISTA PACS Cloud pada node cloud privat khusus dengan failover berlapis. Untuk rumah sakit yang mensyaratkan penyimpanan internal penuh, tersedia pula mode Sovereign Local PACS.
+          Tanpa harus membeli server fisik di awal, fasilitas kesehatan dapat memakai Cloud PACS pada node privat dengan failover berlapis. Untuk rumah sakit yang membutuhkan server lokal penuh tersedia <strong>On-Premise PACS</strong>, dan bagi faskes yang menginginkan kecepatan LAN lokal sekaligus arsip cloud &amp; teleradiologi tersedia mode <strong>Hybrid</strong>.
         </p>
         <div class="mt-6 flex flex-wrap gap-3">
           <a href="/bandingkan/cloud-pacs-vs-on-premise-pacs/" class="clinical-btn-secondary">
-            Bandingkan Cloud vs On-Premise
+            Bandingkan Cloud, On-Premise &amp; Hybrid
           </a>
           <a href="/tools/kalkulator-roi-pacs/" class="clinical-btn-secondary">
             Hitung Estimasi Penyimpanan PACS
@@ -226,19 +248,19 @@ const faqSchema = {
         {[
           {
             title: 'Rumah Sakit Tipe A, B, C & D',
-            desc: 'Integrasi penuh modalitas, SIMRS, dan kesiapan SATUSEHAT dengan pelaporan RIS terstruktur.',
+            desc: 'VNA multi-merek, Senalogy PACS RIS, Advanced 3D Workstation, SIMRS, dan kesiapan SATUSEHAT.',
           },
           {
             title: 'Klinik Utama & Pratama',
-            desc: 'Mulai radiologi digital tanpa investasi server besar melalui PACS cloud berbasis volume studi.',
+            desc: 'Mulai radiologi digital tanpa investasi server besar melalui Cloud PACS berbasis volume studi.',
           },
           {
             title: 'Pusat Diagnostik & Lab MCU',
-            desc: 'Viewer web cepat untuk distribusi hasil digital pasien dan kolaborasi dokter perujuk.',
+            desc: 'Web & Mobile DICOM Viewer cepat untuk distribusi hasil digital pasien dan kolaborasi dokter perujuk.',
           },
           {
             title: 'Jaringan RS Multi-Cabang',
-            desc: 'Tingkat Platinum untuk konsolidasi basis data multi-lokasi dan teleradiologi lintas cabang.',
+            desc: 'Arsitektur Hybrid / Platinum untuk konsolidasi arsip VNA multi-lokasi dan teleradiologi lintas cabang.',
           },
         ].map((seg) => (
           <div class="rounded-xl border border-slate-200 bg-slate-50/80 p-5">
@@ -257,10 +279,10 @@ const faqSchema = {
         Alur Implementasi
       </p>
       <h2 class="mt-2 font-display text-2xl font-bold text-slate-950 sm:text-3xl">
-        Bagaimana tahapan implementasi PACS dan RIS di fasilitas Anda?
+        Bagaimana tahapan implementasi Senalogy PACS RIS di fasilitas Anda?
       </h2>
       <p class="mt-3 text-base leading-relaxed text-slate-600">
-        Proses implementasi dimulai dari pemetaan modalitas dan volume studi via WhatsApp, dilanjutkan demo teknis 30 menit, koneksi modalitas dan SIMRS, hingga pelatihan radiografer serta dokter radiologi.
+        Proses implementasi dimulai dari pemetaan modalitas multi-merek dan volume studi via WhatsApp, dilanjutkan demo teknis 30 menit, konfigurasi VNA/PACS &amp; SIMRS, hingga pelatihan radiografer dan dokter radiologi.
       </p>
     </div>
 
@@ -274,12 +296,12 @@ const faqSchema = {
         {
           step: '02',
           title: 'Demo & Penilaian Integrasi',
-          desc: 'Sesi demo 30 menit viewer web VISTA, worklist APEX, dan alur bridging AXON ke SIMRS/SATUSEHAT.',
+          desc: 'Sesi demo 30 menit VNA + Web/Mobile Viewer (VISTA), RIS (APEX), dan alur bridging AXON ke SIMRS/SATUSEHAT.',
         },
         {
           step: '03',
           title: 'Implementasi & Migrasi',
-          desc: 'Konfigurasi node Cloud atau Sovereign Local, koneksi DICOM modalitas, dan rencana migrasi arsip lama.',
+          desc: 'Konfigurasi node Cloud, On-Premise, atau Hybrid, koneksi DICOM modalitas multi-merek, dan rencana migrasi arsip lama.',
         },
         {
           step: '04',
@@ -296,16 +318,16 @@ const faqSchema = {
     </ol>
 
     <!-- Pricing Callout -> Always Call to WhatsApp -->
-    <div class="mt-10 flex flex-col items-start justify-between gap-6 rounded-xl border border-teal-200 bg-teal-50/70 p-6 sm:flex-row sm:items-center sm:p-8">
+    <div class="mt-10 flex flex-col items-start justify-between gap-6 rounded-xl border border-cyan-200 bg-cyan-50/70 p-6 sm:flex-row sm:items-center sm:p-8">
       <div>
-        <p class="font-mono text-xs font-semibold uppercase tracking-wider text-teal-800">
+        <p class="font-mono text-xs font-semibold uppercase tracking-wider text-cyan-800">
           Skema Harga Berbasis Volume Studi
         </p>
         <h3 class="mt-1 font-display text-xl font-bold text-slate-950">
           Butuh estimasi biaya paket Silver, Gold, atau Platinum?
         </h3>
         <p class="mt-1 max-w-2xl text-sm text-slate-700">
-          Seluruh penawaran harga disesuaikan dengan mode deployment (Cloud atau Sovereign Local) dan volume studi fasilitas Anda. Hubungi tim kami langsung via WhatsApp.
+          Seluruh penawaran harga disesuaikan dengan mode deployment (Cloud, On-Premise, atau Hybrid) dan volume studi fasilitas Anda. Hubungi tim kami langsung via WhatsApp.
         </p>
       </div>
       <div class="flex shrink-0 flex-wrap gap-3">
@@ -331,7 +353,7 @@ const faqSchema = {
         Pertanyaan Umum
       </p>
       <h2 class="mt-2 font-display text-2xl font-bold text-slate-950 sm:text-3xl">
-        FAQ PACS, RIS, dan Integrasi SATUSEHAT
+        FAQ VNA, Senalogy PACS RIS, dan Integrasi SATUSEHAT
       </h2>
       <div class="mt-8 space-y-4">
         {faqs.map((item) => (

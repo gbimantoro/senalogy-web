@@ -4,44 +4,48 @@ import VistaMobileShowcase from '@/components/islands/VistaMobileShowcase';
 ---
 
 <SolutionLayout
-  title="PACS Cloud & Mobile DICOM Viewer untuk RS & Klinik — VISTA | Senalogy"
-  description="VISTA adalah PACS cloud berbasis web dan Mobile DICOM Viewer tanpa instalasi: tinjau studi DICOM di smartphone dan buat laporan ekspertise dengan template langsung."
+  title="VNA & Cloud PACS Indonesia dengan Web/Mobile DICOM Viewer — Senalogy"
+  description="VISTA adalah Vendor Neutral Archive (VNA) terintegrasi dengan Web & Mobile DICOM Viewer tanpa instalasi untuk menyatukan modalitas multi-merek di Cloud, On-Premise, atau Hybrid."
   canonicalPath="/solusi/cloud-pacs/"
-  code="VISTA"
-  h1="PACS Cloud & Mobile DICOM Viewer untuk RS dan Klinik (VISTA)"
-  shortAnswer="VISTA adalah PACS cloud dengan viewer DICOM 3.0 berbasis web dan Mobile DICOM Viewer tanpa instalasi, memungkinkan dokter meninjau citra, mengakses Prior Studies, memakai alat klinis (W/L, Measure, CTR, MPR), serta menulis laporan ekspertise dengan template langsung dari smartphone."
+  code="VNA & VISTA PACS"
+  h1="Vendor Neutral Archive (VNA) & Cloud PACS dengan Web/Mobile Viewer (VISTA)"
+  shortAnswer="VISTA menggabungkan Vendor Neutral Archive (VNA) untuk menyatukan citra dari modalitas multi-merek dengan Web & Mobile DICOM Viewer tanpa instalasi, memungkinkan dokter meninjau studi, membuka Prior Studies, serta menulis laporan ekspertise dengan template langsung dari peramban maupun smartphone."
   appCategory="HealthApplication"
-  appSubCategory="Cloud PACS & Mobile DICOM Viewer"
+  appSubCategory="VNA, Cloud PACS & Mobile DICOM Viewer"
   problemsSolved={[
+    'Arsip citra terpecah-pecah di berbagai workstation merek modalitas berbeda (CT, MRI, CR/DR, USG, Cath Lab) tanpa penyimpanan terpusat.',
     'Ketergantungan pada film cetak dan CD yang mahal, lambat, dan rawan hilang.',
     'Dokter spesialis radiologi kesulitan meninjau studi cito dan menerbitkan ekspertise cepat saat berada di luar ruang baca.',
     'Investasi awal server on-premise yang tinggi serta beban perawatan perangkat keras oleh tim IT.',
-    'Arsip citra radiologi terpisah-pisah antar cabang atau sulit diakses dokter perujuk.',
   ]}
   features={[
-    'VISTA Mobile DICOM Viewer: baca citra di smartphone dengan gestur sentuh (swipe, pinch zoom, 2-finger pan, W/L) dan tombol Prior Studies.',
-    'Pelaporan Ekspertise Mobile: panel Expertise langsung di bawah citra lengkap dengan pilihan Template terstruktur dan tombol Submit.',
+    'Vendor Neutral Archive (VNA): arsip tunggal berstandar DICOM 3.0 yang menyatukan seluruh modalitas lintas merek tanpa vendor lock-in.',
+    'VISTA Mobile DICOM Viewer: baca citra di smartphone dengan gestur sentuh (swipe, pinch zoom, 2-finger pan, W/L), Prior Studies, serta panel Expertise dengan pilihan Template.',
     'Alat diagnostik lengkap: Zoom, Pan, W/L, Measure, Invert, Rotate, Flip H/V, Cine, Marker, CTR, MPR, Brightness & Contrast.',
-    'Arsip studi terkelola dengan redundansi dan konsolidasi multi-lokasi (tingkat Platinum) serta portal pasien PAVI / VISU.',
+    'Tersedia mode Cloud, On-Premise, maupun Hybrid (Cloud + On-Premise) serta portal hasil pasien PAVI / VISU.',
   ]}
   integrations={[
-    'Menerima citra dari modalitas berstandar DICOM (CR, DR, CT, MRI, USG, Mamografi).',
-    'Terhubung mulus dengan APEX RIS untuk Modality Worklist dan pelaporan ekspertise.',
-    'Terintegrasi dengan SIMRS dan kesiapan SATUSEHAT melalui AXON Modality Linker.',
+    'Menerima dan menyatukan citra dari modalitas multi-merek berstandar DICOM (CR, DR, CT, MRI, USG, Mamografi, Cath Lab).',
+    'Terhubung mulus dengan Senalogy RIS (APEX) untuk Modality Worklist dan pelaporan ekspertise.',
+    'Terintegrasi dengan SIMRS dan kesiapan SATUSEHAT melalui AXON, serta mendukung koneksi ke Workstation 3D Advanced Visualization (GRANDE).',
   ]}
   securityNotes={[
-    'Dijalankan pada node cloud privat khusus dengan failover berlapis untuk ketersediaan tinggi.',
+    'Mode Cloud dijalankan pada node privat khusus dengan failover berlapis, atau tersedia pula mode On-Premise & Hybrid.',
     'Enkripsi transmisi dan kontrol akses berbasis peran (RBAC) serta audit trail.',
     'Skema paket berbasis volume studi (Silver, Gold, Platinum) — penawaran resmi melalui WhatsApp.',
   ]}
   faqs={[
     {
+      q: 'Apa keunggulan VNA terintegrasi dibanding PACS konvensional?',
+      a: 'Vendor Neutral Archive (VNA) menyimpan seluruh citra dari modalitas berbagai merek dalam format standar netral sehingga rumah sakit memiliki kendali penuh atas arsip jangka panjang, mudah berbagi lintas departemen, dan bebas vendor lock-in.',
+    },
+    {
       q: 'Apakah dokter dapat membaca citra DICOM dan membuat laporan langsung dari smartphone?',
       a: 'Ya. VISTA Mobile DICOM Viewer berjalan langsung di peramban smartphone tanpa instalasi aplikasi. Dokter dapat mengatur W/L, Measure, CTR, MPR, membuka Prior Studies, lalu membuka panel Expertise untuk memilih template laporan dan klik Submit.',
     },
     {
-      q: 'Berapa biaya langganan VISTA PACS Cloud?',
-      a: 'Biaya VISTA PACS Cloud menggunakan skema paket berbasis volume studi bulanan. Hubungi tim Senalogy melalui WhatsApp dengan jenis faskes dan estimasi studi per bulan untuk menerima penawaran.',
+      q: 'Berapa biaya langganan Senalogy PACS Cloud?',
+      a: 'Biaya menggunakan skema paket berbasis volume studi bulanan. Hubungi tim Senalogy melalui WhatsApp dengan jenis faskes dan estimasi studi per bulan untuk menerima penawaran.',
     },
   ]}
 >

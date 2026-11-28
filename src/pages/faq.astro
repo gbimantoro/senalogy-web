@@ -4,8 +4,8 @@ import WhatsAppCtaBlock from '@/components/WhatsAppCtaBlock.astro';
 
 const faqs = [
   {
-    q: 'Apa itu PACS cloud dan apa bedanya dengan PACS on-premise?',
-    a: 'PACS cloud menyimpan dan menampilkan citra radiologi (DICOM) melalui node cloud privat yang dikelola penyedia dengan model langganan berbasis volume studi. PACS on-premise (sovereign local) menggunakan server fisik di dalam jaringan rumah sakit.',
+    q: 'Apa itu PACS cloud dan apa bedanya dengan PACS on-premise serta hybrid?',
+    a: 'PACS cloud menyimpan dan menampilkan citra radiologi (DICOM) melalui node cloud privat dengan model langganan berbasis volume studi. PACS on-premise menggunakan server fisik di dalam jaringan rumah sakit, sedangkan mode hybrid menggabungkan server lokal dengan replikasi cloud untuk backup dan teleradiologi.',
   },
   {
     q: 'Apakah VISTA PACS bisa dibuka tanpa instalasi aplikasi di komputer dokter?',
@@ -50,7 +50,7 @@ const faqSchema = {
 
 <BaseLayout
   title="FAQ PACS, RIS, DICOM & Integrasi SATUSEHAT — Senalogy"
-  description="Jawaban lengkap atas pertanyaan umum rumah sakit dan klinik mengenai PACS cloud, Sovereign Local, RIS, DICOM, SATUSEHAT, keamanan UU PDP, dan skema penawaran Senalogy."
+  description="Jawaban lengkap atas pertanyaan umum rumah sakit dan klinik mengenai VNA, PACS cloud, On-Premise, Hybrid, RIS, DICOM, SATUSEHAT, keamanan UU PDP, dan skema penawaran Senalogy."
   canonicalPath="/faq/"
   extraSchema={faqSchema}
 >

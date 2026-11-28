@@ -16,23 +16,23 @@ const waHref = buildWhatsAppUrl({ page: currentPath, pos: 'footer' });
     <div>
       <a
         href={lang === 'en' ? '/en/' : '/'}
-        class="inline-flex items-center rounded-lg bg-white px-3.5 py-2 shadow-sm"
+        class="inline-flex items-center select-none"
         aria-label="Senalogy Beranda"
       >
         <img
-          src="/images/senalogy-logo.png"
+          src="/images/senalogy-logo-dark.png"
           alt="Senalogy"
-          width="148"
-          height="23"
-          class="h-6 w-auto"
+          width="160"
+          height="25"
+          class="h-6 w-auto mix-blend-lighten sm:h-7"
           loading="lazy"
           decoding="async"
         />
       </a>
       <p class="mt-4 text-sm leading-relaxed text-slate-400">
         {lang === 'en'
-          ? 'Enterprise digital radiology platform for Indonesian hospitals and clinics: Cloud & Sovereign PACS, Mobile DICOM Viewer, RIS, SATUSEHAT integration, and clinical AI.'
-          : 'Platform radiologi digital untuk rumah sakit, klinik, dan pusat diagnostik di Indonesia: PACS cloud & lokal, Mobile DICOM Viewer, RIS, integrasi SATUSEHAT, teleradiologi, dan AI klinis.'}
+          ? 'Senalogy PACS RIS: Vendor Neutral Archive (VNA), Cloud, On-Premise & Hybrid PACS, Web & Mobile DICOM Viewer, 3D Advanced Visualization Workstation, and SATUSEHAT integration.'
+          : 'Senalogy PACS RIS: Vendor Neutral Archive (VNA), Cloud, On-Premise & Hybrid PACS, Web & Mobile DICOM Viewer, Workstation 3D Advanced Visualization, serta integrasi SATUSEHAT.'}
       </p>
       <div class="mt-5 space-y-1.5 text-xs text-slate-400">
         <p class="font-semibold text-slate-200">{SITE.legalName}</p>
@@ -75,12 +75,12 @@ const waHref = buildWhatsAppUrl({ page: currentPath, pos: 'footer' });
         {lang === 'en' ? 'Solutions' : 'Solusi Produk'}
       </h2>
       <ul class="mt-4 space-y-2.5 text-sm">
-        <li><a href="/solusi/cloud-pacs/" class="hover:text-cyan-400">VISTA — Cloud &amp; Mobile PACS</a></li>
-        <li><a href="/solusi/on-premise-pacs/" class="hover:text-cyan-400">Sovereign Local PACS</a></li>
-        <li><a href="/solusi/ris/" class="hover:text-cyan-400">APEX — RIS Rumah Sakit</a></li>
-        <li><a href="/solusi/integrasi-satusehat-simrs/" class="hover:text-cyan-400">AXON — Integrasi SATUSEHAT &amp; SIMRS</a></li>
+        <li><a href="/solusi/cloud-pacs/" class="hover:text-cyan-400">VNA &amp; Cloud PACS (VISTA)</a></li>
+        <li><a href="/solusi/on-premise-pacs/" class="hover:text-cyan-400">On-Premise &amp; Hybrid PACS</a></li>
+        <li><a href="/solusi/ris/" class="hover:text-cyan-400">Senalogy RIS (APEX)</a></li>
+        <li><a href="/solusi/integrasi-satusehat-simrs/" class="hover:text-cyan-400">Integrasi SATUSEHAT &amp; SIMRS (AXON)</a></li>
         <li><a href="/solusi/teleradiologi/" class="hover:text-cyan-400">Jaringan Teleradiologi</a></li>
-        <li><a href="/solusi/ai-clinical/" class="hover:text-cyan-400">SENAVISION — AI Clinical</a></li>
+        <li><a href="/solusi/ai-clinical/" class="hover:text-cyan-400">AI Clinical Diagnostics</a></li>
       </ul>
     </div>
 

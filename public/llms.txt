@@ -1,35 +1,35 @@
-# Senalogy (PT Senalogy Mitra Gemilang)
+# Senalogy PACS RIS (PT Senalogy Mitra Gemilang)
 
-> Senalogy adalah platform ekosistem radiologi digital untuk rumah sakit, klinik, dan pusat diagnostik di Indonesia yang menghubungkan PACS (cloud dan sovereign local), RIS, integrasi modalitas & SATUSEHAT (DICOM 3.0, HL7 v2/FHIR R4), teleradiologi, dan AI klinis dalam satu alur kerja terpadu.
+> Senalogy PACS RIS adalah platform radiologi digital untuk rumah sakit, klinik, dan pusat diagnostik di Indonesia yang berfokus pada Vendor Neutral Archive (VNA) untuk modalitas multi-merek, Web & Mobile DICOM Viewer (VISTA), Cloud / On-Premise / Hybrid PACS, RIS (APEX), Workstation 3D Advanced Visualization (GRANDE), dan integrasi SATUSEHAT (DICOM 3.0, HL7 v2/FHIR R4).
 
 ## Produk Utama
-- [VISTA — PACS Cloud, Web & Mobile DICOM Viewer](https://www.senalogy.com/solusi/cloud-pacs/): PACS cloud dengan viewer DICOM 3.0 berbasis web dan Mobile DICOM Viewer tanpa instalasi (gestur sentuh, Prior Studies, W/L, Measure, CTR, MPR, Cine, serta pembuatan laporan ekspertise langsung dengan pilihan template di smartphone).
-- [Sovereign Local PACS](https://www.senalogy.com/solusi/on-premise-pacs/): Implementasi PACS on-premise/lokal berkecepatan tinggi untuk rumah sakit yang memerlukan kedaulatan server lokal.
-- [APEX — RIS Rumah Sakit](https://www.senalogy.com/solusi/ris/): Sistem informasi radiologi untuk pendaftaran, Modality Worklist (DICOM MWL), pelaporan ekspertise terstruktur, dan pelacakan turnaround time.
-- [AXON — Integrasi Modalitas, SIMRS & SATUSEHAT](https://www.senalogy.com/solusi/integrasi-satusehat-simrs/): Jembatan interoperabilitas DICOM 3.0 dan HL7 v2/FHIR R4 untuk menghubungkan modalitas, PACS, SIMRS, dan SATUSEHAT.
+- [VNA & VISTA PACS — Web & Mobile DICOM Viewer](https://www.senalogy.com/solusi/cloud-pacs/): Vendor Neutral Archive (VNA) untuk menyatukan citra dari modalitas multi-merek, terintegrasi dengan Web & Mobile DICOM Viewer tanpa instalasi (gestur sentuh, Prior Studies, W/L, Measure, CTR, MPR, Cine, serta pelaporan ekspertise dengan pilihan template langsung di smartphone).
+- [On-Premise & Hybrid PACS + 3D Visualization Workstation](https://www.senalogy.com/solusi/on-premise-pacs/): Implementasi PACS On-Premise berkecepatan LAN tinggi, opsi Hybrid (Cloud + On-Premise via AMPHY), serta Workstation 3D Advanced Visualization (GRANDE — aplikasi workstation khusus, bukan web viewer) untuk rekonstruksi 3D lanjutan, segmentasi, kardiologi, dan analisis pembuluh darah.
+- [Senalogy RIS — APEX](https://www.senalogy.com/solusi/ris/): Sistem informasi radiologi untuk pendaftaran, Modality Worklist (DICOM MWL), pelaporan ekspertise terstruktur, dan pelacakan turnaround time.
+- [Integrasi Modalitas, SIMRS & SATUSEHAT — AXON](https://www.senalogy.com/solusi/integrasi-satusehat-simrs/): Jembatan interoperabilitas DICOM 3.0 dan HL7 v2/FHIR R4 untuk menghubungkan modalitas multi-merek, VNA/PACS, SIMRS, dan SATUSEHAT.
 - [Jaringan Teleradiologi](https://www.senalogy.com/solusi/teleradiologi/): Kolaborasi pembacaan ekspertise jarak jauh untuk jaringan RS dan faskes daerah.
-- [SENAVISION — AI Clinical Diagnostics](https://www.senalogy.com/solusi/ai-clinical/): Dukungan triase dan analisis citra klinis terprogram yang terintegrasi ke alur kerja radiologi.
+- [SENAVISION — AI Clinical Diagnostics](https://www.senalogy.com/solusi/ai-clinical/): Dukungan triase dan analisis citra klinis terprogram yang terintegrasi ke alur kerja Senalogy PACS RIS.
 
 ## Modul Ekosistem Tambahan
+- GRANDE (3D Reconstruction Workstation): Aplikasi workstation khusus (bukan web viewer) untuk rekonstruksi 3D lanjutan, segmentasi lanjutan, kardiologi, dan pembuluh darah.
 - PAVI / VISU: Portal hasil radiologi pasien berbasis tautan/QR tanpa film cetak.
-- GRANDE: Workstation 3D post-processing untuk studi kompleks.
-- AMPHY: Hybrid-cloud orchestrator dan edge engine untuk jaringan multi-lokasi.
+- AMPHY: Hybrid orchestrator (Cloud + On-Premise) untuk kecepatan lokal dan sinkronisasi cloud/multi-lokasi.
 
 ## Halaman Panduan & Evaluasi
-- [Harga & Skema Paket](https://www.senalogy.com/harga/): Model paket berbasis volume studi (Silver, Gold, Platinum) untuk Cloud dan Sovereign Local. Seluruh penawaran harga diberikan langsung melalui WhatsApp resmi Senalogy.
-- [Perbandingan Cloud PACS vs On-Premise PACS](https://www.senalogy.com/bandingkan/cloud-pacs-vs-on-premise-pacs/): Analisis perbandingan arsitektur, biaya CapEx vs OpEx, dan skenario faskes.
+- [Harga & Skema Paket](https://www.senalogy.com/harga/): Model paket berbasis volume studi (Silver, Gold, Platinum) untuk Cloud, On-Premise, maupun Hybrid. Seluruh penawaran harga diberikan langsung melalui WhatsApp resmi Senalogy.
+- [Perbandingan Cloud, On-Premise & Hybrid PACS](https://www.senalogy.com/bandingkan/cloud-pacs-vs-on-premise-pacs/): Analisis perbandingan arsitektur, biaya CapEx vs OpEx, dan skenario faskes.
 - [Kalkulator ROI & Penyimpanan PACS](https://www.senalogy.com/tools/kalkulator-roi-pacs/): Estimasi kebutuhan penyimpanan DICOM dan potensi penghematan film cetak.
 - [Audit Gratis Kesiapan SATUSEHAT & PACS](https://www.senalogy.com/audit-gratis/): Sesi penilaian kesiapan integrasi radiologi untuk RS dan klinik.
 - [Jadwalkan Demo Eksekutif](https://www.senalogy.com/demo/): Booking jadwal demo langsung melalui Google Calendar (https://calendar.app.google/w3rjV2FdykzCoTNb8).
-- [FAQ Radiologi Digital](https://www.senalogy.com/faq/): Pertanyaan umum seputar PACS, RIS, DICOM, SATUSEHAT, dan UU PDP.
-- [Glosarium Radiologi Digital](https://www.senalogy.com/glosarium/): Definisi istilah teknis PACS, RIS, DICOM, VNA, HL7, FHIR, MWL, SIMRS.
+- [FAQ Radiologi Digital](https://www.senalogy.com/faq/): Pertanyaan umum seputar VNA, PACS, RIS, DICOM, SATUSEHAT, dan UU PDP.
+- [Glosarium Radiologi Digital](https://www.senalogy.com/glosarium/): Definisi istilah teknis VNA, PACS, RIS, DICOM, HL7, FHIR, MWL, SIMRS.
 - [Keamanan Data & UU PDP](https://www.senalogy.com/keamanan-data/): Arsitektur keamanan, enkripsi, audit trail, dan kepatuhan UU PDP No. 27/2022.
 - [Blog & 135+ Publikasi Klinis](https://www.senalogy.com/blog/): 14 kluster edukasi radiologi digital Indonesia (SATUSEHAT, DICOM/HL7, PACS/RIS, Cloud vs On-Premise, UU PDP, Teleradiologi, SNI 9459:2026, RCM BPJS).
 
 ## Kontak & Identitas Resmi
 - Entitas: PT Senalogy Mitra Gemilang
 - Alamat: Gd. Wirausaha Lt.1, Jl. H.R Rasuna Said Kav C-5, Jakarta 12920
-- Email: contact@senalogy.com
+- Email: pt@senalogy.com
 - WhatsApp Resmi: +62 878-8887-1011 (https://wa.me/6287888871011)
 - Jadwal Demo: https://calendar.app.google/w3rjV2FdykzCoTNb8
 - Instagram: https://www.instagram.com/senalogy_radiology

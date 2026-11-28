@@ -21,11 +21,11 @@ const tiers = [
     name: 'Gold',
     subtitle: 'Rumah Sakit Tipe C, D & Pusat Diagnostik',
     volume: 'Hingga 2.500 studi / bulan',
-    deployment: 'Cloud PACS atau Sovereign Local',
+    deployment: 'Cloud PACS, On-Premise, atau Hybrid',
     features: [
-      'Semua fitur paket Silver',
-      'APEX RIS: Modality Worklist (MWL) & pelaporan terstruktur',
-      'Bridging SIMRS (HL7 v2 / FHIR) & kesiapan SATUSEHAT',
+      'Semua fitur paket Silver (VNA & VISTA Web/Mobile Viewer)',
+      'Senalogy RIS (APEX): Modality Worklist (MWL) & pelaporan terstruktur',
+      'Bridging SIMRS (HL7 v2 / FHIR) & kesiapan SATUSEHAT (AXON)',
       'Dukungan teleradiologi jarak jauh untuk dokter radiologi',
     ],
     featured: true,
@@ -34,11 +34,11 @@ const tiers = [
     name: 'Platinum',
     subtitle: 'RS Tipe A/B & Grup RS Multi-Cabang',
     volume: 'Enterprise / Multi-Lokasi (Custom)',
-    deployment: 'Hybrid-Cloud (AMPHY) atau Sovereign Local HA',
+    deployment: 'Hybrid (Cloud + On-Premise) atau On-Premise HA',
     features: [
       'Semua fitur paket Gold',
-      'Konsolidasi basis data multi-cabang & failover berlapis',
-      'Integrasi modul lanjutan (GRANDE 3D / SENAVISION AI)',
+      'Konsolidasi arsip VNA multi-cabang & failover berlapis',
+      'Opsi Workstation 3D Advanced Visualization (GRANDE: segmentasi, kardiologi, pembuluh darah) & AI',
       'Pendampingan migrasi arsip PACS lama & SLA khusus',
     ],
     featured: false,
@@ -51,10 +51,10 @@ const faqSchema = {
   mainEntity: [
     {
       '@type': 'Question',
-      name: 'Bagaimana cara mendapatkan penawaran harga PACS dan RIS Senalogy?',
+      name: 'Bagaimana cara mendapatkan penawaran harga Senalogy PACS RIS?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Seluruh penawaran harga Senalogy diberikan melalui konsultasi WhatsApp resmi (+62 878-8887-1011) berdasarkan jenis fasilitas, mode deployment (Cloud atau Sovereign Local), jumlah modalitas, dan estimasi volume studi per bulan.',
+        text: 'Seluruh penawaran harga Senalogy diberikan melalui konsultasi WhatsApp resmi (+62 878-8887-1011) berdasarkan jenis fasilitas, mode deployment (Cloud, On-Premise, atau Hybrid), jumlah modalitas, dan estimasi volume studi per bulan.',
       },
     },
     {
@@ -62,7 +62,7 @@ const faqSchema = {
       name: 'Apa saja komponen yang memengaruhi biaya implementasi PACS?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Komponen utama meliputi mode deployment (Cloud berbasis langganan vs Sovereign Local), estimasi volume studi per bulan, kebutuhan modul RIS atau integrasi SIMRS/SATUSEHAT, serta kebutuhan migrasi arsip dari sistem lama.',
+        text: 'Komponen utama meliputi mode deployment (Cloud berbasis langganan, On-Premise, atau Hybrid), estimasi volume studi per bulan, kebutuhan modul RIS, Workstation 3D, integrasi SIMRS/SATUSEHAT, serta migrasi arsip lama.',
       },
     },
   ],
@@ -70,8 +70,8 @@ const faqSchema = {
 ---
 
 <BaseLayout
-  title="Harga PACS & RIS Cloud: Skema Paket Berbasis Volume Studi — Senalogy"
-  description="Pahami skema paket Silver, Gold, dan Platinum untuk Cloud PACS maupun Sovereign Local PACS Senalogy. Hubungi WhatsApp resmi kami untuk penawaran harga sesuai volume studi RS Anda."
+  title="Harga Senalogy PACS RIS: Skema Paket Berbasis Volume Studi"
+  description="Pahami skema paket Silver, Gold, dan Platinum untuk VNA, Cloud PACS, On-Premise, maupun Hybrid PACS Senalogy. Hubungi WhatsApp resmi kami untuk penawaran harga sesuai volume studi RS Anda."
   canonicalPath="/harga/"
   extraSchema={faqSchema}
 >
@@ -81,10 +81,10 @@ const faqSchema = {
         Skema Paket &amp; Penawaran
       </p>
       <h1 class="mt-2 font-display text-3xl font-extrabold text-slate-950 sm:text-4xl">
-        Skema Paket PACS &amp; RIS Berbasis Volume Studi
+        Skema Paket Senalogy PACS RIS Berbasis Volume Studi
       </h1>
       <p class="mt-4 text-base leading-relaxed text-slate-600">
-        Biaya PACS dan RIS Senalogy disesuaikan dengan mode deployment (Cloud PACS atau Sovereign Local) serta volume pemeriksaan bulanan fasilitas Anda. Untuk menjaga akurasi penawaran tanpa biaya tersembunyi, seluruh estimasi harga dikonsultasikan langsung via WhatsApp resmi Senalogy.
+        Biaya Senalogy PACS RIS disesuaikan dengan mode deployment (Cloud, On-Premise, atau Hybrid) serta volume pemeriksaan bulanan fasilitas Anda. Untuk menjaga akurasi penawaran tanpa biaya tersembunyi, seluruh estimasi harga dikonsultasikan langsung via WhatsApp resmi Senalogy.
       </p>
     </div>
 
@@ -165,7 +165,7 @@ const faqSchema = {
         <ol class="mt-4 list-decimal space-y-2 pl-5 text-sm text-slate-700">
           <li>Jenis fasilitas kesehatan (Rumah Sakit tipe A/B/C/D, klinik, atau pusat diagnostik).</li>
           <li>Daftar modalitas aktif (CR/DR X-Ray, USG, CT-Scan, MRI, Mamografi) dan perkiraan jumlah studi per bulan.</li>
-          <li>Preferensi arsitektur (Cloud PACS tanpa beli server atau Sovereign Local on-premise).</li>
+          <li>Preferensi arsitektur (Cloud PACS tanpa beli server, On-Premise lokal, atau Hybrid).</li>
           <li>Nama SIMRS yang digunakan saat ini dan kebutuhan bridging SATUSEHAT.</li>
         </ol>
       </div>

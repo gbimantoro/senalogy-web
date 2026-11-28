@@ -16,13 +16,13 @@ import WhatsAppCtaBlock from '@/components/WhatsAppCtaBlock.astro';
       Keamanan Data Radiologi &amp; Kepatuhan UU PDP
     </h1>
     <p class="mt-4 text-base leading-relaxed text-slate-700">
-      Citra radiologi dan laporan ekspertise merupakan data kesehatan sensitif. Senalogy merancang infrastruktur Cloud PACS maupun Sovereign Local dengan kontrol akses ketat, enkripsi, dan pencatatan audit untuk mendukung kepatuhan rumah sakit terhadap Undang-Undang No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP).
+      Citra radiologi dan laporan ekspertise merupakan data kesehatan sensitif. Senalogy merancang infrastruktur Cloud PACS, On-Premise, maupun Hybrid dengan kontrol akses ketat, enkripsi, dan pencatatan audit untuk mendukung kepatuhan rumah sakit terhadap Undang-Undang No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP).
     </p>
 
     <div class="mt-8 grid gap-5 sm:grid-cols-2">
       {[
         ['Node Cloud Privat & Failover Berlapis', 'Deployment Cloud PACS menggunakan node cloud privat terisolasi dengan mekanisme failover berlapis untuk menjaga ketersediaan layanan.'],
-        ['Opsi Kedaulatan Lokal (Sovereign Local)', 'Rumah sakit dengan kebijakan penyimpanan internal penuh dapat menempatkan arsip DICOM langsung pada infrastruktur server lokal.'],
+        ['Opsi On-Premise & Hybrid', 'Rumah sakit dengan kebijakan penyimpanan internal penuh dapat menempatkan VNA/PACS pada server On-Premise lokal atau mengombinasikannya dalam mode Hybrid.'],
         ['Kontrol Akses (RBAC) & Audit Trail', 'Setiap akses studi, unduhan, dan perubahan laporan tercatat dalam log audit berdasarkan akun dan peran pengguna.'],
         ['Privasi Komunikasi & Anonimisasi', 'Senalogy tidak pernah meminta pengiriman data pasien atau file DICOM berisi identitas pasien melalui WhatsApp sebelum perjanjian kerja sama dan saluran aman aktif.'],
       ].map(([title, desc]) => (
