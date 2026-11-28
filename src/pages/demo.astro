@@ -1,0 +1,107 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { SITE } from '@/data/site';
+import { buildWhatsAppUrl } from '@/utils/whatsapp';
+
+const waDemoUrl = buildWhatsAppUrl({
+  page: 'demo',
+  pos: 'demo-fallback',
+  message: 'Halo Senalogy, saya ingin menjadwalkan demo 30 menit VISTA PACS, APEX RIS, dan AXON SATUSEHAT untuk fasilitas kami.',
+});
+---
+
+<BaseLayout
+  title="Jadwalkan Demo PACS & RIS Senalogy (30 Menit)"
+  description="Booking jadwal demo langsung VISTA PACS, APEX RIS, dan AXON SATUSEHAT melalui Google Calendar atau hubungi tim Senalogy via WhatsApp."
+  canonicalPath="/demo/"
+>
+  <section class="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
+    <div class="grid gap-10 lg:grid-cols-12">
+      <div class="lg:col-span-6">
+        <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">
+          Demo Eksekutif 30 Menit
+        </p>
+        <h1 class="mt-2 font-display text-3xl font-extrabold text-slate-950 sm:text-4xl">
+          Jadwalkan Demo PACS, RIS, dan Integrasi SATUSEHAT Senalogy
+        </h1>
+        <p class="mt-4 text-base leading-relaxed text-slate-600">
+          Lihat langsung bagaimana VISTA Web Viewer menampilkan citra DICOM tanpa instalasi, bagaimana APEX RIS mengelola worklist hingga pelaporan, serta alur bridging AXON ke SIMRS dan SATUSEHAT.
+        </p>
+
+        <div class="mt-8 space-y-6">
+          <div class="clinical-card p-5">
+            <h2 class="font-display text-base font-bold text-slate-950">
+              Apa yang akan Anda lihat dalam 30 menit?
+            </h2>
+            <ul class="mt-3 space-y-2 text-sm text-slate-700">
+              <li>1. Demo langsung viewer DICOM berbasis peramban (VISTA) untuk CT, MRI, X-Ray, dan USG.</li>
+              <li>2. Alur kerja pendaftaran, Modality Worklist (MWL), hingga laporan ekspertise (APEX RIS).</li>
+              <li>3. Simulasi koneksi modalitas, SIMRS, dan pemetaan FHIR SATUSEHAT (AXON).</li>
+              <li>4. Diskusi opsi arsitektur Cloud vs Sovereign Local serta estimasi kebutuhan fasilitas Anda.</li>
+            </ul>
+          </div>
+
+          <div class="clinical-card p-5">
+            <h2 class="font-display text-base font-bold text-slate-950">
+              Informasi yang membantu sesi demo lebih relevan
+            </h2>
+            <p class="mt-2 text-sm text-slate-600">
+              Jenis fasilitas (RS/klinik/pusat diagnostik), daftar modalitas, perkiraan studi per bulan, dan SIMRS yang sedang digunakan. Mohon tidak mengirim data pasien atau file DICOM berisi identitas pasien.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6">
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+          <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">
+            Pilih Jadwal Langsung
+          </p>
+          <h2 class="mt-1 font-display text-xl font-bold text-slate-950">
+            Booking via Google Calendar
+          </h2>
+          <p class="mt-2 text-sm text-slate-600">
+            Pilih slot waktu yang tersedia pada kalender resmi Senalogy. Undangan rapat akan dikirim otomatis ke email Anda.
+          </p>
+
+          <div class="mt-6 flex flex-col gap-3">
+            <a
+              href={SITE.calendarUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="clinical-btn-primary w-full py-3.5 text-base"
+            >
+              Buka Kalender Booking Google Calendar
+            </a>
+            <a
+              href={waDemoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-wa
+              data-pos="demo-whatsapp"
+              class="clinical-btn-wa w-full py-3.5 text-base"
+            >
+              Atau Jadwalkan Cepat via WhatsApp
+            </a>
+          </div>
+
+          <div class="mt-6 overflow-hidden rounded-xl border border-slate-200 bg-slate-50">
+            <iframe
+              src={SITE.calendarUrl}
+              title="Jadwal Demo Senalogy - Google Calendar"
+              class="h-[520px] w-full border-0"
+              loading="lazy"
+            ></iframe>
+          </div>
+          <p class="mt-2 text-xs text-slate-500">
+            Jika kalender di atas tidak tampil karena pengaturan privasi peramban, klik tombol{' '}
+            <a href={SITE.calendarUrl} target="_blank" rel="noopener noreferrer" class="font-semibold text-clinical-teal underline">
+              Buka Kalender Booking Google Calendar
+            </a>{' '}
+            di atas.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

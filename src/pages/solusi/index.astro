@@ -1,0 +1,82 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import WhatsAppCtaBlock from '@/components/WhatsAppCtaBlock.astro';
+
+const solutions = [
+  {
+    code: 'VISTA Cloud PACS',
+    href: '/solusi/cloud-pacs/',
+    title: 'PACS Cloud & Web Viewer DICOM',
+    desc: 'Arsip dan viewer DICOM 3.0 berbasis web tanpa instalasi di atas node cloud privat dengan failover berlapis.',
+  },
+  {
+    code: 'Sovereign Local PACS',
+    href: '/solusi/on-premise-pacs/',
+    title: 'PACS On-Premise / Lokal Rumah Sakit',
+    desc: 'Implementasi server lokal berkecepatan tinggi di jaringan internal RS untuk kontrol penuh dan kedaulatan data.',
+  },
+  {
+    code: 'APEX RIS',
+    href: '/solusi/ris/',
+    title: 'Radiology Information System (RIS)',
+    desc: 'Pendaftaran, Modality Worklist (DICOM MWL), pelaporan ekspertise terstruktur, dan pemantauan turnaround time.',
+  },
+  {
+    code: 'AXON Bridge',
+    href: '/solusi/integrasi-satusehat-simrs/',
+    title: 'Integrasi Modalitas, SIMRS & SATUSEHAT',
+    desc: 'Jembatan DICOM 3.0 dan HL7 v2/FHIR R4 untuk menyinkronkan modalitas, PACS, SIMRS, dan kesiapan SATUSEHAT.',
+  },
+  {
+    code: 'Teleradiologi',
+    href: '/solusi/teleradiologi/',
+    title: 'Jaringan Teleradiologi Multi-Lokasi',
+    desc: 'Pembacaan ekspertise jarak jauh untuk rumah sakit daerah, klinik, dan jaringan RS multi-cabang.',
+  },
+  {
+    code: 'SENAVISION AI',
+    href: '/solusi/ai-clinical/',
+    title: 'AI Clinical Diagnostics & Triage',
+    desc: 'Dukungan triase dan analisis citra klinis terprogram yang terhubung langsung ke alur kerja viewer PACS.',
+  },
+];
+---
+
+<BaseLayout
+  title="Solusi Radiologi Digital: PACS, RIS, SATUSEHAT & AI — Senalogy"
+  description="Jelajahi 6 solusi radiologi digital Senalogy: VISTA Cloud PACS, Sovereign Local PACS, APEX RIS, AXON SATUSEHAT/SIMRS, Teleradiologi, dan SENAVISION AI."
+  canonicalPath="/solusi/"
+>
+  <section class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+    <div class="max-w-3xl">
+      <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">
+        Ekosistem Radiologi Digital
+      </p>
+      <h1 class="mt-2 font-display text-3xl font-extrabold text-slate-950 sm:text-4xl">
+        Solusi PACS, RIS, dan Integrasi SATUSEHAT untuk Faskes Indonesia
+      </h1>
+      <p class="mt-4 text-base leading-relaxed text-slate-600">
+        Setiap modul Senalogy dapat diterapkan secara bertahap sesuai kebutuhan rumah sakit, klinik, atau pusat diagnostik Anda — mulai dari PACS cloud tanpa server hingga integrasi penuh ke SIMRS dan SATUSEHAT.
+      </p>
+    </div>
+
+    <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      {solutions.map((s) => (
+        <a href={s.href} class="clinical-card group flex flex-col justify-between p-6 transition hover:border-clinical-teal">
+          <div>
+            <span class="inline-block rounded bg-slate-900 px-2.5 py-1 font-mono text-xs font-semibold text-teal-400">
+              {s.code}
+            </span>
+            <h2 class="mt-4 font-display text-xl font-bold text-slate-950 group-hover:text-clinical-teal">
+              {s.title}
+            </h2>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">{s.desc}</p>
+          </div>
+          <p class="mt-6 text-sm font-semibold text-clinical-teal">Lihat detail solusi &rarr;</p>
+        </a>
+      ))}
+    </div>
+
+    <WhatsAppCtaBlock stage="BOFU" page="/solusi/" pos="solutions-hub" moneyPageHref="/harga/" moneyPageLabel="Lihat skema paket & penawaran via WhatsApp" />
+  </section>
+</BaseLayout>

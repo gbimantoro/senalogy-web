@@ -1,0 +1,45 @@
+---
+import SolutionLayout from '@/layouts/SolutionLayout.astro';
+---
+
+<SolutionLayout
+  title="PACS Cloud Indonesia untuk RS & Klinik — VISTA | Senalogy"
+  description="VISTA adalah PACS cloud berbasis web dengan viewer DICOM 3.0 tanpa instalasi. Tanpa beli server fisik, skema paket berbasis volume studi. Diskusi via WhatsApp."
+  canonicalPath="/solusi/cloud-pacs/"
+  code="VISTA"
+  h1="PACS Cloud untuk Rumah Sakit dan Klinik di Indonesia (VISTA)"
+  shortAnswer="VISTA adalah PACS cloud dengan viewer DICOM 3.0 berbasis peramban tanpa instalasi, dijalankan pada node cloud privat dengan failover berlapis agar dokter dapat meninjau studi radiologi dari lokasi mana pun secara aman."
+  appCategory="HealthApplication"
+  appSubCategory="Cloud PACS (Picture Archiving and Communication System)"
+  problemsSolved={[
+    'Ketergantungan pada film cetak dan CD yang mahal, lambat, dan rawan hilang.',
+    'Investasi awal server on-premise yang tinggi serta beban perawatan perangkat keras oleh tim IT.',
+    'Arsip citra radiologi terpisah-pisah antar cabang atau sulit diakses dokter perujuk.',
+  ]}
+  features={[
+    'Viewer DICOM 3.0 berbasis web (zero-footprint) tanpa instalasi aplikasi klien.',
+    'Pengaturan window/level, pengukuran klinis, dan navigasi seri studi yang responsif.',
+    'Arsip studi terkelola dengan redundansi dan konsolidasi multi-lokasi (tingkat Platinum).',
+    'Berbagi hasil digital aman ke pasien dan dokter perujuk melalui modul PAVI / VISU.',
+  ]}
+  integrations={[
+    'Menerima citra dari modalitas berstandar DICOM (CR, DR, CT, MRI, USG, Mamografi).',
+    'Terhubung mulus dengan APEX RIS untuk Modality Worklist dan pelaporan ekspertise.',
+    'Terintegrasi dengan SIMRS dan kesiapan SATUSEHAT melalui AXON Modality Linker.',
+  ]}
+  securityNotes={[
+    'Dijalankan pada node cloud privat khusus dengan failover berlapis untuk ketersediaan tinggi.',
+    'Enkripsi transmisi dan kontrol akses berbasis peran (RBAC) serta audit trail.',
+    'Skema paket berbasis volume studi (Silver, Gold, Platinum) — penawaran resmi melalui WhatsApp.',
+  ]}
+  faqs={[
+    {
+      q: 'Apakah dokter perlu menginstal software khusus untuk membuka gambar di VISTA?',
+      a: 'Tidak. VISTA menggunakan viewer DICOM berbasis peramban web (zero-footprint) sehingga dokter dapat meninjau citra dari komputer atau workstation dengan akses yang sah.',
+    },
+    {
+      q: 'Berapa biaya langganan VISTA PACS Cloud?',
+      a: 'Biaya VISTA PACS Cloud menggunakan skema paket berbasis volume studi bulanan. Hubungi tim Senalogy melalui WhatsApp dengan jenis faskes dan estimasi studi per bulan untuk menerima penawaran.',
+    },
+  ]}
+/>

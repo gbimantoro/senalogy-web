@@ -1,0 +1,29 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { SITE } from '@/data/site';
+---
+
+<BaseLayout
+  title="Kebijakan Privasi — Senalogy (PT Senalogy Mitra Gemilang)"
+  description="Kebijakan privasi dan pelindungan data pribadi PT Senalogy Mitra Gemilang sesuai UU PDP No. 27 Tahun 2022."
+  canonicalPath="/kebijakan-privasi/"
+>
+  <article class="prose prose-slate mx-auto max-w-4xl px-4 py-14 sm:px-6 lg:px-8">
+    <h1>Kebijakan Privasi</h1>
+    <p>
+      {SITE.legalName} (&ldquo;Senalogy&rdquo;) berkomitmen melindungi privasi pengunjung situs web dan mitra fasilitas kesehatan sesuai Undang-Undang No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP).
+    </p>
+    <h2>Data yang Dikumpulkan</h2>
+    <p>
+      Kami hanya mengumpulkan informasi bisnis yang Anda kirimkan secara sukarela saat menghubungi kami via WhatsApp, email ({SITE.email}), atau penjadwalan demo Google Calendar (seperti nama, nama fasilitas kesehatan, jabatan, dan kebutuhan teknis).
+    </p>
+    <h2>Larangan Pengiriman Data Pasien via Kanal Publik</h2>
+    <p>
+      Mohon tidak mengirimkan data medis, nama pasien, nomor rekam medis, atau file DICOM berisi identitas pasien melalui WhatsApp, email umum, maupun formulir situs web. Pertukaran data klinis hanya dilakukan melalui saluran aman setelah perjanjian kerja sama aktif.
+    </p>
+    <h2>Kontak Pelindungan Data</h2>
+    <p>
+      Pertanyaan terkait privasi dapat dikirimkan ke {SITE.email} atau ke kantor kami di {SITE.address.full}.
+    </p>
+  </article>
+</BaseLayout>

@@ -1,0 +1,70 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { SITE } from '@/data/site';
+import { buildWhatsAppUrl } from '@/utils/whatsapp';
+
+const waContact = buildWhatsAppUrl({ page: 'kontak', pos: 'contact-page' });
+---
+
+<BaseLayout
+  title="Kontak Senalogy — Konsultasi PACS, RIS & SATUSEHAT"
+  description="Hubungi PT Senalogy Mitra Gemilang di Jakarta melalui WhatsApp resmi, email, Instagram, atau jadwalkan demo langsung via Google Calendar."
+  canonicalPath="/kontak/"
+>
+  <section class="mx-auto max-w-5xl px-4 py-14 sm:px-6 lg:px-8">
+    <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">
+      Kontak Resmi
+    </p>
+    <h1 class="mt-2 font-display text-3xl font-extrabold text-slate-950 sm:text-4xl">
+      Hubungi Tim Senalogy
+    </h1>
+    <p class="mt-3 max-w-2xl text-base text-slate-600">
+      Untuk diskusi solusi PACS/RIS, permintaan penawaran harga paket, atau evaluasi integrasi SATUSEHAT, hubungi tim kami melalui kanal resmi berikut.
+    </p>
+
+    <div class="mt-10 grid gap-6 md:grid-cols-2">
+      <div class="clinical-card space-y-4 p-6">
+        <h2 class="font-display text-lg font-bold text-slate-950">{SITE.legalName}</h2>
+        <div class="space-y-2 text-sm text-slate-700">
+          <p><strong>Alamat:</strong> {SITE.address.full}</p>
+          <p>
+            <strong>Email:</strong>{' '}
+            <a href={`mailto:${SITE.email}`} class="text-clinical-teal hover:underline">{SITE.email}</a>
+          </p>
+          <p>
+            <strong>WhatsApp:</strong>{' '}
+            <a href={waContact} target="_blank" rel="noopener noreferrer" data-wa data-pos="contact-nap" class="text-clinical-teal hover:underline">
+              {SITE.whatsappDisplay}
+            </a>
+          </p>
+          <p>
+            <strong>Instagram:</strong>{' '}
+            <a href={SITE.instagramUrl} target="_blank" rel="noopener noreferrer" class="text-clinical-teal hover:underline">
+              @senalogy_radiology
+            </a>
+          </p>
+        </div>
+        <p class="rounded-lg border border-amber-200 bg-amber-50 p-3 text-xs text-amber-900">
+          Mohon tidak mengirimkan data medis atau citra DICOM yang berisi identitas pasien melalui WhatsApp maupun email umum.
+        </p>
+      </div>
+
+      <div class="flex flex-col justify-between rounded-2xl border border-slate-800 bg-clinical-dark p-6 text-white">
+        <div>
+          <h2 class="font-display text-lg font-bold">Mulai Diskusi atau Booking Demo</h2>
+          <p class="mt-2 text-sm text-slate-300">
+            Pilih konsultasi cepat via WhatsApp atau langsung pilih slot demo 30 menit di Google Calendar.
+          </p>
+        </div>
+        <div class="mt-6 flex flex-col gap-3">
+          <a href={waContact} target="_blank" rel="noopener noreferrer" data-wa data-pos="contact-cta" class="clinical-btn-wa w-full">
+            Chat via WhatsApp Resmi
+          </a>
+          <a href={SITE.calendarUrl} target="_blank" rel="noopener noreferrer" class="clinical-btn-primary w-full">
+            Booking Demo di Google Calendar
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

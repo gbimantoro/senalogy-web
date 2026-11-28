@@ -1,0 +1,214 @@
+---
+import '@/styles/global.css';
+import Header from '@/components/Header.astro';
+import Footer from '@/components/Footer.astro';
+import JsonLd from '@/components/JsonLd.astro';
+import { SITE } from '@/data/site';
+import { buildWhatsAppUrl } from '@/utils/whatsapp';
+
+interface Props {
+  title: string;
+  description: string;
+  lang?: 'id' | 'en';
+  canonicalPath?: string;
+  altIdPath?: string;
+  altEnPath?: string;
+  noindex?: boolean;
+  extraSchema?: Record<string, unknown> | Record<string, unknown>[];
+}
+
+const {
+  title,
+  description,
+  lang = 'id',
+  canonicalPath = Astro.url.pathname,
+  altIdPath,
+  altEnPath,
+  noindex = false,
+  extraSchema,
+} = Astro.props;
+
+const canonicalUrl = new URL(canonicalPath, SITE.url).toString();
+const idHref = altIdPath ? new URL(altIdPath, SITE.url).toString() : undefined;
+const enHref = altEnPath ? new URL(altEnPath, SITE.url).toString() : undefined;
+
+const floatWaUrl = buildWhatsAppUrl({ page: canonicalPath, pos: 'float' });
+const mobileWaUrl = buildWhatsAppUrl({ page: canonicalPath, pos: 'mobile-bar' });
+
+const orgAndWebsiteSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': `${SITE.url}/#org`,
+      name: SITE.name,
+      legalName: SITE.legalName,
+      url: `${SITE.url}/`,
+      logo: `${SITE.url}/favicon.svg`,
+      description:
+        'Platform radiologi digital untuk rumah sakit dan klinik di Indonesia: PACS cloud dan lokal, RIS, integrasi modalitas & SATUSEHAT, teleradiologi, serta AI klinis.',
+      email: SITE.email,
+      contactPoint: [
+        {
+          '@type': 'ContactPoint',
+          contactType: 'sales',
+          telephone: `+${SITE.whatsappNumber}`,
+          email: SITE.email,
+          areaServed: 'ID',
+          availableLanguage: ['id', 'en'],
+        },
+      ],
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: SITE.address.streetAddress,
+        addressLocality: SITE.address.addressLocality,
+        addressRegion: SITE.address.addressRegion,
+        postalCode: SITE.address.postalCode,
+        addressCountry: SITE.address.addressCountry,
+      },
+      sameAs: SITE.sameAs,
+      knowsAbout: [
+        'PACS Radiologi',
+        'Radiology Information System (RIS)',
+        'Integrasi SATUSEHAT FHIR Kemenkes',
+        'Teleradiologi Indonesia',
+        'DICOM 3.0 & HL7 FHIR R4',
+        'UU PDP No. 27 Tahun 2022',
+      ],
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${SITE.url}/#website`,
+      url: `${SITE.url}/`,
+      name: 'Senalogy — Platform Radiologi Digital Indonesia',
+      publisher: { '@id': `${SITE.url}/#org` },
+      inLanguage: ['id-ID', 'en'],
+    },
+  ],
+};
+---
+
+<!doctype html>
+<html lang={lang === 'en' ? 'en' : 'id-ID'}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+
+    {idHref && <link rel="alternate" hreflang="id-ID" href={idHref} />}
+    {enHref && <link rel="alternate" hreflang="en" href={enHref} />}
+    {idHref && <link rel="alternate" hreflang="x-default" href={idHref} />}
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:locale" content={lang === 'en' ? 'en_US' : 'id_ID'} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <JsonLd data={orgAndWebsiteSchema} />
+    {extraSchema && <JsonLd data={extraSchema} />}
+  </head>
+  <body class="min-h-screen bg-clinical-canvas text-clinical-ink antialiased">
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-clinical-teal focus:px-4 focus:py-2 focus:text-white"
+    >
+      {lang === 'en' ? 'Skip to main content' : 'Langsung ke konten utama'}
+    </a>
+
+    <Header
+      lang={lang}
+      currentPath={canonicalPath}
+      altHref={lang === 'en' ? altIdPath ?? '/' : altEnPath ?? '/en/'}
+    />
+
+    <main id="main-content">
+      <slot />
+    </main>
+
+    <Footer lang={lang} currentPath={canonicalPath} />
+
+    <!-- Desktop floating WhatsApp button -->
+    <a
+      id="wa-float"
+      href={floatWaUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      data-wa
+      data-pos="float"
+      class="fixed bottom-5 right-5 z-50 hidden items-center gap-2 rounded-full bg-[#25D366] px-4 py-3 text-sm font-semibold text-slate-950 shadow-lg transition hover:bg-[#1ebe5d] md:inline-flex"
+    >
+      <span>{lang === 'en' ? 'Discuss PACS on WhatsApp' : 'Diskusi PACS via WhatsApp'}</span>
+    </a>
+
+    <!-- Mobile sticky conversion bar (>= 44x44px tap targets) -->
+    <div class="fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 gap-2 border-t border-slate-200 bg-white/95 p-2.5 backdrop-blur md:hidden">
+      <a
+        href={SITE.calendarUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="flex min-h-[44px] items-center justify-center rounded-lg bg-clinical-teal px-3 text-xs font-semibold text-white"
+      >
+        {lang === 'en' ? 'Book Demo' : 'Jadwalkan Demo'}
+      </a>
+      <a
+        href={mobileWaUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        data-wa
+        data-pos="mobile-bar"
+        class="flex min-h-[44px] items-center justify-center rounded-lg bg-[#25D366] px-3 text-xs font-semibold text-slate-950"
+      >
+        WhatsApp Tim Klinis
+      </a>
+    </div>
+
+    <!-- Lightweight GA4 / GTM click_whatsapp & UTM/AI-referrer attribution -->
+    <script is:inline>
+      (function () {
+        var NUM = '6287888871011';
+        try {
+          var params = new URLSearchParams(location.search);
+          var utmKeys = ['utm_source', 'utm_medium', 'utm_campaign'];
+          utmKeys.forEach(function (k) {
+            if (params.get(k)) sessionStorage.setItem('senalogy_' + k, params.get(k));
+          });
+          if (document.referrer && !sessionStorage.getItem('senalogy_ref')) {
+            sessionStorage.setItem('senalogy_ref', document.referrer);
+          }
+        } catch (e) {}
+
+        document.addEventListener('click', function (e) {
+          var target = e.target;
+          if (!(target instanceof Element)) return;
+          var a = target.closest('a[href*="wa.me/' + NUM + '"]');
+          if (!a) return;
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({
+            event: 'click_whatsapp',
+            page_path: location.pathname,
+            cta_position: a.getAttribute('data-pos') || 'unknown',
+            utm_source: sessionStorage.getItem('senalogy_utm_source') || '(direct)',
+            initial_referrer: sessionStorage.getItem('senalogy_ref') || '(none)',
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>

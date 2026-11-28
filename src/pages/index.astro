@@ -1,0 +1,336 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ClinicalSimulator from '@/components/islands/ClinicalSimulator';
+import WhatsAppCtaBlock from '@/components/WhatsAppCtaBlock.astro';
+import { CORE_PRODUCTS, ECOSYSTEM_MODULES, SITE } from '@/data/site';
+import { buildWhatsAppUrl } from '@/utils/whatsapp';
+
+const heroWaUrl = buildWhatsAppUrl({ page: 'home', pos: 'hero' });
+const pricingWaUrl = buildWhatsAppUrl({
+  page: 'home',
+  pos: 'pricing-callout',
+  message: 'Halo Senalogy, saya ingin mengetahui penawaran harga PACS & RIS untuk fasilitas kesehatan kami.',
+});
+
+const faqs = [
+  {
+    q: 'Apa itu PACS dan apa fungsinya untuk rumah sakit atau klinik?',
+    a: 'PACS (Picture Archiving and Communication System) adalah sistem untuk menyimpan, mengirim, dan menampilkan citra radiologi (DICOM) secara digital sehingga rumah sakit dan klinik tidak lagi bergantung pada film cetak atau CD.',
+  },
+  {
+    q: 'Apa perbedaan PACS cloud dan PACS on-premise (sovereign local)?',
+    a: 'PACS cloud dijalankan pada node cloud privat terkelola tanpa perlu membeli dan merawat server fisik sendiri, sedangkan PACS on-premise (sovereign local) ditempatkan pada infrastruktur lokal rumah sakit untuk kontrol jaringan internal penuh.',
+  },
+  {
+    q: 'Apakah PACS Senalogy dapat menerima citra dari semua merek modalitas?',
+    a: 'Selama modalitas radiologi (CR, DR, CT-Scan, MRI, USG, atau mamografi) mendukung standar DICOM, citra dapat dikirim ke VISTA PACS melalui AXON Modality Linker. Tim kami akan memverifikasi daftar modalitas fasilitas Anda pada sesi demo.',
+  },
+  {
+    q: 'Bagaimana integrasi radiologi ke SIMRS dan SATUSEHAT dilakukan?',
+    a: 'AXON menghubungkan modalitas, PACS, dan SIMRS menggunakan standar DICOM 3.0 serta HL7 v2 dan FHIR R4 agar data pemeriksaan radiologi (seperti ImagingStudy dan DiagnosticReport) siap disinkronkan ke ekosistem SATUSEHAT.',
+  },
+  {
+    q: 'Bagaimana skema harga PACS dan RIS Senalogy?',
+    a: 'Senalogy menggunakan skema paket berbasis volume studi (Silver, Gold, dan Platinum) baik untuk mode Cloud maupun Sovereign Local. Hubungi tim kami melalui WhatsApp dengan informasi jenis fasilitas dan estimasi studi per bulan untuk penawaran resmi.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: f.a,
+    },
+  })),
+};
+---
+
+<BaseLayout
+  title="Senalogy: PACS, RIS & AI Radiologi untuk RS Indonesia"
+  description="Platform radiologi digital terintegrasi: PACS cloud & lokal (VISTA), RIS (APEX), dan integrasi SATUSEHAT & SIMRS (AXON). Jadwalkan demo atau diskusi via WhatsApp."
+  lang="id"
+  canonicalPath="/"
+  altIdPath="/"
+  altEnPath="/en/"
+  extraSchema={faqSchema}
+>
+  <!-- Split-screen clinical hero -->
+  <section class="border-b border-slate-200/80 bg-white">
+    <div class="mx-auto grid max-w-7xl items-center gap-10 px-4 py-12 sm:px-6 lg:grid-cols-12 lg:py-20 lg:px-8">
+      <div class="lg:col-span-6">
+        <p class="inline-flex items-center gap-2 rounded-full border border-teal-200 bg-teal-50 px-3 py-1 font-mono text-xs font-semibold text-teal-800">
+          DICOM 3.0 · HL7 v2 / FHIR R4 · SATUSEHAT READY
+        </p>
+        <h1 class="mt-5 font-display text-3xl font-extrabold leading-tight text-slate-950 sm:text-5xl">
+          Platform Radiologi Digital untuk Rumah Sakit dan Klinik di Indonesia
+        </h1>
+        <p class="mt-5 text-base leading-relaxed text-slate-600 sm:text-lg">
+          Senalogy adalah penyedia platform radiologi digital di Indonesia yang menghubungkan PACS cloud dan lokal (VISTA), RIS (APEX), integrasi modalitas & SATUSEHAT (AXON), teleradiologi, serta AI klinis dalam satu alur kerja terpadu.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center gap-3">
+          <a
+            href={heroWaUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-wa
+            data-pos="hero"
+            class="clinical-btn-wa"
+          >
+            Diskusi PACS via WhatsApp
+          </a>
+          <a
+            href={SITE.calendarUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="clinical-btn-primary"
+          >
+            Jadwalkan Demo 30 Menit
+          </a>
+          <a href="/solusi/" class="clinical-btn-secondary">
+            Lihat Semua Solusi
+          </a>
+        </div>
+
+        <dl class="mt-10 grid grid-cols-3 gap-4 border-t border-slate-200 pt-6">
+          <div>
+            <dt class="font-mono text-[11px] uppercase tracking-wider text-slate-500">Viewer Web</dt>
+            <dd class="mt-1 font-display text-sm font-bold text-slate-900">Tanpa Instalasi</dd>
+          </div>
+          <div>
+            <dt class="font-mono text-[11px] uppercase tracking-wider text-slate-500">Deployment</dt>
+            <dd class="mt-1 font-display text-sm font-bold text-slate-900">Cloud & Lokal</dd>
+          </div>
+          <div>
+            <dt class="font-mono text-[11px] uppercase tracking-wider text-slate-500">Standar</dt>
+            <dd class="mt-1 font-display text-sm font-bold text-slate-900">DICOM & FHIR</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="lg:col-span-6">
+        <ClinicalSimulator client:visible lang="id" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 Core Products (paired with Indonesian descriptors) -->
+  <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+    <div class="max-w-3xl">
+      <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">
+        Tiga Pilar Utama Ekosistem Senalogy
+      </p>
+      <h2 class="mt-2 font-display text-2xl font-bold text-slate-950 sm:text-3xl">
+        Apa saja produk inti dalam platform radiologi Senalogy?
+      </h2>
+      <p class="mt-3 text-base leading-relaxed text-slate-600">
+        Platform Senalogy terdiri dari tiga produk inti yang saling terhubung: VISTA untuk PACS dan viewer DICOM berbasis web, APEX untuk sistem informasi radiologi (RIS), serta AXON untuk integrasi modalitas, SIMRS, dan SATUSEHAT.
+      </p>
+    </div>
+
+    <div class="mt-10 grid gap-6 md:grid-cols-3">
+      {CORE_PRODUCTS.map((product) => (
+        <article class="clinical-card flex flex-col justify-between p-6">
+          <div>
+            <span class="inline-block rounded-md bg-slate-900 px-2.5 py-1 font-mono text-xs font-semibold text-teal-400">
+              {product.code}
+            </span>
+            <h3 class="mt-4 font-display text-xl font-bold text-slate-950">{product.name}</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">{product.taglineId}</p>
+            <ul class="mt-4 space-y-2 border-t border-slate-100 pt-4 text-sm text-slate-700">
+              {product.highlights.map((h) => (
+                <li class="flex items-start gap-2">
+                  <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-clinical-teal"></span>
+                  <span>{h}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div class="mt-6 pt-2">
+            <a
+              href={product.href}
+              class="inline-flex items-center text-sm font-semibold text-clinical-teal hover:text-clinical-teal-hover"
+            >
+              Pelajari {product.code} &rarr;
+            </a>
+          </div>
+        </article>
+      ))}
+    </div>
+
+    <!-- Ecosystem Add-on Modules -->
+    <div class="mt-10 rounded-xl border border-slate-200 bg-white p-6">
+      <p class="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500">
+        Modul Ekosistem Terintegrasi
+      </p>
+      <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {ECOSYSTEM_MODULES.map((m) => (
+          <div class="rounded-lg border border-slate-100 bg-slate-50 p-4">
+            <p class="font-mono text-xs font-bold text-clinical-teal">{m.code}</p>
+            <p class="mt-1 font-display text-sm font-bold text-slate-900">{m.name}</p>
+            <p class="mt-1 text-xs leading-relaxed text-slate-600">{m.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Cloud vs Sovereign Local & Who It's For -->
+  <section class="border-y border-slate-200/80 bg-white py-16">
+    <div class="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
+      <div class="lg:col-span-6">
+        <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">
+          Arsitektur Fleksibel
+        </p>
+        <h2 class="mt-2 font-display text-2xl font-bold text-slate-950 sm:text-3xl">
+          Mengapa memilih PACS Cloud atau Sovereign Local?
+        </h2>
+        <p class="mt-3 text-base leading-relaxed text-slate-600">
+          Tanpa harus membeli server fisik di awal, fasilitas kesehatan dapat menggunakan VISTA PACS Cloud pada node cloud privat khusus dengan failover berlapis. Untuk rumah sakit yang mensyaratkan penyimpanan internal penuh, tersedia pula mode Sovereign Local PACS.
+        </p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="/bandingkan/cloud-pacs-vs-on-premise-pacs/" class="clinical-btn-secondary">
+            Bandingkan Cloud vs On-Premise
+          </a>
+          <a href="/tools/kalkulator-roi-pacs/" class="clinical-btn-secondary">
+            Hitung Estimasi Penyimpanan PACS
+          </a>
+        </div>
+      </div>
+
+      <div class="grid gap-4 sm:grid-cols-2 lg:col-span-6">
+        {[
+          {
+            title: 'Rumah Sakit Tipe A, B, C & D',
+            desc: 'Integrasi penuh modalitas, SIMRS, dan kesiapan SATUSEHAT dengan pelaporan RIS terstruktur.',
+          },
+          {
+            title: 'Klinik Utama & Pratama',
+            desc: 'Mulai radiologi digital tanpa investasi server besar melalui PACS cloud berbasis volume studi.',
+          },
+          {
+            title: 'Pusat Diagnostik & Lab MCU',
+            desc: 'Viewer web cepat untuk distribusi hasil digital pasien dan kolaborasi dokter perujuk.',
+          },
+          {
+            title: 'Jaringan RS Multi-Cabang',
+            desc: 'Tingkat Platinum untuk konsolidasi basis data multi-lokasi dan teleradiologi lintas cabang.',
+          },
+        ].map((seg) => (
+          <div class="rounded-xl border border-slate-200 bg-slate-50/80 p-5">
+            <h3 class="font-display text-base font-bold text-slate-900">{seg.title}</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">{seg.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-step workflow -->
+  <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+    <div class="max-w-3xl">
+      <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">
+        Alur Implementasi
+      </p>
+      <h2 class="mt-2 font-display text-2xl font-bold text-slate-950 sm:text-3xl">
+        Bagaimana tahapan implementasi PACS dan RIS di fasilitas Anda?
+      </h2>
+      <p class="mt-3 text-base leading-relaxed text-slate-600">
+        Proses implementasi dimulai dari pemetaan modalitas dan volume studi via WhatsApp, dilanjutkan demo teknis 30 menit, koneksi modalitas dan SIMRS, hingga pelatihan radiografer serta dokter radiologi.
+      </p>
+    </div>
+
+    <ol class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      {[
+        {
+          step: '01',
+          title: 'Diskusi Kebutuhan',
+          desc: 'Sampaikan jenis fasilitas, merek modalitas, SIMRS yang digunakan, dan estimasi studi per bulan via WhatsApp.',
+        },
+        {
+          step: '02',
+          title: 'Demo & Penilaian Integrasi',
+          desc: 'Sesi demo 30 menit viewer web VISTA, worklist APEX, dan alur bridging AXON ke SIMRS/SATUSEHAT.',
+        },
+        {
+          step: '03',
+          title: 'Implementasi & Migrasi',
+          desc: 'Konfigurasi node Cloud atau Sovereign Local, koneksi DICOM modalitas, dan rencana migrasi arsip lama.',
+        },
+        {
+          step: '04',
+          title: 'Pelatihan & Dukungan',
+          desc: 'Pendampingan tim radiografer, dokter spesialis radiologi, dan tim IT rumah sakit saat go-live.',
+        },
+      ].map((s) => (
+        <li class="clinical-card p-6">
+          <span class="font-mono text-xs font-bold text-clinical-teal">LANGKAH {s.step}</span>
+          <h3 class="mt-2 font-display text-lg font-bold text-slate-950">{s.title}</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">{s.desc}</p>
+        </li>
+      ))}
+    </ol>
+
+    <!-- Pricing Callout -> Always Call to WhatsApp -->
+    <div class="mt-10 flex flex-col items-start justify-between gap-6 rounded-xl border border-teal-200 bg-teal-50/70 p-6 sm:flex-row sm:items-center sm:p-8">
+      <div>
+        <p class="font-mono text-xs font-semibold uppercase tracking-wider text-teal-800">
+          Skema Harga Berbasis Volume Studi
+        </p>
+        <h3 class="mt-1 font-display text-xl font-bold text-slate-950">
+          Butuh estimasi biaya paket Silver, Gold, atau Platinum?
+        </h3>
+        <p class="mt-1 max-w-2xl text-sm text-slate-700">
+          Seluruh penawaran harga disesuaikan dengan mode deployment (Cloud atau Sovereign Local) dan volume studi fasilitas Anda. Hubungi tim kami langsung via WhatsApp.
+        </p>
+      </div>
+      <div class="flex shrink-0 flex-wrap gap-3">
+        <a
+          href={pricingWaUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-wa
+          data-pos="home-pricing"
+          class="clinical-btn-wa"
+        >
+          Tanya Harga via WhatsApp
+        </a>
+        <a href="/harga/" class="clinical-btn-secondary">Lihat Skema Paket</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section matching FAQPage JSON-LD -->
+  <section class="border-t border-slate-200/80 bg-white py-16">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">
+        Pertanyaan Umum
+      </p>
+      <h2 class="mt-2 font-display text-2xl font-bold text-slate-950 sm:text-3xl">
+        FAQ PACS, RIS, dan Integrasi SATUSEHAT
+      </h2>
+      <div class="mt-8 space-y-4">
+        {faqs.map((item) => (
+          <details class="clinical-card group p-5">
+            <summary class="cursor-pointer list-none font-display text-base font-bold text-slate-900">
+              {item.q}
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600">{item.a}</p>
+          </details>
+        ))}
+      </div>
+
+      <WhatsAppCtaBlock
+        stage="BOFU"
+        page="home"
+        pos="home-bottom"
+        moneyPageHref="/audit-gratis/"
+        moneyPageLabel="Atau minta Audit Gratis SATUSEHAT"
+      />
+    </div>
+  </section>
+</BaseLayout>

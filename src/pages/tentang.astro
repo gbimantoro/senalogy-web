@@ -1,0 +1,60 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import WhatsAppCtaBlock from '@/components/WhatsAppCtaBlock.astro';
+import { SITE } from '@/data/site';
+---
+
+<BaseLayout
+  title="Tentang Senalogy (PT Senalogy Mitra Gemilang) — Radiologi Digital Indonesia"
+  description="Mengenal PT Senalogy Mitra Gemilang (Senalogy): misi membangun ekosistem radiologi digital PACS, RIS, dan integrasi SATUSEHAT untuk rumah sakit dan klinik di Indonesia."
+  canonicalPath="/tentang/"
+>
+  <section class="mx-auto max-w-4xl px-4 py-14 sm:px-6 lg:px-8">
+    <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">
+      Tentang Perusahaan
+    </p>
+    <h1 class="mt-2 font-display text-3xl font-extrabold text-slate-950 sm:text-4xl">
+      Tentang Senalogy ({SITE.legalName})
+    </h1>
+    <p class="mt-4 text-base leading-relaxed text-slate-700">
+      Senalogy adalah perusahaan teknologi kesehatan di Indonesia di bawah entitas {SITE.legalName} yang berfokus membangun ekosistem radiologi digital terintegrasi — menghubungkan PACS (VISTA), RIS (APEX), dan interoperabilitas modalitas/SIMRS/SATUSEHAT (AXON) agar fasilitas kesehatan di seluruh Indonesia dapat menjalankan layanan radiologi digital secara andal.
+    </p>
+
+    <div class="mt-8 grid gap-6 md:grid-cols-2">
+      <div class="clinical-card p-6">
+        <h2 class="font-display text-lg font-bold text-slate-950">Pendekatan Klinis &amp; Teknis</h2>
+        <p class="mt-2 text-sm leading-relaxed text-slate-600">
+          Setiap modul dan publikasi edukasi Senalogy dikembangkan bersama praktisi medis dan tim rekayasa Health-IT (termasuk penelaahan medis oleh {SITE.medicalReviewer}) agar selaras dengan realitas operasional instalasi radiologi serta regulasi kesehatan Indonesia.
+        </p>
+      </div>
+
+      <div class="clinical-card p-6">
+        <h2 class="font-display text-lg font-bold text-slate-950">Identitas &amp; Kantor Resmi</h2>
+        <dl class="mt-3 space-y-2 text-sm text-slate-700">
+          <div>
+            <dt class="font-mono text-xs uppercase text-slate-500">Entitas</dt>
+            <dd class="font-semibold">{SITE.legalName}</dd>
+          </div>
+          <div>
+            <dt class="font-mono text-xs uppercase text-slate-500">Alamat</dt>
+            <dd>{SITE.address.full}</dd>
+          </div>
+          <div>
+            <dt class="font-mono text-xs uppercase text-slate-500">Email &amp; WhatsApp</dt>
+            <dd>{SITE.email} · {SITE.whatsappDisplay}</dd>
+          </div>
+          <div>
+            <dt class="font-mono text-xs uppercase text-slate-500">Instagram</dt>
+            <dd>
+              <a href={SITE.instagramUrl} target="_blank" rel="noopener noreferrer" class="text-clinical-teal hover:underline">
+                @senalogy_radiology
+              </a>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+
+    <WhatsAppCtaBlock stage="MOFU" page="/tentang/" pos="about-bottom" />
+  </section>
+</BaseLayout>

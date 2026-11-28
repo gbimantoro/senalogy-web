@@ -1,0 +1,193 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { SITE } from '@/data/site';
+import { buildPricingWhatsAppUrl } from '@/utils/whatsapp';
+
+const tiers = [
+  {
+    name: 'Silver',
+    subtitle: 'Klinik Utama, Pratama & RS Kecil',
+    volume: 'Hingga 1.000 studi / bulan',
+    deployment: 'Cloud PACS Privat (Zero-CapEx)',
+    features: [
+      'VISTA Web Viewer DICOM 3.0 tanpa instalasi',
+      'Koneksi modalitas DICOM via AXON',
+      'Arsip studi terkelola dengan backup otomatis',
+      'Portal hasil digital pasien (PAVI / VISU)',
+    ],
+    featured: false,
+  },
+  {
+    name: 'Gold',
+    subtitle: 'Rumah Sakit Tipe C, D & Pusat Diagnostik',
+    volume: 'Hingga 2.500 studi / bulan',
+    deployment: 'Cloud PACS atau Sovereign Local',
+    features: [
+      'Semua fitur paket Silver',
+      'APEX RIS: Modality Worklist (MWL) & pelaporan terstruktur',
+      'Bridging SIMRS (HL7 v2 / FHIR) & kesiapan SATUSEHAT',
+      'Dukungan teleradiologi jarak jauh untuk dokter radiologi',
+    ],
+    featured: true,
+  },
+  {
+    name: 'Platinum',
+    subtitle: 'RS Tipe A/B & Grup RS Multi-Cabang',
+    volume: 'Enterprise / Multi-Lokasi (Custom)',
+    deployment: 'Hybrid-Cloud (AMPHY) atau Sovereign Local HA',
+    features: [
+      'Semua fitur paket Gold',
+      'Konsolidasi basis data multi-cabang & failover berlapis',
+      'Integrasi modul lanjutan (GRANDE 3D / SENAVISION AI)',
+      'Pendampingan migrasi arsip PACS lama & SLA khusus',
+    ],
+    featured: false,
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'Bagaimana cara mendapatkan penawaran harga PACS dan RIS Senalogy?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Seluruh penawaran harga Senalogy diberikan melalui konsultasi WhatsApp resmi (+62 878-8887-1011) berdasarkan jenis fasilitas, mode deployment (Cloud atau Sovereign Local), jumlah modalitas, dan estimasi volume studi per bulan.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Apa saja komponen yang memengaruhi biaya implementasi PACS?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Komponen utama meliputi mode deployment (Cloud berbasis langganan vs Sovereign Local), estimasi volume studi per bulan, kebutuhan modul RIS atau integrasi SIMRS/SATUSEHAT, serta kebutuhan migrasi arsip dari sistem lama.',
+      },
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="Harga PACS & RIS Cloud: Skema Paket Berbasis Volume Studi — Senalogy"
+  description="Pahami skema paket Silver, Gold, dan Platinum untuk Cloud PACS maupun Sovereign Local PACS Senalogy. Hubungi WhatsApp resmi kami untuk penawaran harga sesuai volume studi RS Anda."
+  canonicalPath="/harga/"
+  extraSchema={faqSchema}
+>
+  <section class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+    <div class="max-w-3xl">
+      <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">
+        Skema Paket &amp; Penawaran
+      </p>
+      <h1 class="mt-2 font-display text-3xl font-extrabold text-slate-950 sm:text-4xl">
+        Skema Paket PACS &amp; RIS Berbasis Volume Studi
+      </h1>
+      <p class="mt-4 text-base leading-relaxed text-slate-600">
+        Biaya PACS dan RIS Senalogy disesuaikan dengan mode deployment (Cloud PACS atau Sovereign Local) serta volume pemeriksaan bulanan fasilitas Anda. Untuk menjaga akurasi penawaran tanpa biaya tersembunyi, seluruh estimasi harga dikonsultasikan langsung via WhatsApp resmi Senalogy.
+      </p>
+    </div>
+
+    <div class="mt-10 grid gap-6 lg:grid-cols-3">
+      {tiers.map((tier) => (
+        <article
+          class:list={[
+            'flex flex-col justify-between rounded-2xl border p-7',
+            tier.featured
+              ? 'border-clinical-teal bg-slate-950 text-white shadow-xl'
+              : 'border-slate-200 bg-white text-slate-900',
+          ]}
+        >
+          <div>
+            <div class="flex items-center justify-between">
+              <h2 class="font-display text-2xl font-extrabold">{tier.name}</h2>
+              {tier.featured && (
+                <span class="rounded-full bg-teal-500/20 px-3 py-1 font-mono text-[11px] font-semibold text-teal-300">
+                  Paling Banyak Dipilih
+                </span>
+              )}
+            </div>
+            <p class:list={['mt-1 text-sm', tier.featured ? 'text-slate-300' : 'text-slate-600']}>
+              {tier.subtitle}
+            </p>
+
+            <div
+              class:list={[
+                'mt-5 rounded-xl border p-4',
+                tier.featured ? 'border-slate-800 bg-slate-900' : 'border-slate-200 bg-slate-50',
+              ]}
+            >
+              <p class="font-mono text-xs uppercase tracking-wider text-teal-500">Kapasitas Studi</p>
+              <p class="mt-1 font-display text-lg font-bold">{tier.volume}</p>
+              <p class:list={['mt-1 text-xs', tier.featured ? 'text-slate-400' : 'text-slate-500']}>
+                {tier.deployment}
+              </p>
+            </div>
+
+            <ul class="mt-6 space-y-2.5 text-sm">
+              {tier.features.map((feat) => (
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-500"></span>
+                  <span class={tier.featured ? 'text-slate-200' : 'text-slate-700'}>{feat}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div class="mt-8 space-y-2.5 border-t border-slate-200/20 pt-6">
+            <a
+              href={buildPricingWhatsAppUrl(tier.name, `tier-${tier.name.toLowerCase()}`)}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-wa
+              data-pos={`tier-${tier.name.toLowerCase()}`}
+              class="clinical-btn-wa w-full"
+            >
+              Minta Penawaran {tier.name} via WhatsApp
+            </a>
+            <p class:list={['text-center text-xs', tier.featured ? 'text-slate-400' : 'text-slate-500']}>
+              Penawaran resmi dikirim langsung melalui WhatsApp Senalogy.
+            </p>
+          </div>
+        </article>
+      ))}
+    </div>
+
+    <!-- What affects pricing -->
+    <div class="mt-14 grid gap-8 lg:grid-cols-12">
+      <div class="clinical-card p-6 sm:p-8 lg:col-span-7">
+        <h2 class="font-display text-xl font-bold text-slate-950">
+          Data apa yang perlu disiapkan saat meminta penawaran?
+        </h2>
+        <p class="mt-2 text-sm leading-relaxed text-slate-600">
+          Agar tim kami dapat menyiapkan proposal arsitektur dan penawaran yang paling efisien dalam satu kali diskusi, cukup siapkan 4 informasi singkat berikut saat menghubungi WhatsApp:
+        </p>
+        <ol class="mt-4 list-decimal space-y-2 pl-5 text-sm text-slate-700">
+          <li>Jenis fasilitas kesehatan (Rumah Sakit tipe A/B/C/D, klinik, atau pusat diagnostik).</li>
+          <li>Daftar modalitas aktif (CR/DR X-Ray, USG, CT-Scan, MRI, Mamografi) dan perkiraan jumlah studi per bulan.</li>
+          <li>Preferensi arsitektur (Cloud PACS tanpa beli server atau Sovereign Local on-premise).</li>
+          <li>Nama SIMRS yang digunakan saat ini dan kebutuhan bridging SATUSEHAT.</li>
+        </ol>
+      </div>
+
+      <div class="clinical-card flex flex-col justify-between p-6 sm:p-8 lg:col-span-5">
+        <div>
+          <h2 class="font-display text-xl font-bold text-slate-950">
+            Ingin hitung kapasitas arsip terlebih dahulu?
+          </h2>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">
+            Gunakan Kalkulator ROI &amp; Penyimpanan PACS kami untuk memproyeksikan kebutuhan storage 1–5 tahun dan estimasi penghematan film cetak, atau langsung jadwalkan sesi demo 30 menit.
+          </p>
+        </div>
+        <div class="mt-6 flex flex-col gap-3">
+          <a href="/tools/kalkulator-roi-pacs/" class="clinical-btn-secondary w-full">
+            Buka Kalkulator Penyimpanan PACS
+          </a>
+          <a href={SITE.calendarUrl} target="_blank" rel="noopener noreferrer" class="clinical-btn-primary w-full">
+            Jadwalkan Demo di Google Calendar
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

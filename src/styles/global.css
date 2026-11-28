@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F8FAFC;
+    color: #0F172A;
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Clinical surface utilities */
+.clinical-card {
+  @apply bg-white border border-slate-200/80 rounded-xl shadow-[0_1px_2px_rgba(15,23,42,0.04)];
+}
+
+.clinical-btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg bg-clinical-teal px-5 py-3 text-sm font-semibold text-white transition-all hover:bg-clinical-teal-hover active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-clinical-teal/40;
+}
+
+.clinical-btn-wa {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg bg-[#25D366] px-5 py-3 text-sm font-semibold text-slate-950 transition-all hover:bg-[#1ebe5d] active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-[#25D366]/50;
+}
+
+.clinical-btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 transition-all hover:border-slate-400 hover:bg-slate-50 active:scale-[0.98];
+}

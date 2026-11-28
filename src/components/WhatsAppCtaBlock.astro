@@ -1,0 +1,100 @@
+---
+import { SITE } from '@/data/site';
+import { buildWhatsAppUrl } from '@/utils/whatsapp';
+
+interface Props {
+  stage?: 'TOFU' | 'MOFU' | 'BOFU';
+  page: string;
+  pos?: string;
+  topic?: string;
+  moneyPageHref?: string;
+  moneyPageLabel?: string;
+  lang?: 'id' | 'en';
+}
+
+const {
+  stage = 'MOFU',
+  page,
+  pos = 'inline-cta',
+  topic,
+  moneyPageHref,
+  moneyPageLabel,
+  lang = 'id',
+} = Astro.props;
+
+const copyId = {
+  TOFU: {
+    eyebrow: 'Konsultasi Radiologi Digital',
+    title: 'Ingin tahu apakah PACS cocok untuk fasilitas Anda?',
+    desc: 'Diskusikan kondisi modalitas, alur kerja radiologi, dan kesiapan integrasi fasilitas Anda bersama tim teknis dan klinis Senalogy.',
+    waLabel: 'Tanya via WhatsApp',
+  },
+  MOFU: {
+    eyebrow: 'Evaluasi Teknis & Kesiapan',
+    title: topic
+      ? `Butuh panduan teknis dan checklist untuk ${topic}?`
+      : 'Dapatkan panduan teknis dan konsultasi singkat untuk fasilitas Anda',
+    desc: 'Tim Senalogy membantu memetakan kebutuhan PACS, RIS, koneksi modalitas DICOM, hingga kesiapan integrasi SATUSEHAT.',
+    waLabel: 'Diskusi via WhatsApp',
+  },
+  BOFU: {
+    eyebrow: 'Langkah Implementasi & Penawaran',
+    title: 'Diskusikan kebutuhan PACS & RIS Anda bersama konsultan Senalogy',
+    desc: 'Sebutkan jenis fasilitas (RS, klinik, atau pusat diagnostik) serta perkiraan jumlah pemeriksaan per bulan untuk mendapatkan rekomendasi arsitektur dan penawaran.',
+    waLabel: 'Minta Penawaran via WhatsApp',
+  },
+}[stage];
+
+const copyEn = {
+  eyebrow: 'Digital Radiology Consultation',
+  title: 'Ready to modernize your PACS, RIS, and SATUSEHAT workflow?',
+  desc: 'Share your facility type, modality mix, and monthly study volume with our clinical and health-IT specialists for a tailored architecture proposal.',
+  waLabel: 'Discuss via WhatsApp',
+};
+
+const active = lang === 'en' ? copyEn : copyId;
+const waUrl = buildWhatsAppUrl({
+  page,
+  pos,
+  message:
+    lang === 'en'
+      ? 'Hello Senalogy, I would like to discuss PACS, RIS, or SATUSEHAT integration for our healthcare facility.'
+      : topic
+        ? `Halo Senalogy, saya ingin berdiskusi mengenai ${topic} dan solusi PACS/RIS untuk fasilitas kesehatan kami.`
+        : 'Halo Senalogy, saya ingin berdiskusi tentang solusi PACS/RIS dan meminta penawaran untuk fasilitas kesehatan kami.',
+});
+---
+
+<aside class="my-10 rounded-xl border border-slate-200 bg-slate-900 p-6 text-white sm:p-8">
+  <p class="font-mono text-xs uppercase tracking-wider text-teal-400">{active.eyebrow}</p>
+  <h3 class="mt-2 font-display text-xl font-bold text-white sm:text-2xl">{active.title}</h3>
+  <p class="mt-2 max-w-2xl text-sm leading-relaxed text-slate-300">{active.desc}</p>
+  <div class="mt-6 flex flex-wrap items-center gap-3">
+    <a
+      href={waUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      data-wa
+      data-pos={pos}
+      class="clinical-btn-wa"
+    >
+      {active.waLabel}
+    </a>
+    <a
+      href={SITE.calendarUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="inline-flex items-center justify-center rounded-lg border border-slate-600 bg-slate-800 px-5 py-3 text-sm font-semibold text-white transition hover:border-teal-400 hover:bg-slate-700"
+    >
+      {lang === 'en' ? 'Book 30-Min Demo' : 'Jadwalkan Demo 30 Menit'}
+    </a>
+    {moneyPageHref && moneyPageLabel && (
+      <a
+        href={moneyPageHref}
+        class="inline-flex items-center text-sm font-medium text-teal-300 underline decoration-teal-500/60 underline-offset-4 hover:text-teal-200"
+      >
+        {moneyPageLabel}
+      </a>
+    )}
+  </div>
+</aside>

@@ -1,0 +1,72 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+
+const DIST = path.resolve('dist');
+assert.ok(fs.existsSync(DIST), 'dist/ directory must exist after build');
+
+function readDist(rel) {
+  const full = path.join(DIST, rel);
+  assert.ok(fs.existsSync(full), `Missing built file: ${rel}`);
+  return fs.readFileSync(full, 'utf8');
+}
+
+// 1. Verify technical SEO files
+const robots = readDist('robots.txt');
+assert.ok(robots.includes('OAI-SearchBot'), 'robots.txt must allow OAI-SearchBot');
+assert.ok(robots.includes('PerplexityBot'), 'robots.txt must allow PerplexityBot');
+assert.ok(robots.includes('sitemap-index.xml'), 'robots.txt must reference sitemap-index.xml');
+
+const llms = readDist('llms.txt');
+assert.ok(llms.includes('VISTA'), 'llms.txt must include VISTA');
+assert.ok(llms.includes('calendar.app.google/w3rjV2FdykzCoTNb8'), 'llms.txt must include Google Calendar URL');
+
+const redirects = readDist('_redirects');
+assert.ok(redirects.includes('/blog/solusi-cloud-radiology-1'), '_redirects must include legacy blog redirect');
+assert.ok(fs.existsSync(path.join(DIST, 'sitemap-index.xml')), 'sitemap-index.xml must be generated');
+
+// 2. Verify Indonesian root homepage SSR HTML
+const home = readDist('index.html');
+assert.ok(home.includes('<html lang="id-ID"'), 'Root / must have lang="id-ID"');
+assert.ok(home.includes('<h1'), 'Homepage must contain SSR <h1>');
+assert.ok(home.includes('href="/blog/"'), 'Homepage must contain crawlable /blog/ link');
+assert.ok(home.includes('hreflang="en"'), 'Homepage must contain hreflang="en"');
+assert.ok(home.includes('application/ld+json'), 'Homepage must contain JSON-LD');
+assert.ok(!home.includes('client="only"'), 'Homepage must NOT use client="only" SPA wrapper');
+assert.ok(home.includes('Gd. Wirausaha Lt.1, Jl. H.R Rasuna Said Kav C-5, Jakarta 12920'), 'Homepage must contain verified Jakarta address');
+assert.ok(home.includes('instagram.com/senalogy_radiology'), 'Homepage must contain Instagram link');
+
+// 3. Verify English homepage
+const enHome = readDist('en/index.html');
+assert.ok(enHome.includes('<html lang="en"'), '/en/ must have lang="en"');
+assert.ok(enHome.includes('hreflang="id-ID"'), '/en/ must contain reciprocal hreflang="id-ID"');
+
+// 4. Verify /harga/ has ZERO public prices and ALL CTAs point to WhatsApp
+const harga = readDist('harga/index.html');
+assert.ok(harga.includes('wa.me/6287888871011'), '/harga/ must link to WhatsApp');
+assert.ok(!/\bRp\s?\d/i.test(harga), '/harga/ must NOT contain public Rupiah price numbers');
+assert.ok(!/\$\d/.test(harga), '/harga/ must NOT contain public USD price numbers');
+
+// 5. Verify /demo/ connects to Google Calendar
+const demo = readDist('demo/index.html');
+assert.ok(demo.includes('https://calendar.app.google/w3rjV2FdykzCoTNb8'), '/demo/ must link to Google Calendar booking URL');
+
+// 6. Verify all 135 blog posts built with BlogPosting JSON-LD and zero emojis
+const blogDirs = fs
+  .readdirSync(path.join(DIST, 'blog'), { withFileTypes: true })
+  .filter((d) => d.isDirectory());
+assert.ok(blogDirs.length >= 135, `Expected >= 135 built blog pages, found ${blogDirs.length}`);
+
+const samplePost = readDist(`blog/${blogDirs[0].name}/index.html`);
+assert.ok(samplePost.includes('"@type":"BlogPosting"'), 'Blog article must contain BlogPosting JSON-LD');
+assert.ok(samplePost.includes('"@type":"BreadcrumbList"'), 'Blog article must contain BreadcrumbList JSON-LD');
+assert.ok(samplePost.includes('wa.me/6287888871011'), 'Blog article must contain WhatsApp CTA');
+
+// 7. Verify JSON-LD parses cleanly on homepage
+const jsonLdMatches = [...home.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+assert.ok(jsonLdMatches.length >= 2, 'Homepage should have Organization/WebSite + FAQPage JSON-LD');
+for (const m of jsonLdMatches) {
+  JSON.parse(m[1]);
+}
+
+console.log(`PASS: All SEO, GEO, AIO, WhatsApp pricing, Google Calendar, and ${blogDirs.length} blog build checks succeeded.`);

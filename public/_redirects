@@ -1,0 +1,29 @@
+# Cloudflare Pages 301 Permanent Redirects
+
+# Trailing slash & sitemap aliases
+/blog /blog/ 301
+/sitemap.xml /sitemap-index.xml 301
+
+# Legacy blog slug redirect (high-impression GSC URL)
+/blog/solusi-cloud-radiology-1 /blog/cloud-pacs-vs-on-premise-mana-yang-tepat-untuk-rs-anda/ 301
+/blog/solusi-cloud-radiology-1/ /blog/cloud-pacs-vs-on-premise-mana-yang-tepat-untuk-rs-anda/ 301
+
+# Clean commercial route aliases from SEO pack
+/pacs-cloud /solusi/cloud-pacs/ 301
+/pacs-cloud/ /solusi/cloud-pacs/ 301
+/ris-rumah-sakit /solusi/ris/ 301
+/ris-rumah-sakit/ /solusi/ris/ 301
+/integrasi-satusehat /solusi/integrasi-satusehat-simrs/ 301
+/integrasi-satusehat/ /solusi/integrasi-satusehat-simrs/ 301
+/perbandingan/pacs-cloud-vs-on-premise /bandingkan/cloud-pacs-vs-on-premise-pacs/ 301
+/perbandingan/pacs-cloud-vs-on-premise/ /bandingkan/cloud-pacs-vs-on-premise-pacs/ 301
+
+# Legacy legal English routes -> Indonesian canonical
+/privacy-policy /kebijakan-privasi/ 301
+/privacy-policy/ /kebijakan-privasi/ 301
+/terms-conditions /syarat-ketentuan/ 301
+/terms-conditions/ /syarat-ketentuan/ 301
+
+# /id/ alias -> root Indonesian canonical
+/id / 301
+/id/ / 301

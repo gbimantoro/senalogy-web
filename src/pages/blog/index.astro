@@ -1,0 +1,94 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import WhatsAppCtaBlock from '@/components/WhatsAppCtaBlock.astro';
+
+const posts = (await getCollection('blog')).sort(
+  (a, b) => a.data.article_number - b.data.article_number,
+);
+
+const clusters = Array.from(
+  posts.reduce((map, post) => {
+    const num = post.data.cluster_number;
+    if (!map.has(num)) {
+      map.set(num, { number: num, name: post.data.cluster, posts: [] as typeof posts });
+    }
+    map.get(num)!.posts.push(post);
+    return map;
+  }, new Map<number, { number: number; name: string; posts: typeof posts }>()),
+)
+  .map(([, v]) => v)
+  .sort((a, b) => a.number - b.number);
+---
+
+<BaseLayout
+  title="Blog Radiologi Digital: PACS, RIS, DICOM & SATUSEHAT — Senalogy"
+  description="Kumpulan 135+ artikel panduan praktis untuk manajemen RS, kepala instalasi radiologi, dan tim IT: PACS cloud, RIS, DICOM, integrasi SATUSEHAT, UU PDP, dan teleradiologi."
+  canonicalPath="/blog/"
+>
+  <section class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+    <div class="max-w-3xl">
+      <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">
+        Publikasi Klinis &amp; Health-IT ({posts.length} Artikel)
+      </p>
+      <h1 class="mt-2 font-display text-3xl font-extrabold text-slate-950 sm:text-4xl">
+        Blog Radiologi Digital Indonesia
+      </h1>
+      <p class="mt-3 text-base leading-relaxed text-slate-600">
+        Panduan teknis dan manajerial terstruktur dalam {clusters.length} kluster topik — mencakup integrasi SATUSEHAT, DICOM/HL7, PACS Cloud vs On-Premise, keamanan UU PDP, teleradiologi, SNI 9459:2026, hingga strategi efisiensi rumah sakit.
+      </p>
+    </div>
+
+    <!-- Cluster quick jump navigation -->
+    <nav aria-label="Navigasi Kluster Blog" class="mt-8 flex flex-wrap gap-2">
+      {clusters.map((c) => (
+        <a
+          href={`#kluster-${c.number}`}
+          class="rounded-full border border-slate-200 bg-white px-3.5 py-1.5 font-mono text-xs font-medium text-slate-700 hover:border-clinical-teal hover:text-clinical-teal"
+        >
+          Kluster {c.number} ({c.posts.length})
+        </a>
+      ))}
+    </nav>
+
+    <div class="mt-12 space-y-12">
+      {clusters.map((cluster) => (
+        <section id={`kluster-${cluster.number}`} class="scroll-mt-24">
+          <div class="border-b border-slate-200 pb-3">
+            <h2 class="font-display text-xl font-bold text-slate-950 sm:text-2xl">
+              {cluster.name}
+            </h2>
+          </div>
+          <div class="mt-5 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {cluster.posts.map((post) => (
+              <article class="clinical-card flex flex-col justify-between p-5 transition hover:border-clinical-teal">
+                <div>
+                  <div class="flex items-center justify-between font-mono text-[11px] text-slate-500">
+                    <span>#{String(post.data.article_number).padStart(3, '0')}</span>
+                    <span>{post.data.reading_time}</span>
+                  </div>
+                  <h3 class="mt-2 font-display text-base font-bold leading-snug text-slate-950">
+                    <a href={`/blog/${post.slug}/`} class="hover:text-clinical-teal">
+                      {post.data.title}
+                    </a>
+                  </h3>
+                  <p class="mt-2 line-clamp-3 text-xs leading-relaxed text-slate-600">
+                    {post.data.meta_description}
+                  </p>
+                </div>
+                <div class="mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-xs">
+                  <span class="font-mono text-slate-500">{post.data.date}</span>
+                  <a href={`/blog/${post.slug}/`} class="font-semibold text-clinical-teal hover:underline">
+                    Baca &rarr;
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      ))}
+    </div>
+
+    <WhatsAppCtaBlock stage="MOFU" page="/blog/" pos="blog-index-bottom" />
+  </section>
+</BaseLayout>

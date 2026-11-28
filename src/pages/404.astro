@@ -1,0 +1,24 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Halaman Tidak Ditemukan (404) — Senalogy"
+  description="Halaman yang Anda cari tidak tersedia di situs web Senalogy."
+  canonicalPath="/404/"
+  noindex={true}
+>
+  <section class="mx-auto max-w-2xl px-4 py-24 text-center sm:px-6">
+    <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">HTTP 404</p>
+    <h1 class="mt-2 font-display text-3xl font-extrabold text-slate-950">
+      Halaman Tidak Ditemukan
+    </h1>
+    <p class="mt-4 text-base text-slate-600">
+      Maaf, halaman yang Anda cari mungkin telah dipindahkan atau tautannya sudah berubah.
+    </p>
+    <div class="mt-8 flex flex-wrap justify-center gap-3">
+      <a href="/" class="clinical-btn-primary">Kembali ke Beranda</a>
+      <a href="/blog/" class="clinical-btn-secondary">Jelajahi 135+ Artikel Blog</a>
+    </div>
+  </section>
+</BaseLayout>

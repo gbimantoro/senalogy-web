@@ -1,0 +1,60 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { SITE } from '@/data/site';
+import { buildWhatsAppUrl } from '@/utils/whatsapp';
+
+const waAuditUrl = buildWhatsAppUrl({
+  page: 'audit-gratis',
+  pos: 'audit-primary',
+  message:
+    'Halo Senalogy, saya ingin mengajukan Audit Gratis Kesiapan SATUSEHAT & PACS untuk fasilitas kesehatan kami.',
+});
+---
+
+<BaseLayout
+  title="Audit Gratis Kesiapan SATUSEHAT & PACS Radiologi — Senalogy"
+  description="Dapatkan sesi evaluasi kesiapan modalitas DICOM, SIMRS, dan integrasi SATUSEHAT untuk rumah sakit dan klinik Anda bersama tim teknis Senalogy."
+  canonicalPath="/audit-gratis/"
+>
+  <section class="mx-auto max-w-5xl px-4 py-14 sm:px-6 lg:px-8">
+    <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">
+      Evaluasi Teknis Tanpa Biaya
+    </p>
+    <h1 class="mt-2 font-display text-3xl font-extrabold text-slate-950 sm:text-4xl">
+      Audit Gratis Kesiapan SATUSEHAT &amp; PACS Radiologi
+    </h1>
+    <p class="mt-4 max-w-3xl text-base leading-relaxed text-slate-600">
+      Sesi penilaian selama 30 menit bersama tim Health-IT Senalogy untuk memeriksa kesiapan modalitas DICOM, kompatibilitas SIMRS, kebutuhan penyimpanan, dan langkah teknis menuju integrasi SATUSEHAT.
+    </p>
+
+    <div class="mt-10 grid gap-6 md:grid-cols-2">
+      <div class="clinical-card p-6">
+        <h2 class="font-display text-lg font-bold text-slate-950">Cakupan Audit Kesiapan</h2>
+        <ul class="mt-4 space-y-2.5 text-sm text-slate-700">
+          <li>1. Pemeriksaan dukungan DICOM (C-STORE &amp; MWL) pada modalitas aktif Anda.</li>
+          <li>2. Pemetaan titik bridging antara SIMRS, RIS, dan PACS (HL7 v2 / FHIR R4).</li>
+          <li>3. Checklist kesiapan dokumen dan alur pengiriman ImagingStudy &amp; DiagnosticReport ke SATUSEHAT.</li>
+          <li>4. Rekomendasi arsitektur Cloud PACS vs Sovereign Local sesuai volume studi dan bandwidth faskes.</li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col justify-between rounded-2xl border border-slate-800 bg-clinical-dark p-6 text-white">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-wider text-teal-400">Mulai Evaluasi</p>
+          <h2 class="mt-2 font-display text-xl font-bold">Pilih Cara Tercepat</h2>
+          <p class="mt-2 text-sm text-slate-300">
+            Hubungi kami via WhatsApp untuk mulai checklist awal, atau langsung pilih slot sesi evaluasi pada Google Calendar Senalogy.
+          </p>
+        </div>
+        <div class="mt-6 flex flex-col gap-3">
+          <a href={waAuditUrl} target="_blank" rel="noopener noreferrer" data-wa data-pos="audit-primary" class="clinical-btn-wa w-full">
+            Ajukan Audit via WhatsApp
+          </a>
+          <a href={SITE.calendarUrl} target="_blank" rel="noopener noreferrer" class="clinical-btn-primary w-full">
+            Pilih Jadwal di Google Calendar
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,120 @@
+---
+import { SITE } from '@/data/site';
+import { buildWhatsAppUrl } from '@/utils/whatsapp';
+
+interface Props {
+  lang?: 'id' | 'en';
+  currentPath: string;
+}
+
+const { lang = 'id', currentPath } = Astro.props;
+const waHref = buildWhatsAppUrl({ page: currentPath, pos: 'footer' });
+---
+
+<footer class="border-t border-slate-200 bg-slate-950 pb-24 pt-14 text-slate-300 md:pb-14">
+  <div class="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
+    <div>
+      <a href={lang === 'en' ? '/en/' : '/'} class="inline-flex items-center gap-2.5">
+        <img src="/favicon.svg" alt="Senalogy" width="28" height="28" class="h-7 w-7" />
+        <span class="font-display text-lg font-extrabold tracking-tight text-white">
+          SENA<span class="text-teal-400">LOGY</span>
+        </span>
+      </a>
+      <p class="mt-3 text-sm leading-relaxed text-slate-400">
+        {lang === 'en'
+          ? 'Enterprise digital radiology platform for Indonesian hospitals and clinics: Cloud & Sovereign PACS, RIS, SATUSEHAT integration, and clinical AI.'
+          : 'Platform radiologi digital untuk rumah sakit, klinik, dan pusat diagnostik di Indonesia: PACS cloud & lokal, RIS, integrasi SATUSEHAT, teleradiologi, dan AI klinis.'}
+      </p>
+      <div class="mt-5 space-y-1.5 text-xs text-slate-400">
+        <p class="font-semibold text-slate-200">{SITE.legalName}</p>
+        <p>{SITE.address.full}</p>
+        <p>
+          Email:{' '}
+          <a href={`mailto:${SITE.email}`} class="text-teal-400 hover:underline">
+            {SITE.email}
+          </a>
+        </p>
+        <p>
+          WhatsApp:{' '}
+          <a
+            href={waHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-wa
+            data-pos="footer"
+            class="text-teal-400 hover:underline"
+          >
+            {SITE.whatsappDisplay}
+          </a>
+        </p>
+        <p>
+          Instagram:{' '}
+          <a
+            href={SITE.instagramUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-teal-400 hover:underline"
+          >
+            @senalogy_radiology
+          </a>
+        </p>
+      </div>
+    </div>
+
+    <div>
+      <h2 class="font-display text-sm font-bold uppercase tracking-wider text-white">
+        {lang === 'en' ? 'Solutions' : 'Solusi Produk'}
+      </h2>
+      <ul class="mt-4 space-y-2.5 text-sm">
+        <li><a href="/solusi/cloud-pacs/" class="hover:text-teal-400">VISTA — Cloud PACS & Web Viewer</a></li>
+        <li><a href="/solusi/on-premise-pacs/" class="hover:text-teal-400">Sovereign Local PACS</a></li>
+        <li><a href="/solusi/ris/" class="hover:text-teal-400">APEX — RIS Rumah Sakit</a></li>
+        <li><a href="/solusi/integrasi-satusehat-simrs/" class="hover:text-teal-400">AXON — Integrasi SATUSEHAT & SIMRS</a></li>
+        <li><a href="/solusi/teleradiologi/" class="hover:text-teal-400">Jaringan Teleradiologi</a></li>
+        <li><a href="/solusi/ai-clinical/" class="hover:text-teal-400">SENAVISION — AI Clinical</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h2 class="font-display text-sm font-bold uppercase tracking-wider text-white">
+        {lang === 'en' ? 'Evaluation & Resources' : 'Evaluasi & Panduan'}
+      </h2>
+      <ul class="mt-4 space-y-2.5 text-sm">
+        <li><a href="/harga/" class="hover:text-teal-400">Skema Paket & Harga (via WhatsApp)</a></li>
+        <li><a href="/bandingkan/cloud-pacs-vs-on-premise-pacs/" class="hover:text-teal-400">Cloud PACS vs On-Premise</a></li>
+        <li><a href="/tools/kalkulator-roi-pacs/" class="hover:text-teal-400">Kalkulator ROI & Penyimpanan PACS</a></li>
+        <li><a href="/audit-gratis/" class="hover:text-teal-400">Audit Gratis SATUSEHAT & PACS</a></li>
+        <li><a href="/blog/" class="hover:text-teal-400">Blog & 135+ Publikasi Klinis</a></li>
+        <li><a href="/faq/" class="hover:text-teal-400">FAQ Radiologi Digital</a></li>
+        <li><a href="/glosarium/" class="hover:text-teal-400">Glosarium PACS, RIS & DICOM</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h2 class="font-display text-sm font-bold uppercase tracking-wider text-white">
+        {lang === 'en' ? 'Company & Compliance' : 'Perusahaan & Kepatuhan'}
+      </h2>
+      <ul class="mt-4 space-y-2.5 text-sm">
+        <li><a href="/tentang/" class="hover:text-teal-400">Tentang Senalogy</a></li>
+        <li><a href="/studi-kasus/" class="hover:text-teal-400">Studi Kasus</a></li>
+        <li><a href="/keamanan-data/" class="hover:text-teal-400">Keamanan Data & UU PDP</a></li>
+        <li><a href="/demo/" class="hover:text-teal-400">Jadwalkan Demo Eksekutif</a></li>
+        <li><a href="/kontak/" class="hover:text-teal-400">Kontak Kami</a></li>
+        <li><a href="/kebijakan-privasi/" class="hover:text-teal-400">Kebijakan Privasi</a></li>
+        <li><a href="/syarat-ketentuan/" class="hover:text-teal-400">Syarat & Ketentuan</a></li>
+        <li><a href="/aksesibilitas/" class="hover:text-teal-400">Aksesibilitas (WCAG 2.2)</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="mx-auto mt-12 flex max-w-7xl flex-col items-start justify-between gap-4 border-t border-slate-800 px-4 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center sm:px-6 lg:px-8">
+    <p>&copy; {new Date().getFullYear()} {SITE.legalName}. All rights reserved.</p>
+    <div class="flex flex-wrap gap-4">
+      <a href="/llms.txt" class="hover:text-slate-300">llms.txt</a>
+      <a href="/sitemap-index.xml" class="hover:text-slate-300">Sitemap</a>
+      <a href={SITE.calendarUrl} target="_blank" rel="noopener noreferrer" class="hover:text-teal-400">
+        Google Calendar Demo
+      </a>
+    </div>
+  </div>
+</footer>

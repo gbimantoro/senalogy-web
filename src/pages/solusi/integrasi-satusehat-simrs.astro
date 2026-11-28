@@ -1,0 +1,41 @@
+---
+import SolutionLayout from '@/layouts/SolutionLayout.astro';
+---
+
+<SolutionLayout
+  title="Integrasi Radiologi ke SATUSEHAT (DICOM & FHIR) — AXON | Senalogy"
+  description="AXON menghubungkan modalitas radiologi, PACS, dan SIMRS ke SATUSEHAT menggunakan DICOM 3.0 dan HL7 v2/FHIR R4. Diskusi kesiapan integrasi via WhatsApp."
+  canonicalPath="/solusi/integrasi-satusehat-simrs/"
+  code="AXON"
+  h1="Integrasi Radiologi ke SATUSEHAT & SIMRS (AXON)"
+  shortAnswer="AXON adalah Modality Linker dan gateway interoperabilitas yang menghubungkan modalitas radiologi, PACS, dan SIMRS dengan standar DICOM 3.0 serta HL7 v2/FHIR R4 agar data radiologi siap diintegrasikan ke ekosistem SATUSEHAT."
+  appCategory="HealthApplication"
+  appSubCategory="Healthcare Interoperability & DICOM/FHIR Gateway"
+  problemsSolved={[
+    'Modalitas radiologi berbagai merek yang tidak terhubung dengan SIMRS atau PACS.',
+    'Kegagalan sinkronisasi data radiologi ke SATUSEHAT karena perbedaan struktur metadata.',
+    'Ketidaksesuaian Accession Number dan Patient ID antara SIMRS dan hasil pemeriksaan.',
+  ]}
+  features={[
+    'DICOM Port 104 receiver & router untuk menerima citra dari berbagai modalitas.',
+    'Bridging HL7 v2 dan REST/FHIR R4 dua arah dengan SIMRS rumah sakit.',
+    'Pemetaan struktur resource radiologi (ServiceRequest, ImagingStudy, DiagnosticReport) untuk kesiapan SATUSEHAT.',
+    'Monitoring antrean pengiriman dan pencatatan log error untuk memudahkan troubleshooting tim IT.',
+  ]}
+  integrations={[
+    'Kompatibel dengan modalitas CR, DR, CT, MRI, USG, dan Mamografi berstandar DICOM.',
+    'Dapat dihubungkan ke SIMRS internal (open-source seperti SIMRS Khanza maupun komersial) melalui HL7/API.',
+    'Terhubung langsung ke VISTA PACS dan APEX RIS.',
+  ]}
+  securityNotes={[
+    'Validasi payload sebelum transmisi dan enkripsi jalur komunikasi TLS.',
+    'Persiapan dokumen dan akses SATUSEHAT faskes diverifikasi bersama tim IT rumah sakit saat onboarding.',
+    'Hubungi tim kami via WhatsApp untuk penilaian integrasi SIMRS dan modalitas Anda.',
+  ]}
+  faqs={[
+    {
+      q: 'Apa yang perlu disiapkan faskes sebelum integrasi radiologi ke SATUSEHAT?',
+      a: 'Faskes perlu memastikan kredensial organisasi SATUSEHAT aktif, SIMRS memiliki mekanisme sinkronisasi IHS Number pasien dan dokter, serta modalitas radiologi mendukung pengiriman DICOM standar. Tim kami menyediakan sesi Audit Gratis untuk memetakan kesiapan ini.',
+    },
+  ]}
+/>

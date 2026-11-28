@@ -1,0 +1,28 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PacsRoiCalculator from '@/components/islands/PacsRoiCalculator';
+---
+
+<BaseLayout
+  title="Kalkulator ROI & Kebutuhan Penyimpanan PACS — Senalogy"
+  description="Hitung estimasi kapasitas penyimpanan DICOM 1–5 tahun dan proyeksi pengeluaran film cetak radiologi fasilitas Anda. Minta penawaran paket Senalogy via WhatsApp."
+  canonicalPath="/tools/kalkulator-roi-pacs/"
+>
+  <section class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+    <div class="max-w-3xl">
+      <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">
+        Alat Perencanaan Kapasitas
+      </p>
+      <h1 class="mt-2 font-display text-3xl font-extrabold text-slate-950 sm:text-4xl">
+        Kalkulator Kebutuhan Penyimpanan &amp; ROI PACS
+      </h1>
+      <p class="mt-4 text-base leading-relaxed text-slate-600">
+        Gunakan kalkulator ini untuk memproyeksikan ukuran arsip DICOM (GB/TB) berdasarkan volume pemeriksaan bulanan modalitas Anda serta memperkirakan pengeluaran film cetak tahunan saat ini.
+      </p>
+    </div>
+
+    <div class="mt-10">
+      <PacsRoiCalculator client:visible />
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,41 @@
+---
+import SolutionLayout from '@/layouts/SolutionLayout.astro';
+---
+
+<SolutionLayout
+  title="RIS Rumah Sakit Terintegrasi PACS — APEX | Senalogy"
+  description="APEX adalah RIS rumah sakit untuk pendaftaran, Modality Worklist (MWL), pelaporan ekspertise terstruktur, dan pelacakan alur pasien radiologi. Hubungi via WhatsApp."
+  canonicalPath="/solusi/ris/"
+  code="APEX RIS"
+  h1="RIS Rumah Sakit Terintegrasi PACS (APEX)"
+  shortAnswer="APEX adalah Radiology Information System (RIS) yang mengelola seluruh alur administratif dan klinis instalasi radiologi mulai dari pendaftaran, Modality Worklist (DICOM MWL), pelaporan ekspertise, hingga pelacakan turnaround time."
+  appCategory="HealthApplication"
+  appSubCategory="RIS (Radiology Information System)"
+  problemsSolved={[
+    'Kesalahan input identitas pasien di konsol modalitas akibat pengetikan manual berulang.',
+    'Keterlambatan pelaporan ekspertise radiologi dan sulitnya memantau status pemeriksaan pasien.',
+    'Laporan radiologi yang tidak terstruktur sehingga sulit ditelusuri untuk audit mutu atau klaim.',
+  ]}
+  features={[
+    'Pendaftaran dan penjadwalan pemeriksaan radiologi terpusat.',
+    'Distribusi otomatis Modality Worklist (DICOM MWL) langsung ke modalitas.',
+    'Template pelaporan ekspertise terstruktur dan tanda tangan digital dokter spesialis radiologi.',
+    'Pemantauan turnaround time (TAT) untuk mendukung standar layanan PMK 24/2022.',
+  ]}
+  integrations={[
+    'Terhubung native dengan VISTA PACS sehingga klik worklist langsung membuka citra studi.',
+    'Sinkronisasi order dan hasil ekspertise dua arah dengan SIMRS rumah sakit via AXON.',
+    'Distribusi hasil laporan dan citra ke pasien via PAVI / VISU.',
+  ]}
+  securityNotes={[
+    'Hak akses terpisah untuk admin pendaftaran, radiografer, dokter spesialis radiologi, dan manajemen.',
+    'Pencatatan audit trail setiap perubahan status pemeriksaan dan revisi laporan.',
+    'Tersedia dalam paket Gold dan Platinum — konsultasikan penawaran via WhatsApp.',
+  ]}
+  faqs={[
+    {
+      q: 'Apa perbedaan APEX RIS dan VISTA PACS?',
+      a: 'VISTA PACS berfokus pada penyimpanan dan penayangan citra medis (DICOM), sedangkan APEX RIS mengelola data alur kerja: pendaftaran pasien, jadwal, worklist modalitas, pelaporan ekspertise, dan metrik turnaround time.',
+    },
+  ]}
+/>

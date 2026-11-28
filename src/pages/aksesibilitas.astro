@@ -1,0 +1,21 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { SITE } from '@/data/site';
+---
+
+<BaseLayout
+  title="Pernyataan Aksesibilitas (WCAG 2.2) — Senalogy"
+  description="Komitmen aksesibilitas web PT Senalogy Mitra Gemilang untuk memastikan seluruh konten mudah diakses pada berbagai perangkat dan teknologi bantu."
+  canonicalPath="/aksesibilitas/"
+>
+  <article class="prose prose-slate mx-auto max-w-4xl px-4 py-14 sm:px-6 lg:px-8">
+    <h1>Pernyataan Aksesibilitas</h1>
+    <p>
+      {SITE.legalName} berkomitmen menjaga aksesibilitas situs web https://www.senalogy.com mengikuti pedoman WCAG 2.2 tingkat AA, meliputi kontras warna yang jelas, navigasi papan ketik, label semantik, dan target sentuh minimal 44&times;44 piksel pada perangkat seluler.
+    </p>
+    <p>
+      Jika Anda menemui kendala aksesibilitas pada halaman mana pun, silakan laporkan ke{' '}
+      <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
+    </p>
+  </article>
+</BaseLayout>

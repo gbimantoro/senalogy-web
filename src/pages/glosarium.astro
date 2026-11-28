@@ -1,0 +1,46 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import WhatsAppCtaBlock from '@/components/WhatsAppCtaBlock.astro';
+
+const terms = [
+  ['PACS (Picture Archiving and Communication System)', 'PACS adalah sistem digital untuk menyimpan, mengambil, mengirim, dan menampilkan citra radiologi berstandar DICOM tanpa bergantung pada film cetak atau CD.'],
+  ['RIS (Radiology Information System)', 'RIS adalah sistem informasi yang mengelola alur kerja administratif dan klinis instalasi radiologi, meliputi pendaftaran, penjadwalan, Modality Worklist, dan pelaporan ekspertise.'],
+  ['DICOM (Digital Imaging and Communications in Medicine)', 'DICOM adalah standar internasional untuk format file dan protokol komunikasi jaringan citra medis (seperti port 104 / C-STORE) antar modalitas dan PACS.'],
+  ['DICOM MWL (Modality Worklist)', 'Modality Worklist adalah mekanisme otomatis yang mengirimkan daftar jadwal dan identitas pasien dari RIS/SIMRS langsung ke konsol modalitas guna mencegah salah ketik data pasien.'],
+  ['HL7 v2 & FHIR R4', 'HL7 v2 dan FHIR R4 adalah standar interoperabilitas pertukaran data klinis antar sistem informasi kesehatan (SIMRS, RIS, PACS, dan platform SATUSEHAT Kemenkes).'],
+  ['SATUSEHAT', 'SATUSEHAT adalah platform ekosistem pertukaran data kesehatan nasional yang dikelola Kementerian Kesehatan RI dengan standar FHIR untuk mendukung Rekam Medis Elektronik (RME).'],
+  ['VNA (Vendor Neutral Archive)', 'VNA adalah arsip penyimpanan citra dan dokumen klinis dalam format standar netral agar rumah sakit tidak terkunci pada format eksklusif satu vendor perangkat keras.'],
+  ['Zero-Footprint Web Viewer', 'Zero-footprint viewer adalah penampil citra DICOM berbasis peramban web yang tidak memerlukan instalasi aplikasi desktop pada komputer dokter.'],
+  ['Teleradiologi', 'Teleradiologi adalah praktik transmisi citra radiologi secara elektronik dari satu fasilitas kesehatan ke dokter spesialis radiologi di lokasi lain untuk interpretasi dan konsultasi.'],
+  ['Turnaround Time (TAT)', 'Turnaround time adalah durasi waktu sejak pemeriksaan radiologi dilakukan hingga laporan ekspertise dokter spesialis radiologi selesai diterbitkan dan diterima dokter pengirim.'],
+];
+---
+
+<BaseLayout
+  title="Glosarium Radiologi Digital: PACS, RIS, DICOM, HL7, FHIR — Senalogy"
+  description="Definisi ringkas dan akurat istilah radiologi digital: PACS, RIS, DICOM, Modality Worklist, VNA, HL7, FHIR, SATUSEHAT, dan teleradiologi untuk faskes Indonesia."
+  canonicalPath="/glosarium/"
+>
+  <section class="mx-auto max-w-4xl px-4 py-14 sm:px-6 lg:px-8">
+    <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">
+      Referensi Istilah
+    </p>
+    <h1 class="mt-2 font-display text-3xl font-extrabold text-slate-950 sm:text-4xl">
+      Glosarium Radiologi Digital Indonesia
+    </h1>
+    <p class="mt-3 text-base text-slate-600">
+      Panduan definisi ringkas istilah teknis PACS, RIS, dan interoperabilitas radiologi untuk manajemen RS, radiolog, radiografer, dan tim IT kesehatan.
+    </p>
+
+    <dl class="mt-8 space-y-4">
+      {terms.map(([term, def]) => (
+        <div class="clinical-card p-5">
+          <dt class="font-display text-lg font-bold text-slate-950">{term}</dt>
+          <dd class="mt-2 text-sm leading-relaxed text-slate-700">{def}</dd>
+        </div>
+      ))}
+    </dl>
+
+    <WhatsAppCtaBlock stage="TOFU" page="/glosarium/" pos="glosarium-bottom" />
+  </section>
+</BaseLayout>

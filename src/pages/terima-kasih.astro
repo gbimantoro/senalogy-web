@@ -1,0 +1,27 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { SITE } from '@/data/site';
+---
+
+<BaseLayout
+  title="Terima Kasih — Senalogy"
+  description="Konfirmasi penerimaan permintaan demo atau konsultasi Senalogy."
+  canonicalPath="/terima-kasih/"
+  noindex={true}
+>
+  <section class="mx-auto max-w-2xl px-4 py-24 text-center sm:px-6">
+    <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">Konfirmasi</p>
+    <h1 class="mt-2 font-display text-3xl font-extrabold text-slate-950">
+      Terima Kasih Telah Menghubungi Senalogy
+    </h1>
+    <p class="mt-4 text-base text-slate-600">
+      Permintaan Anda telah kami terima. Anda juga dapat langsung memilih jadwal demo pada Google Calendar atau membaca panduan teknis di blog kami.
+    </p>
+    <div class="mt-8 flex flex-wrap justify-center gap-3">
+      <a href={SITE.calendarUrl} target="_blank" rel="noopener noreferrer" class="clinical-btn-primary">
+        Buka Google Calendar Demo
+      </a>
+      <a href="/blog/" class="clinical-btn-secondary">Baca Blog Radiologi Digital</a>
+    </div>
+  </section>
+</BaseLayout>

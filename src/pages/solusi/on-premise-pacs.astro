@@ -1,0 +1,41 @@
+---
+import SolutionLayout from '@/layouts/SolutionLayout.astro';
+---
+
+<SolutionLayout
+  title="Sovereign Local PACS (On-Premise) untuk Rumah Sakit — Senalogy"
+  description="Implementasi PACS on-premise/lokal berkecepatan tinggi di jaringan internal rumah sakit untuk kedaulatan data penuh. Konsultasi arsitektur & penawaran via WhatsApp."
+  canonicalPath="/solusi/on-premise-pacs/"
+  code="SOVEREIGN PACS"
+  h1="Sovereign Local PACS (On-Premise) untuk Rumah Sakit"
+  shortAnswer="Sovereign Local PACS adalah implementasi VISTA PACS yang ditempatkan langsung pada infrastruktur server lokal rumah sakit untuk kecepatan akses LAN tinggi, kedaulatan data penuh, dan opsi hybrid-cloud backup melalui AMPHY."
+  appCategory="HealthApplication"
+  appSubCategory="On-Premise PACS"
+  problemsSolved={[
+    'Kebijakan internal RS Tipe A/B atau instansi khusus yang mensyaratkan penyimpanan citra di server lokal.',
+    'Keterbatasan bandwidth internet di area tertentu saat mentransfer studi CT/MRI berukuran besar.',
+    'Kebutuhan akses LAN super cepat untuk ruang baca radiologi bervolume tinggi.',
+  ]}
+  features={[
+    'Penyimpanan citra DICOM penuh di dalam jaringan lokal (LAN) rumah sakit.',
+    'Tetap menggunakan viewer web VISTA tanpa instalasi di setiap komputer dokter.',
+    'Opsi arsitektur High-Availability (HA) dan replikasi hybrid-cloud via AMPHY.',
+    'Mendukung migrasi arsip DICOM dari vendor PACS lama secara terstruktur.',
+  ]}
+  integrations={[
+    'Koneksi langsung ke seluruh modalitas radiologi via DICOM C-STORE dan MWL.',
+    'Bridging lokal ke SIMRS melalui HL7 v2 / FHIR R4 menggunakan AXON.',
+    'Dapat dikombinasikan dengan node teleradiologi untuk pembacaan jarak jauh.',
+  ]}
+  securityNotes={[
+    'Kontrol fisik dan jaringan internal sepenuhnya berada di bawah tata kelola IT rumah sakit.',
+    'Mendukung pemisahan jaringan VLAN modalitas, audit log akses, dan kepatuhan UU PDP.',
+    'Skema implementasi dan lisensi disesuaikan dengan spesifikasi volume RS — hubungi WhatsApp kami.',
+  ]}
+  faqs={[
+    {
+      q: 'Kapan rumah sakit sebaiknya memilih Sovereign Local dibanding Cloud PACS?',
+      a: 'Sovereign Local cocok untuk RS dengan volume CT/MRI sangat tinggi, regulasi penyimpanan internal ketat, atau keterbatasan koneksi internet. Anda juga dapat memilih pendekatan hybrid dengan sinkronisasi cloud.',
+    },
+  ]}
+/>

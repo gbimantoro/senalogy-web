@@ -1,0 +1,25 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { SITE } from '@/data/site';
+---
+
+<BaseLayout
+  title="Syarat & Ketentuan — Senalogy"
+  description="Syarat dan ketentuan penggunaan situs web serta informasi layanan PT Senalogy Mitra Gemilang."
+  canonicalPath="/syarat-ketentuan/"
+>
+  <article class="prose prose-slate mx-auto max-w-4xl px-4 py-14 sm:px-6 lg:px-8">
+    <h1>Syarat &amp; Ketentuan</h1>
+    <p>
+      Dengan mengakses situs web https://www.senalogy.com, Anda menyetujui syarat dan ketentuan penggunaan yang ditetapkan oleh {SITE.legalName}.
+    </p>
+    <h2>Informasi Edukasi &amp; Teknis</h2>
+    <p>
+      Seluruh artikel blog, glosarium, dan kalkulator estimasi di situs ini disediakan untuk tujuan informasi dan perencanaan awal bagi manajemen serta tim IT fasilitas kesehatan, bukan sebagai nasihat hukum atau diagnosis medis.
+    </p>
+    <h2>Penawaran &amp; Kerja Sama</h2>
+    <p>
+      Spesifikasi implementasi, SLA, dan penawaran harga resmi untuk setiap fasilitas kesehatan diatur secara terpisah dalam proposal dan perjanjian kerja sama tertulis.
+    </p>
+  </article>
+</BaseLayout>

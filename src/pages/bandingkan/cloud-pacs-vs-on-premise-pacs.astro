@@ -1,0 +1,96 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import WhatsAppCtaBlock from '@/components/WhatsAppCtaBlock.astro';
+
+const rows = [
+  ['Investasi Awal (CapEx)', 'Rendah — tanpa pembelian server fisik di awal', 'Tinggi — pengadaan server, UPS, dan ruang server lokal'],
+  ['Model Biaya', 'Langganan (OpEx) berbasis volume studi', 'Lisensi & perawatan infrastruktur internal'],
+  ['Perawatan & Backup', 'Dikelola pada node cloud privat dengan failover berlapis', 'Dikelola tim IT internal rumah sakit'],
+  ['Akses Multi-Lokasi / Teleradiologi', 'Langsung siap via viewer web dari lokasi mana pun', 'Memerlukan konfigurasi VPN / jalur aman tambahan'],
+  ['Ketergantungan Internet', 'Memerlukan koneksi internet stabil (didukung edge AMPHY)', 'Akses LAN tetap berjalan meski internet eksternal terputus'],
+  ['Cocok Untuk', 'Klinik, pusat diagnostik, RS Tipe C/D, grup multi-cabang', 'RS Tipe A/B dengan volume CT/MRI sangat tinggi atau kebijakan server lokal'],
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'Mana yang lebih hemat antara PACS Cloud dan On-Premise?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Untuk klinik, pusat diagnostik, dan RS Tipe C/D, PACS Cloud umumnya lebih hemat dalam 3–5 tahun pertama karena menghilangkan biaya pengadaan server, penggantian hard disk, listrik, dan perawatan perangkat keras internal.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Apakah Senalogy menyediakan opsi Hybrid (Cloud + Lokal)?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Ya. Melalui AMPHY Hybrid-Cloud Orchestrator, citra dapat disimpan sementara di node lokal untuk akses LAN cepat sekaligus disinkronkan ke arsip cloud untuk backup dan teleradiologi.',
+      },
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="PACS Cloud vs On-Premise: Mana yang Tepat untuk RS Anda? — Senalogy"
+  description="Perbandingan objektif PACS Cloud vs PACS On-Premise untuk rumah sakit dan klinik di Indonesia: biaya CapEx vs OpEx, backup, teleradiologi, dan skenario hybrid."
+  canonicalPath="/bandingkan/cloud-pacs-vs-on-premise-pacs/"
+  extraSchema={faqSchema}
+>
+  <article class="mx-auto max-w-5xl px-4 py-14 sm:px-6 lg:px-8">
+    <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">
+      Perbandingan Arsitektur
+    </p>
+    <h1 class="mt-2 font-display text-3xl font-extrabold text-slate-950 sm:text-4xl">
+      PACS Cloud vs On-Premise: Mana yang Tepat untuk RS Anda?
+    </h1>
+    <p class="mt-4 text-base leading-relaxed text-slate-700">
+      PACS Cloud menyimpan dan menayangkan citra DICOM melalui node cloud privat terkelola dengan model langganan berbasis volume studi, sedangkan PACS On-Premise (Sovereign Local) berjalan pada server fisik internal rumah sakit. Pilihan terbaik bergantung pada volume CT/MRI, kesiapan tim IT internal, dan kebijakan penyimpanan data faskes Anda.
+    </p>
+
+    <div class="mt-8 overflow-x-auto rounded-xl border border-slate-200 bg-white">
+      <table class="w-full min-w-[640px] border-collapse text-left text-sm">
+        <thead class="bg-slate-950 text-white">
+          <tr>
+            <th class="px-5 py-3.5 font-display font-bold">Kriteria Evaluasi</th>
+            <th class="px-5 py-3.5 font-display font-bold text-teal-400">VISTA Cloud PACS</th>
+            <th class="px-5 py-3.5 font-display font-bold">Sovereign Local (On-Premise)</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-200">
+          {rows.map(([k, cloud, local]) => (
+            <tr class="hover:bg-slate-50/80">
+              <td class="px-5 py-3.5 font-semibold text-slate-900">{k}</td>
+              <td class="px-5 py-3.5 text-slate-700">{cloud}</td>
+              <td class="px-5 py-3.5 text-slate-700">{local}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="mt-10 space-y-6">
+      <section>
+        <h2 class="font-display text-xl font-bold text-slate-950">
+          Kapan faskes sebaiknya memilih pendekatan Hybrid-Cloud?
+        </h2>
+        <p class="mt-2 text-sm leading-relaxed text-slate-700">
+          Pendekatan Hybrid-Cloud tepat bagi rumah sakit daerah atau jaringan multi-cabang yang membutuhkan kecepatan akses LAN di ruang baca sekaligus keamanan replikasi cloud dan kemudahan teleradiologi jarak jauh tanpa membebani bandwidth internet pada jam sibuk.
+        </p>
+      </section>
+    </div>
+
+    <WhatsAppCtaBlock
+      stage="BOFU"
+      page="/bandingkan/cloud-pacs-vs-on-premise-pacs/"
+      pos="comparison-bottom"
+      topic="pemilihan PACS Cloud vs On-Premise"
+      moneyPageHref="/harga/"
+      moneyPageLabel="Lihat skema paket & penawaran via WhatsApp"
+    />
+  </article>
+</BaseLayout>
