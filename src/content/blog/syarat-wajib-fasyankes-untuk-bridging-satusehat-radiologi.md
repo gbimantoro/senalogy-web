@@ -1,6 +1,6 @@
 ---
 title: "Syarat Wajib Fasyankes untuk Bridging SATUSEHAT Radiologi"
-cluster: "Kluster 1: Integrasi & Regulasi SATUSEHAT Kemenkes (1-10)"
+cluster: "Integrasi & Regulasi SATUSEHAT Kemenkes"
 cluster_number: 1
 article_number: 2
 focus_keyword: "syarat bridging satusehat fasyankes"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Syarat Wajib Fasyankes untuk Bridging SATUSEHAT Radiologi — Panduan teknis syarat bridging satusehat fasyankes & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/002-syarat-wajib-fasyankes-untuk-bridging-satusehat-radiologi.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

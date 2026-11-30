@@ -1,6 +1,6 @@
 ---
 title: "Matriks Evaluasi Maturitas Level 1 hingga Level 5 Smart Hospital Kemenkes"
-cluster: "Kluster 11: Kepatuhan SNI 9459:2026 Smart Hospital & Audit Fasilitas (8 Artikel)"
+cluster: "Kepatuhan SNI 9459:2026 Smart Hospital & Audit Fasilitas (8 Artikel)"
 cluster_number: 11
 article_number: 107
 focus_keyword: "level maturitas smart hospital indonesia"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Matriks Evaluasi Maturitas Level 1 hingga Level 5 Smart Hospital Kemenkes — Panduan teknis level maturitas smart hospital indonesia & standar radiologi..."
+cover_image: "/images/blog/107-matriks-evaluasi-maturitas-level-1-hingga-level-5-smart-hospital-kemenkes.webp"
 funnel_stage: "BOFU"
 money_page: "/audit-gratis/"
 ---

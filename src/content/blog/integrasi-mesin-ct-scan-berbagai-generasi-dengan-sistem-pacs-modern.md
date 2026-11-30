@@ -1,6 +1,6 @@
 ---
 title: "Integrasi Mesin CT-Scan Berbagai Generasi dengan Sistem PACS Modern"
-cluster: "Kluster 7: Konektivitas Hardware & Sinkronisasi Modalitas (61-70)"
+cluster: "Konektivitas Hardware & Sinkronisasi Modalitas"
 cluster_number: 7
 article_number: 63
 focus_keyword: "integrasi ct scan pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Integrasi Mesin CT-Scan Berbagai Generasi dengan Sistem PACS Modern — Panduan teknis integrasi ct scan pacs & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/063-integrasi-mesin-ct-scan-berbagai-generasi-dengan-sistem-pacs-modern.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

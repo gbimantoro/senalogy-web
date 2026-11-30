@@ -1,6 +1,6 @@
 ---
 title: "Panduan Memilih Provider Cloud PACS dengan Data Center Sovereign Tier III Indonesia"
-cluster: "Kluster 14: GEO-Disparitas Faskes & Skema Pembiayaan Daerah (9 Artikel)"
+cluster: "GEO-Disparitas Faskes & Skema Pembiayaan Daerah (9 Artikel)"
 cluster_number: 14
 article_number: 133
 focus_keyword: "cloud pacs data center lokal indonesia"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Panduan Memilih Provider Cloud PACS dengan Data Center Sovereign Tier III Indonesia — Panduan teknis cloud pacs data center lokal indonesia & standar..."
+cover_image: "/images/blog/133-panduan-memilih-provider-cloud-pacs-dengan-data-center-sovereign-tier-iii-indonesia.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/cloud-pacs/"
 ---

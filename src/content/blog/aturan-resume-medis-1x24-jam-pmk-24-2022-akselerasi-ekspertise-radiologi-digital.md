@@ -1,6 +1,6 @@
 ---
 title: "Aturan Resume Medis 1x24 Jam PMK 24/2022: Akselerasi Ekspertise Radiologi Digital"
-cluster: "Kluster 13: Revenue Cycle Management (RCM) & Kebijakan \"No EMR, No Claim\" (9 Artikel)"
+cluster: "Revenue Cycle Management (RCM) & Kebijakan \"No EMR, No Claim\" (9 Artikel)"
 cluster_number: 13
 article_number: 121
 focus_keyword: "resume medis 24 jam radiologi rme"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Aturan Resume Medis 1x24 Jam PMK 24/2022: Akselerasi Ekspertise Radiologi Digital — Panduan teknis resume medis 24 jam radiologi rme & standar radiologi..."
+cover_image: "/images/blog/121-aturan-resume-medis-1x24-jam-pmk-24-2022-akselerasi-ekspertise-radiologi-digital.webp"
 funnel_stage: "BOFU"
 money_page: "/harga/"
 ---

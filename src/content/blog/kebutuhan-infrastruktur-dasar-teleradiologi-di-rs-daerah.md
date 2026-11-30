@@ -1,6 +1,6 @@
 ---
 title: "Kebutuhan Infrastruktur Dasar Teleradiologi di RS Daerah"
-cluster: "Kluster 6: Ekosistem Teleradiologi & Diagnostik Jarak Jauh (51-60)"
+cluster: "Ekosistem Teleradiologi & Diagnostik Jarak Jauh"
 cluster_number: 6
 article_number: 52
 focus_keyword: "infrastruktur teleradiologi rs daerah"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Kebutuhan Infrastruktur Dasar Teleradiologi di RS Daerah — Panduan teknis infrastruktur teleradiologi rs daerah & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/052-kebutuhan-infrastruktur-dasar-teleradiologi-di-rs-daerah.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/teleradiologi/"
 ---

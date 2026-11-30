@@ -1,6 +1,6 @@
 ---
 title: "Cara Integrasi DICOMweb (WADO-RS, QIDO-RS) dengan Portal Pasien SIMRS"
-cluster: "Kluster 12: Integrasi Lanjutan SATUSEHAT, NIDR, & DICOM Router (9 Artikel)"
+cluster: "Integrasi Lanjutan SATUSEHAT, NIDR, & DICOM Router (9 Artikel)"
 cluster_number: 12
 article_number: 116
 focus_keyword: "dicomweb wado rs portal pasien"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Cara Integrasi DICOMweb (WADO-RS, QIDO-RS) dengan Portal Pasien SIMRS — Panduan teknis dicomweb wado rs portal pasien & standar radiologi digital..."
+cover_image: "/images/blog/116-cara-integrasi-dicomweb-wado-rs-qido-rs-dengan-portal-pasien-simrs.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Standar Monitor Diagnostik Khusus untuk Praktik Teleradiologi"
-cluster: "Kluster 6: Ekosistem Teleradiologi & Diagnostik Jarak Jauh (51-60)"
+cluster: "Ekosistem Teleradiologi & Diagnostik Jarak Jauh"
 cluster_number: 6
 article_number: 54
 focus_keyword: "monitor diagnostik teleradiologi"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Standar Monitor Diagnostik Khusus untuk Praktik Teleradiologi — Panduan teknis monitor diagnostik teleradiologi & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/054-standar-monitor-diagnostik-khusus-untuk-praktik-teleradiologi.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/teleradiologi/"
 ---

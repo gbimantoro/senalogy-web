@@ -1,6 +1,6 @@
 ---
 title: "Konfigurasi AE Title, IP Address, dan Port pada Protokol DICOM"
-cluster: "Kluster 7: Konektivitas Hardware & Sinkronisasi Modalitas (61-70)"
+cluster: "Konektivitas Hardware & Sinkronisasi Modalitas"
 cluster_number: 7
 article_number: 67
 focus_keyword: "konfigurasi ae title dicom"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Konfigurasi AE Title, IP Address, dan Port pada Protokol DICOM — Panduan teknis konfigurasi ae title dicom & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/067-konfigurasi-ae-title-ip-address-dan-port-pada-protokol-dicom.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

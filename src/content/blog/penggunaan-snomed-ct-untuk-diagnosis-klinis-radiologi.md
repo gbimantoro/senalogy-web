@@ -1,6 +1,6 @@
 ---
 title: "Penggunaan SNOMED-CT untuk Diagnosis Klinis Radiologi"
-cluster: "Kluster 2: Troubleshooting Teknis & Bridging API (11-20)"
+cluster: "Troubleshooting Teknis & Bridging API"
 cluster_number: 2
 article_number: 17
 focus_keyword: "snomed ct radiologi"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Penggunaan SNOMED-CT untuk Diagnosis Klinis Radiologi — Panduan teknis snomed ct radiologi & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/017-penggunaan-snomed-ct-untuk-diagnosis-klinis-radiologi.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

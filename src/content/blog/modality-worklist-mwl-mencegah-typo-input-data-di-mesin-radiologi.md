@@ -1,6 +1,6 @@
 ---
 title: "Modality Worklist (MWL): Mencegah Typo Input Data di Mesin Radiologi"
-cluster: "Kluster 7: Konektivitas Hardware & Sinkronisasi Modalitas (61-70)"
+cluster: "Konektivitas Hardware & Sinkronisasi Modalitas"
 cluster_number: 7
 article_number: 62
 focus_keyword: "modality worklist dicom"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Modality Worklist (MWL): Mencegah Typo Input Data di Mesin Radiologi — Panduan teknis modality worklist dicom & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/062-modality-worklist-mwl-mencegah-typo-input-data-di-mesin-radiologi.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

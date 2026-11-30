@@ -1,6 +1,6 @@
 ---
 title: "Manajemen Bandwidth Internet untuk PACS Berbasis Cloud"
-cluster: "Kluster 4: Arsitektur Infrastruktur (Cloud vs On-Premise) (31-40)"
+cluster: "Arsitektur Infrastruktur (Cloud vs On-Premise)"
 cluster_number: 4
 article_number: 36
 focus_keyword: "bandwidth internet cloud pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Manajemen Bandwidth Internet untuk PACS Berbasis Cloud — Panduan teknis bandwidth internet cloud pacs & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/036-manajemen-bandwidth-internet-untuk-pacs-berbasis-cloud.webp"
 funnel_stage: "BOFU"
 money_page: "/bandingkan/cloud-pacs-vs-on-premise-pacs/"
 ---

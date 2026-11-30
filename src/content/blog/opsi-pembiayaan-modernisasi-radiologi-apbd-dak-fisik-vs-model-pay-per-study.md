@@ -1,6 +1,6 @@
 ---
 title: "Opsi Pembiayaan Modernisasi Radiologi: APBD, DAK Fisik, vs Model Pay-Per-Study"
-cluster: "Kluster 14: GEO-Disparitas Faskes & Skema Pembiayaan Daerah (9 Artikel)"
+cluster: "GEO-Disparitas Faskes & Skema Pembiayaan Daerah (9 Artikel)"
 cluster_number: 14
 article_number: 129
 focus_keyword: "anggaran apbd dak pacs radiologi"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Opsi Pembiayaan Modernisasi Radiologi: APBD, DAK Fisik, vs Model Pay-Per-Study — Panduan teknis anggaran apbd dak pacs radiologi & standar radiologi..."
+cover_image: "/images/blog/129-opsi-pembiayaan-modernisasi-radiologi-apbd-dak-fisik-vs-model-pay-per-study.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/cloud-pacs/"
 ---

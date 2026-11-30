@@ -1,6 +1,6 @@
 ---
 title: "Audit Log pada Sistem PACS: Memantau Akses Pengguna Internal"
-cluster: "Kluster 5: Keamanan, Enkripsi, & Kepatuhan Data (PDP) (41-50)"
+cluster: "Keamanan, Enkripsi, & Kepatuhan Data (PDP)"
 cluster_number: 5
 article_number: 44
 focus_keyword: "audit log sistem pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Audit Log pada Sistem PACS: Memantau Akses Pengguna Internal — Panduan teknis audit log sistem pacs & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/044-audit-log-pada-sistem-pacs-memantau-akses-pengguna-internal.webp"
 funnel_stage: "MOFU"
 money_page: "/keamanan-data/"
 ---

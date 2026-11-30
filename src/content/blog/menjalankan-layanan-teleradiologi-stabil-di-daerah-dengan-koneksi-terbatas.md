@@ -1,6 +1,6 @@
 ---
 title: "Menjalankan Layanan Teleradiologi Stabil di Daerah dengan Koneksi Terbatas"
-cluster: "Kluster 10: Skalabilitas & Ketahanan Sistem (91-100)"
+cluster: "Skalabilitas & Ketahanan Sistem"
 cluster_number: 10
 article_number: 96
 focus_keyword: "teleradiologi daerah terpencil"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Menjalankan Layanan Teleradiologi Stabil di Daerah dengan Koneksi Terbatas — Panduan teknis teleradiologi daerah terpencil & standar radiologi digital..."
+cover_image: "/images/blog/096-menjalankan-layanan-teleradiologi-stabil-di-daerah-dengan-koneksi-terbatas.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/on-premise-pacs/"
 ---

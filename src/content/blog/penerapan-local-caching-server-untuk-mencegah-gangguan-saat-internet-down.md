@@ -1,6 +1,6 @@
 ---
 title: "Penerapan Local Caching Server untuk Mencegah Gangguan Saat Internet Down"
-cluster: "Kluster 10: Skalabilitas & Ketahanan Sistem (91-100)"
+cluster: "Skalabilitas & Ketahanan Sistem"
 cluster_number: 10
 article_number: 97
 focus_keyword: "local caching server pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Penerapan Local Caching Server untuk Mencegah Gangguan Saat Internet Down — Panduan teknis local caching server pacs & standar radiologi digital Indonesia..."
+cover_image: "/images/blog/097-penerapan-local-caching-server-untuk-mencegah-gangguan-saat-internet-down.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/on-premise-pacs/"
 ---

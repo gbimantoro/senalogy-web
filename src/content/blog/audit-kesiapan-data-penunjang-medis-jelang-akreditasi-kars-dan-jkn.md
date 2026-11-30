@@ -1,6 +1,6 @@
 ---
 title: "Audit Kesiapan Data Penunjang Medis Jelang Akreditasi KARS dan JKN"
-cluster: "Kluster 13: Revenue Cycle Management (RCM) & Kebijakan \"No EMR, No Claim\" (9 Artikel)"
+cluster: "Revenue Cycle Management (RCM) & Kebijakan \"No EMR, No Claim\" (9 Artikel)"
 cluster_number: 13
 article_number: 126
 focus_keyword: "audit kesiapan data penunjang medis"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Audit Kesiapan Data Penunjang Medis Jelang Akreditasi KARS dan JKN — Panduan teknis audit kesiapan data penunjang medis & standar radiologi digital..."
+cover_image: "/images/blog/126-audit-kesiapan-data-penunjang-medis-jelang-akreditasi-kars-dan-jkn.webp"
 funnel_stage: "BOFU"
 money_page: "/harga/"
 ---

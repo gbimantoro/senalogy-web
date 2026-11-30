@@ -1,6 +1,6 @@
 ---
 title: "Mengatasi Accession Number Bentrok di API Kemenkes"
-cluster: "Kluster 2: Troubleshooting Teknis & Bridging API (11-20)"
+cluster: "Troubleshooting Teknis & Bridging API"
 cluster_number: 2
 article_number: 13
 focus_keyword: "accession number dicom error"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Mengatasi Accession Number Bentrok di API Kemenkes — Panduan teknis accession number dicom error & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/013-mengatasi-accession-number-bentrok-di-api-kemenkes.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

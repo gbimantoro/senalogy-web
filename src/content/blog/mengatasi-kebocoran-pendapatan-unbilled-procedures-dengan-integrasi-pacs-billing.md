@@ -1,6 +1,6 @@
 ---
 title: "Mengatasi Kebocoran Pendapatan (Unbilled Procedures) dengan Integrasi PACS-Billing"
-cluster: "Kluster 13: Revenue Cycle Management (RCM) & Kebijakan \"No EMR, No Claim\" (9 Artikel)"
+cluster: "Revenue Cycle Management (RCM) & Kebijakan \"No EMR, No Claim\" (9 Artikel)"
 cluster_number: 13
 article_number: 120
 focus_keyword: "unbilled procedures radiologi billing"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Mengatasi Kebocoran Pendapatan (Unbilled Procedures) dengan Integrasi PACS-Billing — Panduan teknis unbilled procedures radiologi billing & standar..."
+cover_image: "/images/blog/120-mengatasi-kebocoran-pendapatan-unbilled-procedures-dengan-integrasi-pacs-billing.webp"
 funnel_stage: "BOFU"
 money_page: "/harga/"
 ---

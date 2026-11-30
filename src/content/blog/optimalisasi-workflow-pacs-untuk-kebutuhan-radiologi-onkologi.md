@@ -1,6 +1,6 @@
 ---
 title: "Optimalisasi Workflow PACS untuk Kebutuhan Radiologi Onkologi"
-cluster: "Kluster 9: Tata Kelola Klinis & Workflow Radiologi Sub-Spesialistik (81-90)"
+cluster: "Tata Kelola Klinis & Workflow Radiologi Sub-Spesialistik"
 cluster_number: 9
 article_number: 81
 focus_keyword: "pacs radiologi onkologi rs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Optimalisasi Workflow PACS untuk Kebutuhan Radiologi Onkologi — Panduan teknis pacs radiologi onkologi rs & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/081-optimalisasi-workflow-pacs-untuk-kebutuhan-radiologi-onkologi.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/ris/"
 ---

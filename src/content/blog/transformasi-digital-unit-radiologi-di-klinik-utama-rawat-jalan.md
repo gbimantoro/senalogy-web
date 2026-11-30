@@ -1,6 +1,6 @@
 ---
 title: "Transformasi Digital Unit Radiologi di Klinik Utama Rawat Jalan"
-cluster: "Kluster 8: Manajemen Manfaat, Pembiayaan, & Strategi RS (71-80)"
+cluster: "Manajemen Manfaat, Pembiayaan, & Strategi RS"
 cluster_number: 8
 article_number: 72
 focus_keyword: "digitalisasi radiologi klinik utama"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Transformasi Digital Unit Radiologi di Klinik Utama Rawat Jalan — Panduan teknis digitalisasi radiologi klinik utama & standar radiologi digital Indonesia..."
+cover_image: "/images/blog/072-transformasi-digital-unit-radiologi-di-klinik-utama-rawat-jalan.webp"
 funnel_stage: "BOFU"
 money_page: "/harga/"
 ---

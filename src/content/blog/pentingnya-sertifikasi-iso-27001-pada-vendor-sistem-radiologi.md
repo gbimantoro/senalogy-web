@@ -1,6 +1,6 @@
 ---
 title: "Pentingnya Sertifikasi ISO 27001 pada Vendor Sistem Radiologi"
-cluster: "Kluster 5: Keamanan, Enkripsi, & Kepatuhan Data (PDP) (41-50)"
+cluster: "Keamanan, Enkripsi, & Kepatuhan Data (PDP)"
 cluster_number: 5
 article_number: 49
 focus_keyword: "iso 27001 vendor simrs pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Pentingnya Sertifikasi ISO 27001 pada Vendor Sistem Radiologi — Panduan teknis iso 27001 vendor simrs pacs & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/049-pentingnya-sertifikasi-iso-27001-pada-vendor-sistem-radiologi.webp"
 funnel_stage: "MOFU"
 money_page: "/keamanan-data/"
 ---

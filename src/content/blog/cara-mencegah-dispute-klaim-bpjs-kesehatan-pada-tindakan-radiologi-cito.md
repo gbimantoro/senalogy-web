@@ -1,6 +1,6 @@
 ---
 title: "Cara Mencegah Dispute Klaim BPJS Kesehatan pada Tindakan Radiologi Cito"
-cluster: "Kluster 13: Revenue Cycle Management (RCM) & Kebijakan \"No EMR, No Claim\" (9 Artikel)"
+cluster: "Revenue Cycle Management (RCM) & Kebijakan \"No EMR, No Claim\" (9 Artikel)"
 cluster_number: 13
 article_number: 119
 focus_keyword: "dispute klaim bpjs radiologi cito"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Cara Mencegah Dispute Klaim BPJS Kesehatan pada Tindakan Radiologi Cito — Panduan teknis dispute klaim bpjs radiologi cito & standar radiologi digital..."
+cover_image: "/images/blog/119-cara-mencegah-dispute-klaim-bpjs-kesehatan-pada-tindakan-radiologi-cito.webp"
 funnel_stage: "BOFU"
 money_page: "/harga/"
 ---

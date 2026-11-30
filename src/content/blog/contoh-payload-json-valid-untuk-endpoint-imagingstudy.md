@@ -1,6 +1,6 @@
 ---
 title: "Contoh Payload JSON Valid untuk Endpoint ImagingStudy"
-cluster: "Kluster 2: Troubleshooting Teknis & Bridging API (11-20)"
+cluster: "Troubleshooting Teknis & Bridging API"
 cluster_number: 2
 article_number: 19
 focus_keyword: "contoh payload json imagingstudy"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Contoh Payload JSON Valid untuk Endpoint ImagingStudy — Panduan teknis contoh payload json imagingstudy & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/019-contoh-payload-json-valid-untuk-endpoint-imagingstudy.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

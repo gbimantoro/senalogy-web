@@ -1,6 +1,6 @@
 ---
 title: "Standar Penilaian Ambang Batas Sistem Fisik Maya (SFM) untuk SIMRS dan PACS"
-cluster: "Kluster 11: Kepatuhan SNI 9459:2026 Smart Hospital & Audit Fasilitas (8 Artikel)"
+cluster: "Kepatuhan SNI 9459:2026 Smart Hospital & Audit Fasilitas (8 Artikel)"
 cluster_number: 11
 article_number: 103
 focus_keyword: "ambang batas sfm sni smart hospital"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Standar Penilaian Ambang Batas Sistem Fisik Maya (SFM) untuk SIMRS dan PACS — Panduan teknis ambang batas sfm sni smart hospital & standar radiologi..."
+cover_image: "/images/blog/103-standar-penilaian-ambang-batas-sistem-fisik-maya-sfm-untuk-simrs-dan-pacs.webp"
 funnel_stage: "BOFU"
 money_page: "/audit-gratis/"
 ---

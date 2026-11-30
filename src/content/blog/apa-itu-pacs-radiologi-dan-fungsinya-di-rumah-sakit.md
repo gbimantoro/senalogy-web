@@ -1,6 +1,6 @@
 ---
 title: "Apa Itu PACS Radiologi dan Fungsinya di Rumah Sakit?"
-cluster: "Kluster 3: Pemahaman Fundamental PACS & RIS (21-30)"
+cluster: "Pemahaman Fundamental PACS & RIS"
 cluster_number: 3
 article_number: 21
 focus_keyword: "apa itu pacs radiologi"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Apa Itu PACS Radiologi dan Fungsinya di Rumah Sakit? — Panduan teknis apa itu pacs radiologi & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/021-apa-itu-pacs-radiologi-dan-fungsinya-di-rumah-sakit.webp"
 funnel_stage: "TOFU"
 money_page: "/solusi/cloud-pacs/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Memahami Resource ImagingStudy pada API FHIR SATUSEHAT"
-cluster: "Kluster 1: Integrasi & Regulasi SATUSEHAT Kemenkes (1-10)"
+cluster: "Integrasi & Regulasi SATUSEHAT Kemenkes"
 cluster_number: 1
 article_number: 3
 focus_keyword: "imagingstudy fhir satusehat"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Memahami Resource ImagingStudy pada API FHIR SATUSEHAT — Panduan teknis imagingstudy fhir satusehat & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/003-memahami-resource-imagingstudy-pada-api-fhir-satusehat.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

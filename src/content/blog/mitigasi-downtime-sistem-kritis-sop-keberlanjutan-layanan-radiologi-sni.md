@@ -1,6 +1,6 @@
 ---
 title: "Mitigasi Downtime Sistem Kritis: SOP Keberlanjutan Layanan Radiologi SNI"
-cluster: "Kluster 11: Kepatuhan SNI 9459:2026 Smart Hospital & Audit Fasilitas (8 Artikel)"
+cluster: "Kepatuhan SNI 9459:2026 Smart Hospital & Audit Fasilitas (8 Artikel)"
 cluster_number: 11
 article_number: 105
 focus_keyword: "sop downtime pacs smart hospital"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Mitigasi Downtime Sistem Kritis: SOP Keberlanjutan Layanan Radiologi SNI — Panduan teknis sop downtime pacs smart hospital & standar radiologi digital..."
+cover_image: "/images/blog/105-mitigasi-downtime-sistem-kritis-sop-keberlanjutan-layanan-radiologi-sni.webp"
 funnel_stage: "BOFU"
 money_page: "/audit-gratis/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Panduan Lengkap Penerapan SNI 9459:2026 Smart Hospital di Instalasi Radiologi"
-cluster: "Kluster 11: Kepatuhan SNI 9459:2026 Smart Hospital & Audit Fasilitas (8 Artikel)"
+cluster: "Kepatuhan SNI 9459:2026 Smart Hospital & Audit Fasilitas (8 Artikel)"
 cluster_number: 11
 article_number: 101
 focus_keyword: "sni 9459 2026 smart hospital radiologi"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Panduan Lengkap Penerapan SNI 9459:2026 Smart Hospital di Instalasi Radiologi — Panduan teknis sni 9459 2026 smart hospital radiologi & standar radiologi..."
+cover_image: "/images/blog/101-panduan-lengkap-penerapan-sni-9459-2026-smart-hospital-di-instalasi-radiologi.webp"
 funnel_stage: "BOFU"
 money_page: "/audit-gratis/"
 ---

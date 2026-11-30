@@ -1,6 +1,6 @@
 ---
 title: "Daftar Vendor PACS Tersertifikasi SATUSEHAT di Indonesia"
-cluster: "Kluster 1: Integrasi & Regulasi SATUSEHAT Kemenkes (1-10)"
+cluster: "Integrasi & Regulasi SATUSEHAT Kemenkes"
 cluster_number: 1
 article_number: 10
 focus_keyword: "vendor pacs satusehat"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Daftar Vendor PACS Tersertifikasi SATUSEHAT di Indonesia — Panduan teknis vendor pacs satusehat & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/010-daftar-vendor-pacs-tersertifikasi-satusehat-di-indonesia.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

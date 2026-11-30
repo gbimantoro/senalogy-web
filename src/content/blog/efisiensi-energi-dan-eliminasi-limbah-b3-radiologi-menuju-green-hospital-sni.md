@@ -1,6 +1,6 @@
 ---
 title: "Efisiensi Energi dan Eliminasi Limbah B3 Radiologi Menuju Green Hospital SNI"
-cluster: "Kluster 11: Kepatuhan SNI 9459:2026 Smart Hospital & Audit Fasilitas (8 Artikel)"
+cluster: "Kepatuhan SNI 9459:2026 Smart Hospital & Audit Fasilitas (8 Artikel)"
 cluster_number: 11
 article_number: 106
 focus_keyword: "green hospital radiologi bebas film b3"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Efisiensi Energi dan Eliminasi Limbah B3 Radiologi Menuju Green Hospital SNI — Panduan teknis green hospital radiologi bebas film b3 & standar radiologi..."
+cover_image: "/images/blog/106-efisiensi-energi-dan-eliminasi-limbah-b3-radiologi-menuju-green-hospital-sni.webp"
 funnel_stage: "BOFU"
 money_page: "/audit-gratis/"
 ---

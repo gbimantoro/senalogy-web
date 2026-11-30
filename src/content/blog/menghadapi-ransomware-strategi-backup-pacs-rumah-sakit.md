@@ -1,6 +1,6 @@
 ---
 title: "Menghadapi Ransomware: Strategi Backup PACS Rumah Sakit"
-cluster: "Kluster 5: Keamanan, Enkripsi, & Kepatuhan Data (PDP) (41-50)"
+cluster: "Keamanan, Enkripsi, & Kepatuhan Data (PDP)"
 cluster_number: 5
 article_number: 48
 focus_keyword: "ransomware rs backup pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Menghadapi Ransomware: Strategi Backup PACS Rumah Sakit — Panduan teknis ransomware rs backup pacs & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/048-menghadapi-ransomware-strategi-backup-pacs-rumah-sakit.webp"
 funnel_stage: "MOFU"
 money_page: "/keamanan-data/"
 ---

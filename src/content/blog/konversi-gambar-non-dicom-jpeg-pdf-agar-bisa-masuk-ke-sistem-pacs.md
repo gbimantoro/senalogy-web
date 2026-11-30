@@ -1,6 +1,6 @@
 ---
 title: "Konversi Gambar Non-DICOM (JPEG/PDF) agar Bisa Masuk ke Sistem PACS"
-cluster: "Kluster 7: Konektivitas Hardware & Sinkronisasi Modalitas (61-70)"
+cluster: "Konektivitas Hardware & Sinkronisasi Modalitas"
 cluster_number: 7
 article_number: 68
 focus_keyword: "konversi jpeg ke dicom pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Konversi Gambar Non-DICOM (JPEG/PDF) agar Bisa Masuk ke Sistem PACS — Panduan teknis konversi jpeg ke dicom pacs & standar radiologi digital Indonesia..."
+cover_image: "/images/blog/068-konversi-gambar-non-dicom-jpeg-pdf-agar-bisa-masuk-ke-sistem-pacs.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

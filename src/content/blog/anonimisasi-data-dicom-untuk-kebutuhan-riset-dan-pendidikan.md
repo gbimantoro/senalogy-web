@@ -1,6 +1,6 @@
 ---
 title: "Anonimisasi Data DICOM untuk Kebutuhan Riset dan Pendidikan"
-cluster: "Kluster 5: Keamanan, Enkripsi, & Kepatuhan Data (PDP) (41-50)"
+cluster: "Keamanan, Enkripsi, & Kepatuhan Data (PDP)"
 cluster_number: 5
 article_number: 47
 focus_keyword: "anonimisasi dicom riset medis"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Anonimisasi Data DICOM untuk Kebutuhan Riset dan Pendidikan — Panduan teknis anonimisasi dicom riset medis & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/047-anonimisasi-data-dicom-untuk-kebutuhan-riset-dan-pendidikan.webp"
 funnel_stage: "MOFU"
 money_page: "/keamanan-data/"
 ---

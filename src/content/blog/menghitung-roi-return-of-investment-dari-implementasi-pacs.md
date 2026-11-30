@@ -1,6 +1,6 @@
 ---
 title: "Menghitung ROI (Return of Investment) dari Implementasi PACS"
-cluster: "Kluster 3: Pemahaman Fundamental PACS & RIS (21-30)"
+cluster: "Pemahaman Fundamental PACS & RIS"
 cluster_number: 3
 article_number: 27
 focus_keyword: "roi pacs radiologi"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Menghitung ROI (Return of Investment) dari Implementasi PACS — Panduan teknis roi pacs radiologi & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/027-menghitung-roi-return-of-investment-dari-implementasi-pacs.webp"
 funnel_stage: "TOFU"
 money_page: "/solusi/cloud-pacs/"
 ---

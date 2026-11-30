@@ -1,6 +1,6 @@
 ---
 title: "Kebijakan Waktu Retensi Penyimpanan Data Citra Radiologi"
-cluster: "Kluster 5: Keamanan, Enkripsi, & Kepatuhan Data (PDP) (41-50)"
+cluster: "Keamanan, Enkripsi, & Kepatuhan Data (PDP)"
 cluster_number: 5
 article_number: 46
 focus_keyword: "retensi data radiologi indonesia"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Kebijakan Waktu Retensi Penyimpanan Data Citra Radiologi — Panduan teknis retensi data radiologi indonesia & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/046-kebijakan-waktu-retensi-penyimpanan-data-citra-radiologi.webp"
 funnel_stage: "MOFU"
 money_page: "/keamanan-data/"
 ---

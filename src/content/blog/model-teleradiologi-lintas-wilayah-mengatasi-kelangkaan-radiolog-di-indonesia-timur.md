@@ -1,6 +1,6 @@
 ---
 title: "Model Teleradiologi Lintas Wilayah: Mengatasi Kelangkaan Radiolog di Indonesia Timur"
-cluster: "Kluster 14: GEO-Disparitas Faskes & Skema Pembiayaan Daerah (9 Artikel)"
+cluster: "GEO-Disparitas Faskes & Skema Pembiayaan Daerah (9 Artikel)"
 cluster_number: 14
 article_number: 131
 focus_keyword: "teleradiologi indonesia timur rsud"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Model Teleradiologi Lintas Wilayah: Mengatasi Kelangkaan Radiolog di Indonesia Timur — Panduan teknis teleradiologi indonesia timur rsud & standar..."
+cover_image: "/images/blog/131-model-teleradiologi-lintas-wilayah-mengatasi-kelangkaan-radiolog-di-indonesia-timur.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/cloud-pacs/"
 ---

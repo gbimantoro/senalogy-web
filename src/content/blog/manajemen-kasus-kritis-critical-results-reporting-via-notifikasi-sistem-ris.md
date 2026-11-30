@@ -1,6 +1,6 @@
 ---
 title: "Manajemen Kasus Kritis (Critical Results Reporting) via Notifikasi Sistem RIS"
-cluster: "Kluster 9: Tata Kelola Klinis & Workflow Radiologi Sub-Spesialistik (81-90)"
+cluster: "Tata Kelola Klinis & Workflow Radiologi Sub-Spesialistik"
 cluster_number: 9
 article_number: 89
 focus_keyword: "critical results reporting radiologi"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Manajemen Kasus Kritis (Critical Results Reporting) via Notifikasi Sistem RIS — Panduan teknis critical results reporting radiologi & standar radiologi..."
+cover_image: "/images/blog/089-manajemen-kasus-kritis-critical-results-reporting-via-notifikasi-sistem-ris.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/ris/"
 ---

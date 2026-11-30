@@ -1,6 +1,6 @@
 ---
 title: "Pentingnya DICOM Router untuk Mengurai Payload Gambar"
-cluster: "Kluster 2: Troubleshooting Teknis & Bridging API (11-20)"
+cluster: "Troubleshooting Teknis & Bridging API"
 cluster_number: 2
 article_number: 15
 focus_keyword: "dicom router simrs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Pentingnya DICOM Router untuk Mengurai Payload Gambar — Panduan teknis dicom router simrs & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/015-pentingnya-dicom-router-untuk-mengurai-payload-gambar.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

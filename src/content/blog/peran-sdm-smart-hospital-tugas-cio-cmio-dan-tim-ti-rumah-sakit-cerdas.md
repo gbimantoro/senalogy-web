@@ -1,6 +1,6 @@
 ---
 title: "Peran SDM Smart Hospital: Tugas CIO, CMIO, dan Tim TI Rumah Sakit Cerdas"
-cluster: "Kluster 11: Kepatuhan SNI 9459:2026 Smart Hospital & Audit Fasilitas (8 Artikel)"
+cluster: "Kepatuhan SNI 9459:2026 Smart Hospital & Audit Fasilitas (8 Artikel)"
 cluster_number: 11
 article_number: 104
 focus_keyword: "sdm smart hospital cio cmio rs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Peran SDM Smart Hospital: Tugas CIO, CMIO, dan Tim TI Rumah Sakit Cerdas — Panduan teknis sdm smart hospital cio cmio rs & standar radiologi digital..."
+cover_image: "/images/blog/104-peran-sdm-smart-hospital-tugas-cio-cmio-dan-tim-ti-rumah-sakit-cerdas.webp"
 funnel_stage: "BOFU"
 money_page: "/audit-gratis/"
 ---

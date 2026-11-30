@@ -1,6 +1,6 @@
 ---
 title: "Cara Mapping Kode Terminologi LOINC di Pemeriksaan Radiologi"
-cluster: "Kluster 2: Troubleshooting Teknis & Bridging API (11-20)"
+cluster: "Troubleshooting Teknis & Bridging API"
 cluster_number: 2
 article_number: 16
 focus_keyword: "loinc radiologi satusehat"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Cara Mapping Kode Terminologi LOINC di Pemeriksaan Radiologi — Panduan teknis loinc radiologi satusehat & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/016-cara-mapping-kode-terminologi-loinc-di-pemeriksaan-radiologi.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

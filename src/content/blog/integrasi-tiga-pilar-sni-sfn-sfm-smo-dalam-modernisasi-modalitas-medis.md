@@ -1,6 +1,6 @@
 ---
 title: "Integrasi Tiga Pilar SNI (SFN, SFM, SMO) dalam Modernisasi Modalitas Medis"
-cluster: "Kluster 11: Kepatuhan SNI 9459:2026 Smart Hospital & Audit Fasilitas (8 Artikel)"
+cluster: "Kepatuhan SNI 9459:2026 Smart Hospital & Audit Fasilitas (8 Artikel)"
 cluster_number: 11
 article_number: 102
 focus_keyword: "tiga pilar sni smart hospital sfn sfm"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Integrasi Tiga Pilar SNI (SFN, SFM, SMO) dalam Modernisasi Modalitas Medis — Panduan teknis tiga pilar sni smart hospital sfn sfm & standar radiologi..."
+cover_image: "/images/blog/102-integrasi-tiga-pilar-sni-sfn-sfm-smo-dalam-modernisasi-modalitas-medis.webp"
 funnel_stage: "BOFU"
 money_page: "/audit-gratis/"
 ---

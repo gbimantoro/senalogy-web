@@ -1,6 +1,6 @@
 ---
 title: "Simulasi Unit Cost Pemeriksaan Rontgen: Sewa SaaS vs Pengadaan Alat Mandiri"
-cluster: "Kluster 13: Revenue Cycle Management (RCM) & Kebijakan \"No EMR, No Claim\" (9 Artikel)"
+cluster: "Revenue Cycle Management (RCM) & Kebijakan \"No EMR, No Claim\" (9 Artikel)"
 cluster_number: 13
 article_number: 123
 focus_keyword: "unit cost rontgen pacs saas opex"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Simulasi Unit Cost Pemeriksaan Rontgen: Sewa SaaS vs Pengadaan Alat Mandiri — Panduan teknis unit cost rontgen pacs saas opex & standar radiologi digital..."
+cover_image: "/images/blog/123-simulasi-unit-cost-pemeriksaan-rontgen-sewa-saas-vs-pengadaan-alat-mandiri.webp"
 funnel_stage: "BOFU"
 money_page: "/harga/"
 ---

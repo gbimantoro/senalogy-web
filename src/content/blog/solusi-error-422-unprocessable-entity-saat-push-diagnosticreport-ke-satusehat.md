@@ -1,6 +1,6 @@
 ---
 title: "Solusi Error 422 Unprocessable Entity saat Push DiagnosticReport ke SATUSEHAT"
-cluster: "Kluster 12: Integrasi Lanjutan SATUSEHAT, NIDR, & DICOM Router (9 Artikel)"
+cluster: "Integrasi Lanjutan SATUSEHAT, NIDR, & DICOM Router (9 Artikel)"
 cluster_number: 12
 article_number: 113
 focus_keyword: "error 422 diagnosticreport satusehat"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Solusi Error 422 Unprocessable Entity saat Push DiagnosticReport ke SATUSEHAT — Panduan teknis error 422 diagnosticreport satusehat & standar radiologi..."
+cover_image: "/images/blog/113-solusi-error-422-unprocessable-entity-saat-push-diagnosticreport-ke-satusehat.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

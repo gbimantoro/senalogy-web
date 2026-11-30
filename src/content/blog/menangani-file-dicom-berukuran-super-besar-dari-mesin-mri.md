@@ -1,6 +1,6 @@
 ---
 title: "Menangani File DICOM Berukuran Super Besar dari Mesin MRI"
-cluster: "Kluster 7: Konektivitas Hardware & Sinkronisasi Modalitas (61-70)"
+cluster: "Konektivitas Hardware & Sinkronisasi Modalitas"
 cluster_number: 7
 article_number: 64
 focus_keyword: "file dicom besar mri pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Menangani File DICOM Berukuran Super Besar dari Mesin MRI — Panduan teknis file dicom besar mri pacs & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/064-menangani-file-dicom-berukuran-super-besar-dari-mesin-mri.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

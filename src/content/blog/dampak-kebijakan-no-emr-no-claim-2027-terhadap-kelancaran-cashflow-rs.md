@@ -1,6 +1,6 @@
 ---
 title: "Dampak Kebijakan \"No EMR, No Claim\" 2027 terhadap Kelancaran Cashflow RS"
-cluster: "Kluster 13: Revenue Cycle Management (RCM) & Kebijakan \"No EMR, No Claim\" (9 Artikel)"
+cluster: "Revenue Cycle Management (RCM) & Kebijakan \"No EMR, No Claim\" (9 Artikel)"
 cluster_number: 13
 article_number: 118
 focus_keyword: "kebijakan no emr no claim bpjs 2027"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Dampak Kebijakan \"No EMR, No Claim\" 2027 terhadap Kelancaran Cashflow RS — Panduan teknis kebijakan no emr no claim bpjs 2027 & standar radiologi digital..."
+cover_image: "/images/blog/118-dampak-kebijakan-no-emr-no-claim-2027-terhadap-kelancaran-cashflow-rs.webp"
 funnel_stage: "BOFU"
 money_page: "/harga/"
 ---

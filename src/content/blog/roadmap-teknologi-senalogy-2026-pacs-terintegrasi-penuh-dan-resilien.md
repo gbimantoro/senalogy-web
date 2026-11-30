@@ -1,6 +1,6 @@
 ---
 title: "Roadmap Teknologi Senalogy 2026: PACS Terintegrasi Penuh dan Resilien"
-cluster: "Kluster 10: Skalabilitas & Ketahanan Sistem (91-100)"
+cluster: "Skalabilitas & Ketahanan Sistem"
 cluster_number: 10
 article_number: 100
 focus_keyword: "roadmap teknologi pacs 2026"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Roadmap Teknologi Senalogy 2026: PACS Terintegrasi Penuh dan Resilien — Panduan teknis roadmap teknologi pacs 2026 & standar radiologi digital Indonesia..."
+cover_image: "/images/blog/100-roadmap-teknologi-senalogy-2026-pacs-terintegrasi-penuh-dan-resilien.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/on-premise-pacs/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Memanfaatkan Analitik Data RIS untuk Mengukur KPI Dokter Radiologi"
-cluster: "Kluster 8: Manajemen Manfaat, Pembiayaan, & Strategi RS (71-80)"
+cluster: "Manajemen Manfaat, Pembiayaan, & Strategi RS"
 cluster_number: 8
 article_number: 78
 focus_keyword: "kpi dokter radiologi ris"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Memanfaatkan Analitik Data RIS untuk Mengukur KPI Dokter Radiologi — Panduan teknis kpi dokter radiologi ris & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/078-memanfaatkan-analitik-data-ris-untuk-mengukur-kpi-dokter-radiologi.webp"
 funnel_stage: "BOFU"
 money_page: "/harga/"
 ---

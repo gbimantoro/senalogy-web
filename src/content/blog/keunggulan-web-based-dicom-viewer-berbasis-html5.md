@@ -1,6 +1,6 @@
 ---
 title: "Keunggulan Web-Based DICOM Viewer Berbasis HTML5"
-cluster: "Kluster 3: Pemahaman Fundamental PACS & RIS (21-30)"
+cluster: "Pemahaman Fundamental PACS & RIS"
 cluster_number: 3
 article_number: 26
 focus_keyword: "web based dicom viewer html5"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Keunggulan Web-Based DICOM Viewer Berbasis HTML5 — Panduan teknis web based dicom viewer html5 & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/026-keunggulan-web-based-dicom-viewer-berbasis-html5.webp"
 funnel_stage: "TOFU"
 money_page: "/solusi/cloud-pacs/"
 ---

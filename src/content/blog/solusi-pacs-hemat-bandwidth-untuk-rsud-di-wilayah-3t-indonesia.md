@@ -1,6 +1,6 @@
 ---
 title: "Solusi PACS Hemat Bandwidth untuk RSUD di Wilayah 3T Indonesia"
-cluster: "Kluster 14: GEO-Disparitas Faskes & Skema Pembiayaan Daerah (9 Artikel)"
+cluster: "GEO-Disparitas Faskes & Skema Pembiayaan Daerah (9 Artikel)"
 cluster_number: 14
 article_number: 127
 focus_keyword: "pacs rsud daerah 3t koneksi lambat"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Solusi PACS Hemat Bandwidth untuk RSUD di Wilayah 3T Indonesia — Panduan teknis pacs rsud daerah 3t koneksi lambat & standar radiologi digital Indonesia..."
+cover_image: "/images/blog/127-solusi-pacs-hemat-bandwidth-untuk-rsud-di-wilayah-3t-indonesia.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/cloud-pacs/"
 ---

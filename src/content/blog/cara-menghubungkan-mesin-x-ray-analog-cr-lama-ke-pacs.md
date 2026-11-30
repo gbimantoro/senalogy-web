@@ -1,6 +1,6 @@
 ---
 title: "Cara Menghubungkan Mesin X-Ray Analog (CR) Lama ke PACS"
-cluster: "Kluster 7: Konektivitas Hardware & Sinkronisasi Modalitas (61-70)"
+cluster: "Konektivitas Hardware & Sinkronisasi Modalitas"
 cluster_number: 7
 article_number: 61
 focus_keyword: "menghubungkan mesin cr ke pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Cara Menghubungkan Mesin X-Ray Analog (CR) Lama ke PACS — Panduan teknis menghubungkan mesin cr ke pacs & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/061-cara-menghubungkan-mesin-x-ray-analog-cr-lama-ke-pacs.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

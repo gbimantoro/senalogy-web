@@ -1,6 +1,6 @@
 ---
 title: "Solusi Error Code 400 Bad Request di Modul SATUSEHAT"
-cluster: "Kluster 2: Troubleshooting Teknis & Bridging API (11-20)"
+cluster: "Troubleshooting Teknis & Bridging API"
 cluster_number: 2
 article_number: 12
 focus_keyword: "error 400 satusehat"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Solusi Error Code 400 Bad Request di Modul SATUSEHAT — Panduan teknis error 400 satusehat & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/012-solusi-error-code-400-bad-request-di-modul-satusehat.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

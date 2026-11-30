@@ -1,6 +1,6 @@
 ---
 title: "Alur Kerja Radiologi Digital: Dari Pendaftaran hingga Diagnosa"
-cluster: "Kluster 3: Pemahaman Fundamental PACS & RIS (21-30)"
+cluster: "Pemahaman Fundamental PACS & RIS"
 cluster_number: 3
 article_number: 23
 focus_keyword: "alur kerja radiologi digital"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Alur Kerja Radiologi Digital: Dari Pendaftaran hingga Diagnosa — Panduan teknis alur kerja radiologi digital & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/023-alur-kerja-radiologi-digital-dari-pendaftaran-hingga-diagnosa.webp"
 funnel_stage: "TOFU"
 money_page: "/solusi/cloud-pacs/"
 ---

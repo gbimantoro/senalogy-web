@@ -1,6 +1,6 @@
 ---
 title: "Panduan Lengkap Memilih Sistem PACS untuk RS Tipe C dan D"
-cluster: "Kluster 8: Manajemen Manfaat, Pembiayaan, & Strategi RS (71-80)"
+cluster: "Manajemen Manfaat, Pembiayaan, & Strategi RS"
 cluster_number: 8
 article_number: 71
 focus_keyword: "pilih pacs rs tipe c dan d"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Panduan Lengkap Memilih Sistem PACS untuk RS Tipe C dan D — Panduan teknis pilih pacs rs tipe c dan d & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/071-panduan-lengkap-memilih-sistem-pacs-untuk-rs-tipe-c-dan-d.webp"
 funnel_stage: "BOFU"
 money_page: "/harga/"
 ---

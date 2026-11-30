@@ -1,6 +1,6 @@
 ---
 title: "Menghitung Penurunan Days in Accounts Receivable (DAR) Pasca Bridging PACS"
-cluster: "Kluster 13: Revenue Cycle Management (RCM) & Kebijakan \"No EMR, No Claim\" (9 Artikel)"
+cluster: "Revenue Cycle Management (RCM) & Kebijakan \"No EMR, No Claim\" (9 Artikel)"
 cluster_number: 13
 article_number: 122
 focus_keyword: "menurunkan dar piutang klaim rs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Menghitung Penurunan Days in Accounts Receivable (DAR) Pasca Bridging PACS — Panduan teknis menurunkan dar piutang klaim rs & standar radiologi digital..."
+cover_image: "/images/blog/122-menghitung-penurunan-days-in-accounts-receivable-dar-pasca-bridging-pacs.webp"
 funnel_stage: "BOFU"
 money_page: "/harga/"
 ---

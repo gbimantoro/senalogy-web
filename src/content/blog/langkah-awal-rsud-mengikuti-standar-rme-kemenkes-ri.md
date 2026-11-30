@@ -1,6 +1,6 @@
 ---
 title: "Langkah Awal RSUD Mengikuti Standar RME Kemenkes RI"
-cluster: "Kluster 1: Integrasi & Regulasi SATUSEHAT Kemenkes (1-10)"
+cluster: "Integrasi & Regulasi SATUSEHAT Kemenkes"
 cluster_number: 1
 article_number: 9
 focus_keyword: "rme rsud kemenkes"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Langkah Awal RSUD Mengikuti Standar RME Kemenkes RI — Panduan teknis rme rsud kemenkes & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/009-langkah-awal-rsud-mengikuti-standar-rme-kemenkes-ri.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

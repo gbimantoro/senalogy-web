@@ -1,6 +1,6 @@
 ---
 title: "Penilaian Vendor PACS: 10 Pertanyaan yang Wajib Diajukan Direktur RS"
-cluster: "Kluster 8: Manajemen Manfaat, Pembiayaan, & Strategi RS (71-80)"
+cluster: "Manajemen Manfaat, Pembiayaan, & Strategi RS"
 cluster_number: 8
 article_number: 79
 focus_keyword: "cara menilai vendor pacs rs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Penilaian Vendor PACS: 10 Pertanyaan yang Wajib Diajukan Direktur RS — Panduan teknis cara menilai vendor pacs rs & standar radiologi digital Indonesia..."
+cover_image: "/images/blog/079-penilaian-vendor-pacs-10-pertanyaan-yang-wajib-diajukan-direktur-rs.webp"
 funnel_stage: "BOFU"
 money_page: "/harga/"
 ---

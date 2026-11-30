@@ -1,6 +1,6 @@
 ---
 title: "Syarat Enkripsi Data Medis Menurut Regulasi Kemenkes RI"
-cluster: "Kluster 5: Keamanan, Enkripsi, & Kepatuhan Data (PDP) (41-50)"
+cluster: "Keamanan, Enkripsi, & Kepatuhan Data (PDP)"
 cluster_number: 5
 article_number: 42
 focus_keyword: "enkripsi data medis kemenkes"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Syarat Enkripsi Data Medis Menurut Regulasi Kemenkes RI — Panduan teknis enkripsi data medis kemenkes & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/042-syarat-enkripsi-data-medis-menurut-regulasi-kemenkes-ri.webp"
 funnel_stage: "MOFU"
 money_page: "/keamanan-data/"
 ---

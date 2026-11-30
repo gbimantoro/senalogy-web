@@ -23,8 +23,8 @@ export default config({
       format: { contentField: 'content' },
       schema: {
         title: fields.slug({ name: { label: 'Judul Artikel' } }),
-        cluster: fields.text({ label: 'Nama Kluster' }),
-        cluster_number: fields.integer({ label: 'Nomor Kluster', defaultValue: 1 }),
+        cluster: fields.text({ label: 'Kategori Topik' }),
+        cluster_number: fields.integer({ label: 'Urutan Kategori', defaultValue: 1 }),
         article_number: fields.integer({ label: 'Nomor Artikel', defaultValue: 1 }),
         focus_keyword: fields.text({ label: 'Kata Kunci Utama' }),
         secondary_keywords: fields.array(fields.text({ label: 'Kata Kunci' }), {
@@ -38,6 +38,7 @@ export default config({
         reading_time: fields.text({ label: 'Estimasi Baca', defaultValue: '7 Menit' }),
         geo_scope: fields.text({ label: 'Cakupan GEO', defaultValue: 'Indonesia' }),
         meta_description: fields.text({ label: 'Meta Description (150-155 karakter)', multiline: true }),
+        cover_image: fields.text({ label: 'Gambar Sampul (/images/blog/...)' }),
         funnel_stage: fields.select({
           label: 'Tahap Funnel',
           options: [

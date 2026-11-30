@@ -1,6 +1,6 @@
 ---
 title: "Mengatasi Limit Transmisi Citra Besar (Gigabyte) Mesin MRI ke Cloud NIDR"
-cluster: "Kluster 12: Integrasi Lanjutan SATUSEHAT, NIDR, & DICOM Router (9 Artikel)"
+cluster: "Integrasi Lanjutan SATUSEHAT, NIDR, & DICOM Router (9 Artikel)"
 cluster_number: 12
 article_number: 115
 focus_keyword: "kompresi dicom mri satusehat nidr"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Mengatasi Limit Transmisi Citra Besar (Gigabyte) Mesin MRI ke Cloud NIDR — Panduan teknis kompresi dicom mri satusehat nidr & standar radiologi digital..."
+cover_image: "/images/blog/115-mengatasi-limit-transmisi-citra-besar-gigabyte-mesin-mri-ke-cloud-nidr.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

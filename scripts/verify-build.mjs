@@ -57,13 +57,22 @@ const blogDirs = fs
   .filter((d) => d.isDirectory());
 assert.ok(blogDirs.length >= 135, `Expected >= 135 built blog pages, found ${blogDirs.length}`);
 
+const blogIndex = readDist('blog/index.html');
+assert.ok(!/\bkluster\b/i.test(blogIndex), '/blog/ index must NOT mention Kluster');
+assert.ok(blogIndex.includes('/images/blog/'), '/blog/ index must display blog cover image previews');
+
 const samplePost = readDist(`blog/${blogDirs[0].name}/index.html`);
 assert.ok(samplePost.includes('"@type":"BlogPosting"'), 'Blog article must contain BlogPosting JSON-LD');
 assert.ok(samplePost.includes('"@type":"BreadcrumbList"'), 'Blog article must contain BreadcrumbList JSON-LD');
 assert.ok(samplePost.includes('wa.me/6287888871011'), 'Blog article must contain WhatsApp CTA');
+assert.ok(samplePost.includes('/images/blog/'), 'Blog article must include its cover image');
+assert.ok(!/\bkluster\b/i.test(samplePost), 'Blog article must NOT mention Kluster');
 
-// 7. Verify cropped light/dark logos, VNA pill, pt@senalogy.com, VISTA Mobile images & relative internal links
+// 7. Verify infinity favicon, zero hero photo, cropped light/dark logos, VNA pill, pt@senalogy.com, VISTA Mobile & /solusi/ visuals
 assert.ok(home.includes('data-type="software"'), 'Homepage must declare data-type="software"');
+assert.ok(home.includes('/favicon.png'), 'Homepage must use infinity /favicon.png');
+assert.ok(!home.includes('/images/photo-indonesian-doctors.webp'), 'Homepage hero must NOT show photo-indonesian-doctors.webp');
+assert.ok(home.includes('/images/bg-hero-diagnostic.webp'), 'Homepage hero must use bg-hero-diagnostic.webp');
 assert.ok(home.includes('/images/senalogy-logo.png'), 'Homepage must use cropped /images/senalogy-logo.png');
 assert.ok(home.includes('/images/senalogy-logo-dark.png'), 'Homepage footer must use /images/senalogy-logo-dark.png');
 assert.ok(home.includes('VENDOR NEUTRAL ARCHIVE (VNA)'), 'Homepage must display VNA hero pill');
@@ -72,10 +81,13 @@ assert.ok(!home.includes('contact@senalogy.com'), 'Homepage must NOT contain old
 assert.ok(home.includes('/images/vista-mobile-gestures.webp'), 'Homepage must include VISTA Mobile gestures screenshot');
 assert.ok(home.includes('/images/vista-mobile-tools.webp'), 'Homepage must include VISTA Mobile tools screenshot');
 assert.ok(home.includes('/images/vista-mobile-report.webp'), 'Homepage must include VISTA Mobile report screenshot');
-assert.ok(home.includes('/images/photo-indonesian-doctors.webp'), 'Homepage must include Indonesian doctors photojournalism image');
 assert.ok(home.includes('/images/photo-indonesian-radiographer.webp'), 'Homepage must include Indonesian radiographer photojournalism image');
 assert.ok(home.includes('/images/ui-vna-studies.webp'), 'Homepage must include real PDP-blurred Senalogy VNA UI');
 assert.ok(!/<a\s[^>]*href="https:\/\/www\.senalogy\.com\//.test(home), 'Internal <a> links on homepage must be relative');
+
+const solusiCloud = readDist('solusi/cloud-pacs/index.html');
+assert.ok(solusiCloud.includes('/images/bg-hero-diagnostic.webp'), '/solusi/cloud-pacs/ must include header background');
+assert.ok(solusiCloud.includes('/images/photo-indonesian-doctors.webp'), '/solusi/cloud-pacs/ must include photojournalism image');
 
 // 8. Verify JSON-LD parses cleanly on homepage
 const jsonLdMatches = [...home.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];

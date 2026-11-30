@@ -1,6 +1,6 @@
 ---
 title: "Strategi Migrasi Data PACS Lama Ratusan Terabyte Tanpa Downtime"
-cluster: "Kluster 10: Skalabilitas & Ketahanan Sistem (91-100)"
+cluster: "Skalabilitas & Ketahanan Sistem"
 cluster_number: 10
 article_number: 94
 focus_keyword: "migrasi data pacs rumah sakit"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Strategi Migrasi Data PACS Lama Ratusan Terabyte Tanpa Downtime — Panduan teknis migrasi data pacs rumah sakit & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/094-strategi-migrasi-data-pacs-lama-ratusan-terabyte-tanpa-downtime.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/on-premise-pacs/"
 ---

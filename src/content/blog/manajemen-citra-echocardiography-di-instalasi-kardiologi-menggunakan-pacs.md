@@ -1,6 +1,6 @@
 ---
 title: "Manajemen Citra Echocardiography di Instalasi Kardiologi Menggunakan PACS"
-cluster: "Kluster 9: Tata Kelola Klinis & Workflow Radiologi Sub-Spesialistik (81-90)"
+cluster: "Tata Kelola Klinis & Workflow Radiologi Sub-Spesialistik"
 cluster_number: 9
 article_number: 82
 focus_keyword: "pacs untuk echocardiography kardiologi"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Manajemen Citra Echocardiography di Instalasi Kardiologi Menggunakan PACS — Panduan teknis pacs untuk echocardiography kardiologi & standar radiologi..."
+cover_image: "/images/blog/082-manajemen-citra-echocardiography-di-instalasi-kardiologi-menggunakan-pacs.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/ris/"
 ---

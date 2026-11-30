@@ -1,6 +1,6 @@
 ---
 title: "Standar DICOM 3.0: Sejarah, Evolusi, dan Implementasinya"
-cluster: "Kluster 3: Pemahaman Fundamental PACS & RIS (21-30)"
+cluster: "Pemahaman Fundamental PACS & RIS"
 cluster_number: 3
 article_number: 29
 focus_keyword: "standar dicom 3.0"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Standar DICOM 3.0: Sejarah, Evolusi, dan Implementasinya — Panduan teknis standar dicom 3.0 & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/029-standar-dicom-3-0-sejarah-evolusi-dan-implementasinya.webp"
 funnel_stage: "TOFU"
 money_page: "/solusi/cloud-pacs/"
 ---

@@ -91,6 +91,23 @@ for (const f of files) {
 fs.mkdirSync(OUT_BLOG_DIR, { recursive: true });
 fs.mkdirSync(path.dirname(OUT_GAP_DOC), { recursive: true });
 
+const BLOG_IMG_DIR = path.resolve('public/images/blog');
+const blogImgByNum = new Map();
+if (fs.existsSync(BLOG_IMG_DIR)) {
+  for (const imgFile of fs.readdirSync(BLOG_IMG_DIR)) {
+    if (/^\d{3}-.*\.webp$/.test(imgFile)) {
+      blogImgByNum.set(Number(imgFile.slice(0, 3)), `/images/blog/${imgFile}`);
+    }
+  }
+}
+
+function cleanClusterName(rawCluster) {
+  return String(rawCluster ?? 'Radiologi Digital')
+    .replace(/^Kluster\s+\d+\s*:\s*/i, '')
+    .replace(/\s*\(\d+\s*-\s*\d+\)\s*$/i, '')
+    .trim();
+}
+
 let imported = 0;
 const importedArticles = [];
 
@@ -103,7 +120,7 @@ for (const f of files) {
   const clusterNum = Number(m?.cluster_number ?? fm.cluster_number ?? 1);
   const cMeta = CLUSTER_META[clusterNum] || { stage: 'MOFU', money: '/solusi/cloud-pacs/' };
 
-  // Clean body: remove duplicate H1 & italic metadata line, strip emojis, rewrite relative .md links
+  // Clean body: remove duplicate H1 & italic metadata line, strip emojis, rewrite relative .md links, strip Kluster N mentions
   const lines = rawBody.split(/\r?\n/);
   const cleanedLines = [];
   let skippedH1 = false;
@@ -127,9 +144,13 @@ for (const f of files) {
   });
   // Fix any old WhatsApp number typo (628788871011 -> 6287888871011)
   body = body.replace(/628788871011/g, '6287888871011');
+  // Strip any "Kluster N:" or "Kluster N" references
+  body = body.replace(/\bKluster\s+\d+\s*:?\s*/gi, '');
 
   const title = stripEmojis(m?.title || fm.title || slug);
   const metaDesc = stripEmojis(m?.meta_description || fm.meta_description || title);
+  const cleanCluster = cleanClusterName(m?.cluster || fm.cluster);
+  const coverImage = blogImgByNum.get(num) || '';
   const secondary = Array.isArray(m?.secondary_keywords)
     ? m.secondary_keywords
     : Array.isArray(fm.secondary_keywords)
@@ -139,7 +160,7 @@ for (const f of files) {
   const outContent = [
     '---',
     `title: ${escapeYaml(title)}`,
-    `cluster: ${escapeYaml(m?.cluster || fm.cluster || 'Radiologi Digital')}`,
+    `cluster: ${escapeYaml(cleanCluster)}`,
     `cluster_number: ${clusterNum}`,
     `article_number: ${num}`,
     `focus_keyword: ${escapeYaml(m?.focus_keyword || fm.focus_keyword || 'pacs rumah sakit')}`,
@@ -151,6 +172,7 @@ for (const f of files) {
     `reading_time: ${escapeYaml(fm.reading_time || '7 Menit')}`,
     `geo_scope: ${escapeYaml(fm.geo_scope || 'Indonesia')}`,
     `meta_description: ${escapeYaml(metaDesc)}`,
+    ...(coverImage ? [`cover_image: ${escapeYaml(coverImage)}`] : []),
     `funnel_stage: ${escapeYaml(cMeta.stage)}`,
     `money_page: ${escapeYaml(cMeta.money)}`,
     '---',

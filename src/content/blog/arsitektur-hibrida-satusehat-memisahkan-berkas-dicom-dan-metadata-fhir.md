@@ -1,6 +1,6 @@
 ---
 title: "Arsitektur Hibrida SATUSEHAT: Memisahkan Berkas DICOM dan Metadata FHIR"
-cluster: "Kluster 12: Integrasi Lanjutan SATUSEHAT, NIDR, & DICOM Router (9 Artikel)"
+cluster: "Integrasi Lanjutan SATUSEHAT, NIDR, & DICOM Router (9 Artikel)"
 cluster_number: 12
 article_number: 109
 focus_keyword: "integrasi nidr satusehat dicom"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Arsitektur Hibrida SATUSEHAT: Memisahkan Berkas DICOM dan Metadata FHIR — Panduan teknis integrasi nidr satusehat dicom & standar radiologi digital..."
+cover_image: "/images/blog/109-arsitektur-hibrida-satusehat-memisahkan-berkas-dicom-dan-metadata-fhir.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Peran Sentral DICOM Gateway Menyatukan Modalitas Beda Merk"
-cluster: "Kluster 7: Konektivitas Hardware & Sinkronisasi Modalitas (61-70)"
+cluster: "Konektivitas Hardware & Sinkronisasi Modalitas"
 cluster_number: 7
 article_number: 70
 focus_keyword: "dicom gateway rs beda merk"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Peran Sentral DICOM Gateway Menyatukan Modalitas Beda Merk — Panduan teknis dicom gateway rs beda merk & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/070-peran-sentral-dicom-gateway-menyatukan-modalitas-beda-merk.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Cara Mencegah Kebocoran Rekam Medis Digital Pasien"
-cluster: "Kluster 5: Keamanan, Enkripsi, & Kepatuhan Data (PDP) (41-50)"
+cluster: "Keamanan, Enkripsi, & Kepatuhan Data (PDP)"
 cluster_number: 5
 article_number: 43
 focus_keyword: "mencegah kebocoran data medis"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Cara Mencegah Kebocoran Rekam Medis Digital Pasien — Panduan teknis mencegah kebocoran data medis & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/043-cara-mencegah-kebocoran-rekam-medis-digital-pasien.webp"
 funnel_stage: "MOFU"
 money_page: "/keamanan-data/"
 ---

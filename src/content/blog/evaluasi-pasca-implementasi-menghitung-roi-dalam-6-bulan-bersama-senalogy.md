@@ -1,6 +1,6 @@
 ---
 title: "Evaluasi Pasca-Implementasi: Menghitung ROI dalam 6 Bulan Bersama Senalogy"
-cluster: "Kluster 10: Skalabilitas & Ketahanan Sistem (91-100)"
+cluster: "Skalabilitas & Ketahanan Sistem"
 cluster_number: 10
 article_number: 93
 focus_keyword: "roi 6 bulan pacs senalogy"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Evaluasi Pasca-Implementasi: Menghitung ROI dalam 6 Bulan Bersama Senalogy — Panduan teknis roi 6 bulan pacs senalogy & standar radiologi digital..."
+cover_image: "/images/blog/093-evaluasi-pasca-implementasi-menghitung-roi-dalam-6-bulan-bersama-senalogy.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/on-premise-pacs/"
 ---

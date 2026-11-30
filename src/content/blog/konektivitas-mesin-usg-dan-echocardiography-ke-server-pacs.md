@@ -1,6 +1,6 @@
 ---
 title: "Konektivitas Mesin USG dan Echocardiography ke Server PACS"
-cluster: "Kluster 7: Konektivitas Hardware & Sinkronisasi Modalitas (61-70)"
+cluster: "Konektivitas Hardware & Sinkronisasi Modalitas"
 cluster_number: 7
 article_number: 65
 focus_keyword: "usg terhubung ke pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Konektivitas Mesin USG dan Echocardiography ke Server PACS — Panduan teknis usg terhubung ke pacs & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/065-konektivitas-mesin-usg-dan-echocardiography-ke-server-pacs.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Use Case: Integrasi Cepat Data MCU (Medical Check Up) Skala Perusahaan"
-cluster: "Kluster 10: Skalabilitas & Ketahanan Sistem (91-100)"
+cluster: "Skalabilitas & Ketahanan Sistem"
 cluster_number: 10
 article_number: 95
 focus_keyword: "pacs untuk medical check up mcu"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Use Case: Integrasi Cepat Data MCU (Medical Check Up) Skala Perusahaan — Panduan teknis pacs untuk medical check up mcu & standar radiologi digital..."
+cover_image: "/images/blog/095-use-case-integrasi-cepat-data-mcu-medical-check-up-skala-perusahaan.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/on-premise-pacs/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Mitos dan Fakta Tentang Kecepatan Render Cloud PACS"
-cluster: "Kluster 4: Arsitektur Infrastruktur (Cloud vs On-Premise) (31-40)"
+cluster: "Arsitektur Infrastruktur (Cloud vs On-Premise)"
 cluster_number: 4
 article_number: 34
 focus_keyword: "kecepatan cloud pacs viewer"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Mitos dan Fakta Tentang Kecepatan Render Cloud PACS — Panduan teknis kecepatan cloud pacs viewer & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/034-mitos-dan-fakta-tentang-kecepatan-render-cloud-pacs.webp"
 funnel_stage: "BOFU"
 money_page: "/bandingkan/cloud-pacs-vs-on-premise-pacs/"
 ---

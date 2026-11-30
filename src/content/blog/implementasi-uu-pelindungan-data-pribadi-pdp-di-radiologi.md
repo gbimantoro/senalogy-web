@@ -1,6 +1,6 @@
 ---
 title: "Implementasi UU Pelindungan Data Pribadi (PDP) di Radiologi"
-cluster: "Kluster 5: Keamanan, Enkripsi, & Kepatuhan Data (PDP) (41-50)"
+cluster: "Keamanan, Enkripsi, & Kepatuhan Data (PDP)"
 cluster_number: 5
 article_number: 41
 focus_keyword: "uu pdp rekam medis radiologi"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Implementasi UU Pelindungan Data Pribadi (PDP) di Radiologi — Panduan teknis uu pdp rekam medis radiologi & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/041-implementasi-uu-pelindungan-data-pribadi-pdp-di-radiologi.webp"
 funnel_stage: "MOFU"
 money_page: "/keamanan-data/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Smart Hanging Protocols: Efisiensi Susunan Layar untuk Dokter Radiolog"
-cluster: "Kluster 9: Tata Kelola Klinis & Workflow Radiologi Sub-Spesialistik (81-90)"
+cluster: "Tata Kelola Klinis & Workflow Radiologi Sub-Spesialistik"
 cluster_number: 9
 article_number: 84
 focus_keyword: "hanging protocol dicom viewer"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Smart Hanging Protocols: Efisiensi Susunan Layar untuk Dokter Radiolog — Panduan teknis hanging protocol dicom viewer & standar radiologi digital..."
+cover_image: "/images/blog/084-smart-hanging-protocols-efisiensi-susunan-layar-untuk-dokter-radiolog.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/ris/"
 ---

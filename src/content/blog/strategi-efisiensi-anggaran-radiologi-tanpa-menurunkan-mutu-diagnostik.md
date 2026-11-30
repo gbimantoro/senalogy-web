@@ -1,6 +1,6 @@
 ---
 title: "Strategi Efisiensi Anggaran Radiologi Tanpa Menurunkan Mutu Diagnostik"
-cluster: "Kluster 8: Manajemen Manfaat, Pembiayaan, & Strategi RS (71-80)"
+cluster: "Manajemen Manfaat, Pembiayaan, & Strategi RS"
 cluster_number: 8
 article_number: 73
 focus_keyword: "efisiensi anggaran radiologi digital"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Strategi Efisiensi Anggaran Radiologi Tanpa Menurunkan Mutu Diagnostik — Panduan teknis efisiensi anggaran radiologi digital & standar radiologi digital..."
+cover_image: "/images/blog/073-strategi-efisiensi-anggaran-radiologi-tanpa-menurunkan-mutu-diagnostik.webp"
 funnel_stage: "BOFU"
 money_page: "/harga/"
 ---

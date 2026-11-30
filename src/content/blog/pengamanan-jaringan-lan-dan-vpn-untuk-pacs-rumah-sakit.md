@@ -1,6 +1,6 @@
 ---
 title: "Pengamanan Jaringan LAN dan VPN untuk PACS Rumah Sakit"
-cluster: "Kluster 5: Keamanan, Enkripsi, & Kepatuhan Data (PDP) (41-50)"
+cluster: "Keamanan, Enkripsi, & Kepatuhan Data (PDP)"
 cluster_number: 5
 article_number: 45
 focus_keyword: "keamanan jaringan vpn pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Pengamanan Jaringan LAN dan VPN untuk PACS Rumah Sakit — Panduan teknis keamanan jaringan vpn pacs & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/045-pengamanan-jaringan-lan-dan-vpn-untuk-pacs-rumah-sakit.webp"
 funnel_stage: "MOFU"
 money_page: "/keamanan-data/"
 ---

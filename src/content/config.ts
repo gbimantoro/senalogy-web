@@ -16,6 +16,7 @@ const blog = defineCollection({
     reading_time: z.string().default('7 Menit'),
     geo_scope: z.string().default('Indonesia'),
     meta_description: z.string(),
+    cover_image: z.string().optional(),
     funnel_stage: z.enum(['TOFU', 'MOFU', 'BOFU']).default('MOFU'),
     money_page: z.string().default('/solusi/cloud-pacs/'),
   }),

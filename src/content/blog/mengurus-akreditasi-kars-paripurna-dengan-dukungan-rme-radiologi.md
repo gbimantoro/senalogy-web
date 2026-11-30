@@ -1,6 +1,6 @@
 ---
 title: "Mengurus Akreditasi KARS Paripurna dengan Dukungan RME Radiologi"
-cluster: "Kluster 8: Manajemen Manfaat, Pembiayaan, & Strategi RS (71-80)"
+cluster: "Manajemen Manfaat, Pembiayaan, & Strategi RS"
 cluster_number: 8
 article_number: 74
 focus_keyword: "pacs untuk akreditasi kars"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Mengurus Akreditasi KARS Paripurna dengan Dukungan RME Radiologi — Panduan teknis pacs untuk akreditasi kars & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/074-mengurus-akreditasi-kars-paripurna-dengan-dukungan-rme-radiologi.webp"
 funnel_stage: "BOFU"
 money_page: "/harga/"
 ---

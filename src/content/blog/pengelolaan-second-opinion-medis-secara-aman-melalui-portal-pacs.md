@@ -1,6 +1,6 @@
 ---
 title: "Pengelolaan Second Opinion Medis Secara Aman Melalui Portal PACS"
-cluster: "Kluster 9: Tata Kelola Klinis & Workflow Radiologi Sub-Spesialistik (81-90)"
+cluster: "Tata Kelola Klinis & Workflow Radiologi Sub-Spesialistik"
 cluster_number: 9
 article_number: 88
 focus_keyword: "second opinion radiologi pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Pengelolaan Second Opinion Medis Secara Aman Melalui Portal PACS — Panduan teknis second opinion radiologi pacs & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/088-pengelolaan-second-opinion-medis-secara-aman-melalui-portal-pacs.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/ris/"
 ---

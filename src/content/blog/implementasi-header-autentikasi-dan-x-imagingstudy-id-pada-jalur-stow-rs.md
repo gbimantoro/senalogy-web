@@ -1,6 +1,6 @@
 ---
 title: "Implementasi Header Autentikasi dan X-ImagingStudy-ID pada Jalur STOW-RS"
-cluster: "Kluster 12: Integrasi Lanjutan SATUSEHAT, NIDR, & DICOM Router (9 Artikel)"
+cluster: "Integrasi Lanjutan SATUSEHAT, NIDR, & DICOM Router (9 Artikel)"
 cluster_number: 12
 article_number: 112
 focus_keyword: "x imagingstudy id fhir satusehat"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Implementasi Header Autentikasi dan X-ImagingStudy-ID pada Jalur STOW-RS — Panduan teknis x imagingstudy id fhir satusehat & standar radiologi digital..."
+cover_image: "/images/blog/112-implementasi-header-autentikasi-dan-x-imagingstudy-id-pada-jalur-stow-rs.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

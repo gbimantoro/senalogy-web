@@ -1,6 +1,6 @@
 ---
 title: "Manajemen Antrean Transmisi (Durable Message Queue) untuk Jaringan RS Tidak Stabil"
-cluster: "Kluster 12: Integrasi Lanjutan SATUSEHAT, NIDR, & DICOM Router (9 Artikel)"
+cluster: "Integrasi Lanjutan SATUSEHAT, NIDR, & DICOM Router (9 Artikel)"
 cluster_number: 12
 article_number: 117
 focus_keyword: "message queue satusehat sqlite redis"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Manajemen Antrean Transmisi (Durable Message Queue) untuk Jaringan RS Tidak Stabil — Panduan teknis message queue satusehat sqlite redis & standar..."
+cover_image: "/images/blog/117-manajemen-antrean-transmisi-durable-message-queue-untuk-jaringan-rs-tidak-stabil.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

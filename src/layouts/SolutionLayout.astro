@@ -18,6 +18,9 @@ interface Props {
   shortAnswer: string;
   appCategory: string;
   appSubCategory: string;
+  headerBgImage?: string;
+  photoImage?: string;
+  photoAlt?: string;
   problemsSolved: string[];
   features: string[];
   integrations: string[];
@@ -34,6 +37,9 @@ const {
   shortAnswer,
   appCategory,
   appSubCategory,
+  headerBgImage = '/images/bg-hero-diagnostic.webp',
+  photoImage,
+  photoAlt,
   problemsSolved,
   features,
   integrations,
@@ -93,33 +99,79 @@ const schema = {
 ---
 
 <BaseLayout title={title} description={description} canonicalPath={canonicalPath} extraSchema={schema}>
-  <article class="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8">
-    <nav aria-label="Breadcrumb" class="mb-6 font-mono text-xs text-slate-500">
-      <a href="/" class="hover:text-clinical-teal">Beranda</a>
-      <span class="mx-2">/</span>
-      <a href="/solusi/" class="hover:text-clinical-teal">Solusi</a>
-      <span class="mx-2">/</span>
-      <span class="text-slate-900">{code}</span>
-    </nav>
+  <!-- Atmospheric Solution Header -->
+  <header class="relative overflow-hidden border-b border-slate-200 bg-slate-50 py-12 sm:py-16">
+    <div class="pointer-events-none absolute inset-0 z-0 select-none overflow-hidden" aria-hidden="true">
+      <img
+        src={headerBgImage}
+        alt=""
+        width="1376"
+        height="768"
+        loading="eager"
+        decoding="async"
+        class="h-full w-full object-cover object-right opacity-[0.22] md:opacity-[0.30]"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-slate-50 via-slate-50/88 to-slate-50/35"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-slate-50 via-transparent to-slate-50/85"></div>
+    </div>
 
-    <header class="border-b border-slate-200 pb-10">
-      <span class="inline-block rounded-md bg-slate-900 px-3 py-1 font-mono text-xs font-semibold text-teal-400">
-        {code}
-      </span>
-      <h1 class="mt-4 font-display text-3xl font-extrabold text-slate-950 sm:text-4xl">{h1}</h1>
-      <p class="mt-4 text-base leading-relaxed text-slate-700 sm:text-lg">{shortAnswer}</p>
-      <div class="mt-7 flex flex-wrap gap-3">
-        <a href={waUrl} target="_blank" rel="noopener noreferrer" data-wa data-pos="solution-hero" class="clinical-btn-wa">
-          Minta Penawaran via WhatsApp
-        </a>
-        <a href={SITE.calendarUrl} target="_blank" rel="noopener noreferrer" class="clinical-btn-primary">
-          Jadwalkan Demo 30 Menit
-        </a>
-        <a href="/harga/" class="clinical-btn-secondary">Lihat Skema Paket</a>
+    <div class="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <nav aria-label="Breadcrumb" class="mb-5 font-mono text-xs text-slate-600">
+        <a href="/" class="hover:text-clinical-teal">Beranda</a>
+        <span class="mx-2">/</span>
+        <a href="/solusi/" class="hover:text-clinical-teal">Solusi</a>
+        <span class="mx-2">/</span>
+        <span class="font-semibold text-slate-900">{code}</span>
+      </nav>
+
+      <div class="max-w-3xl">
+        <span class="inline-block rounded-md bg-slate-900 px-3 py-1 font-mono text-xs font-semibold text-cyan-400">
+          {code}
+        </span>
+        <h1 class="mt-4 font-display text-3xl font-extrabold text-slate-950 sm:text-4xl lg:text-5xl">{h1}</h1>
+        <p class="mt-4 text-base leading-relaxed text-slate-700 sm:text-lg">{shortAnswer}</p>
+        <div class="mt-7 flex flex-wrap gap-3">
+          <a href={waUrl} target="_blank" rel="noopener noreferrer" data-wa data-pos="solution-hero" class="clinical-btn-wa">
+            Minta Penawaran via WhatsApp
+          </a>
+          <a href="/demo/" class="clinical-btn-primary">
+            Jadwalkan Demo 30 Menit
+          </a>
+          <a href="/harga/" class="clinical-btn-secondary">Lihat Skema Paket</a>
+        </div>
       </div>
-    </header>
+    </div>
+  </header>
 
-    <div class="mt-10 grid gap-6 md:grid-cols-2">
+  <article class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
+    {photoImage && (
+      <div class="mb-10 grid items-center gap-6 overflow-hidden rounded-2xl border border-slate-200 bg-white p-4 sm:p-6 lg:grid-cols-12">
+        <div class="overflow-hidden rounded-xl border border-slate-200 bg-slate-100 lg:col-span-7">
+          <img
+            src={photoImage}
+            alt={photoAlt || h1}
+            width="1280"
+            height="714"
+            loading="lazy"
+            decoding="async"
+            class="h-auto w-full object-cover"
+          />
+        </div>
+        <div class="space-y-3 lg:col-span-5 lg:pl-2">
+          <h2 class="font-display text-xl font-bold text-slate-950">
+            Implementasi Nyata di Fasilitas Kesehatan Indonesia
+          </h2>
+          <p class="text-sm leading-relaxed text-slate-600">
+            Dirancang untuk alur kerja dokter spesialis radiologi, radiografer, dan tim IT rumah sakit di Indonesia — mulai dari puskesmas dan klinik utama hingga rumah sakit rujukan multi-cabang.
+          </p>
+          <a href="/demo/" class="inline-flex items-center text-sm font-semibold text-clinical-teal hover:underline">
+            Lihat demo alur kerja langsung &rarr;
+          </a>
+        </div>
+      </div>
+    )}
+
+    <div class="grid gap-6 md:grid-cols-2">
       <section class="clinical-card p-6">
         <h2 class="font-display text-lg font-bold text-slate-950">Masalah Operasional yang Diselesaikan</h2>
         <ul class="mt-4 space-y-2.5 text-sm text-slate-700">

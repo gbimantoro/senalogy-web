@@ -1,6 +1,6 @@
 ---
 title: "Solusi Hybrid PACS: Kombinasi Keamanan Lokal & Skalabilitas Cloud"
-cluster: "Kluster 4: Arsitektur Infrastruktur (Cloud vs On-Premise) (31-40)"
+cluster: "Arsitektur Infrastruktur (Cloud vs On-Premise)"
 cluster_number: 4
 article_number: 35
 focus_keyword: "hybrid pacs indonesia"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Solusi Hybrid PACS: Kombinasi Keamanan Lokal & Skalabilitas Cloud — Panduan teknis hybrid pacs indonesia & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/035-solusi-hybrid-pacs-kombinasi-keamanan-lokal-skalabilitas-cloud.webp"
 funnel_stage: "BOFU"
 money_page: "/bandingkan/cloud-pacs-vs-on-premise-pacs/"
 ---

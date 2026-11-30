@@ -1,6 +1,6 @@
 ---
 title: "Menghubungkan Modalitas Radiologi Hibah Kemenkes (SIHREN) ke Sistem EMR Lokal"
-cluster: "Kluster 14: GEO-Disparitas Faskes & Skema Pembiayaan Daerah (9 Artikel)"
+cluster: "GEO-Disparitas Faskes & Skema Pembiayaan Daerah (9 Artikel)"
 cluster_number: 14
 article_number: 132
 focus_keyword: "integrasi alkes sihren kemenkes rme"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Menghubungkan Modalitas Radiologi Hibah Kemenkes (SIHREN) ke Sistem EMR Lokal — Panduan teknis integrasi alkes sihren kemenkes rme & standar radiologi..."
+cover_image: "/images/blog/132-menghubungkan-modalitas-radiologi-hibah-kemenkes-sihren-ke-sistem-emr-lokal.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/cloud-pacs/"
 ---

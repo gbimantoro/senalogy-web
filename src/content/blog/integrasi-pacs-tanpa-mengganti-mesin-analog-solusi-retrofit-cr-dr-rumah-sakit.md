@@ -1,6 +1,6 @@
 ---
 title: "Integrasi PACS Tanpa Mengganti Mesin Analog: Solusi Retrofit CR/DR Rumah Sakit"
-cluster: "Kluster 14: GEO-Disparitas Faskes & Skema Pembiayaan Daerah (9 Artikel)"
+cluster: "GEO-Disparitas Faskes & Skema Pembiayaan Daerah (9 Artikel)"
 cluster_number: 14
 article_number: 135
 focus_keyword: "retrofit cr ke dr pacs hemat biaya"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Integrasi PACS Tanpa Mengganti Mesin Analog: Solusi Retrofit CR/DR Rumah Sakit — Panduan teknis retrofit cr ke dr pacs hemat biaya & standar radiologi..."
+cover_image: "/images/blog/135-integrasi-pacs-tanpa-mengganti-mesin-analog-solusi-retrofit-cr-dr-rumah-sakit.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/cloud-pacs/"
 ---

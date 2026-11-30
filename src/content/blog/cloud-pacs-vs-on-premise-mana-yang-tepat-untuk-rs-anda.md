@@ -1,6 +1,6 @@
 ---
 title: "Cloud PACS vs On-Premise: Mana yang Tepat untuk RS Anda?"
-cluster: "Kluster 4: Arsitektur Infrastruktur (Cloud vs On-Premise) (31-40)"
+cluster: "Arsitektur Infrastruktur (Cloud vs On-Premise)"
 cluster_number: 4
 article_number: 31
 focus_keyword: "cloud pacs vs on premise"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Cloud PACS vs On-Premise: Mana yang Tepat untuk RS Anda? — Panduan teknis cloud pacs vs on premise & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/031-cloud-pacs-vs-on-premise-mana-yang-tepat-untuk-rs-anda.webp"
 funnel_stage: "BOFU"
 money_page: "/bandingkan/cloud-pacs-vs-on-premise-pacs/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Mengatasi Masalah Umum Jaringan LAN Modalitas ke PACS Server"
-cluster: "Kluster 7: Konektivitas Hardware & Sinkronisasi Modalitas (61-70)"
+cluster: "Konektivitas Hardware & Sinkronisasi Modalitas"
 cluster_number: 7
 article_number: 66
 focus_keyword: "jaringan lokal modalitas pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Mengatasi Masalah Umum Jaringan LAN Modalitas ke PACS Server — Panduan teknis jaringan lokal modalitas pacs & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/066-mengatasi-masalah-umum-jaringan-lan-modalitas-ke-pacs-server.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Fitur 3D Rendering & Multiplanar Reconstruction (MPR) pada Web Viewer"
-cluster: "Kluster 9: Tata Kelola Klinis & Workflow Radiologi Sub-Spesialistik (81-90)"
+cluster: "Tata Kelola Klinis & Workflow Radiologi Sub-Spesialistik"
 cluster_number: 9
 article_number: 85
 focus_keyword: "3d rendering mpr dicom viewer"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Fitur 3D Rendering & Multiplanar Reconstruction (MPR) pada Web Viewer — Panduan teknis 3d rendering mpr dicom viewer & standar radiologi digital Indonesia..."
+cover_image: "/images/blog/085-fitur-3d-rendering-multiplanar-reconstruction-mpr-pada-web-viewer.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/ris/"
 ---

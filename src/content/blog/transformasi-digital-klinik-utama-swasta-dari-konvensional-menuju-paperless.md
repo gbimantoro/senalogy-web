@@ -1,6 +1,6 @@
 ---
 title: "Transformasi Digital Klinik Utama Swasta: Dari Konvensional Menuju Paperless"
-cluster: "Kluster 14: GEO-Disparitas Faskes & Skema Pembiayaan Daerah (9 Artikel)"
+cluster: "GEO-Disparitas Faskes & Skema Pembiayaan Daerah (9 Artikel)"
 cluster_number: 14
 article_number: 130
 focus_keyword: "digitalisasi radiologi klinik swasta"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Transformasi Digital Klinik Utama Swasta: Dari Konvensional Menuju Paperless — Panduan teknis digitalisasi radiologi klinik swasta & standar radiologi..."
+cover_image: "/images/blog/130-transformasi-digital-klinik-utama-swasta-dari-konvensional-menuju-paperless.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/cloud-pacs/"
 ---

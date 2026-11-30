@@ -1,6 +1,6 @@
 ---
 title: "Fitur Voice Dictation pada RIS: Menghemat Waktu Baca Radiolog"
-cluster: "Kluster 3: Pemahaman Fundamental PACS & RIS (21-30)"
+cluster: "Pemahaman Fundamental PACS & RIS"
 cluster_number: 3
 article_number: 30
 focus_keyword: "voice dictation ris radiologi"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Fitur Voice Dictation pada RIS: Menghemat Waktu Baca Radiolog — Panduan teknis voice dictation ris radiologi & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/030-fitur-voice-dictation-pada-ris-menghemat-waktu-baca-radiolog.webp"
 funnel_stage: "TOFU"
 money_page: "/solusi/cloud-pacs/"
 ---

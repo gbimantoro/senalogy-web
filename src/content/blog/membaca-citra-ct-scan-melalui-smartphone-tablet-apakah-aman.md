@@ -1,6 +1,6 @@
 ---
 title: "Membaca Citra CT-Scan Melalui Smartphone/Tablet: Apakah Aman?"
-cluster: "Kluster 6: Ekosistem Teleradiologi & Diagnostik Jarak Jauh (51-60)"
+cluster: "Ekosistem Teleradiologi & Diagnostik Jarak Jauh"
 cluster_number: 6
 article_number: 58
 focus_keyword: "baca ct scan di smartphone"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Membaca Citra CT-Scan Melalui Smartphone/Tablet: Apakah Aman? — Panduan teknis baca ct scan di smartphone & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/058-membaca-citra-ct-scan-melalui-smartphone-tablet-apakah-aman.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/teleradiologi/"
 ---

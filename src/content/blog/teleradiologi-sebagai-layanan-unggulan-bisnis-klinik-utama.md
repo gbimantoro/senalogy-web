@@ -1,6 +1,6 @@
 ---
 title: "Teleradiologi sebagai Layanan Unggulan Bisnis Klinik Utama"
-cluster: "Kluster 6: Ekosistem Teleradiologi & Diagnostik Jarak Jauh (51-60)"
+cluster: "Ekosistem Teleradiologi & Diagnostik Jarak Jauh"
 cluster_number: 6
 article_number: 60
 focus_keyword: "teleradiologi untuk klinik utama"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Teleradiologi sebagai Layanan Unggulan Bisnis Klinik Utama — Panduan teknis teleradiologi untuk klinik utama & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/060-teleradiologi-sebagai-layanan-unggulan-bisnis-klinik-utama.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/teleradiologi/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Panduan Tata Kelola Rekam Medis Radiologi Sesuai Standar Akreditasi JCI"
-cluster: "Kluster 9: Tata Kelola Klinis & Workflow Radiologi Sub-Spesialistik (81-90)"
+cluster: "Tata Kelola Klinis & Workflow Radiologi Sub-Spesialistik"
 cluster_number: 9
 article_number: 83
 focus_keyword: "standar jci radiologi pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Panduan Tata Kelola Rekam Medis Radiologi Sesuai Standar Akreditasi JCI — Panduan teknis standar jci radiologi pacs & standar radiologi digital Indonesia..."
+cover_image: "/images/blog/083-panduan-tata-kelola-rekam-medis-radiologi-sesuai-standar-akreditasi-jci.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/ris/"
 ---

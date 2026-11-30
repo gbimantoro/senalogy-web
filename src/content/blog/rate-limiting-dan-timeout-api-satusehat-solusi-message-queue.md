@@ -1,6 +1,6 @@
 ---
 title: "Rate Limiting dan Timeout API SATUSEHAT: Solusi Message Queue"
-cluster: "Kluster 2: Troubleshooting Teknis & Bridging API (11-20)"
+cluster: "Troubleshooting Teknis & Bridging API"
 cluster_number: 2
 article_number: 18
 focus_keyword: "timeout api satusehat queue"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Rate Limiting dan Timeout API SATUSEHAT: Solusi Message Queue — Panduan teknis timeout api satusehat queue & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/018-rate-limiting-dan-timeout-api-satusehat-solusi-message-queue.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

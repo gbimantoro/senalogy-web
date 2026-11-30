@@ -1,6 +1,6 @@
 ---
 title: "Konsekuensi Hukum Jika RS Gagal Kirim Data SATUSEHAT"
-cluster: "Kluster 1: Integrasi & Regulasi SATUSEHAT Kemenkes (1-10)"
+cluster: "Integrasi & Regulasi SATUSEHAT Kemenkes"
 cluster_number: 1
 article_number: 8
 focus_keyword: "sanksi satusehat kemenkes"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Konsekuensi Hukum Jika RS Gagal Kirim Data SATUSEHAT — Panduan teknis sanksi satusehat kemenkes & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/008-konsekuensi-hukum-jika-rs-gagal-kirim-data-satusehat.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

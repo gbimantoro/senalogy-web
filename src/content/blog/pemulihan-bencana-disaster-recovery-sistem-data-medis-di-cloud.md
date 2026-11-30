@@ -1,6 +1,6 @@
 ---
 title: "Pemulihan Bencana (Disaster Recovery) Sistem Data Medis di Cloud"
-cluster: "Kluster 4: Arsitektur Infrastruktur (Cloud vs On-Premise) (31-40)"
+cluster: "Arsitektur Infrastruktur (Cloud vs On-Premise)"
 cluster_number: 4
 article_number: 39
 focus_keyword: "disaster recovery pacs rs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Pemulihan Bencana (Disaster Recovery) Sistem Data Medis di Cloud — Panduan teknis disaster recovery pacs rs & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/039-pemulihan-bencana-disaster-recovery-sistem-data-medis-di-cloud.webp"
 funnel_stage: "BOFU"
 money_page: "/bandingkan/cloud-pacs-vs-on-premise-pacs/"
 ---

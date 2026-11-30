@@ -1,6 +1,6 @@
 ---
 title: "Strategi Penyusunan Masterplan 5-15 Tahun RSUD Sesuai Kerangka INAHEF"
-cluster: "Kluster 11: Kepatuhan SNI 9459:2026 Smart Hospital & Audit Fasilitas (8 Artikel)"
+cluster: "Kepatuhan SNI 9459:2026 Smart Hospital & Audit Fasilitas (8 Artikel)"
 cluster_number: 11
 article_number: 108
 focus_keyword: "masterplan rsud smart hospital inahef"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Strategi Penyusunan Masterplan 5-15 Tahun RSUD Sesuai Kerangka INAHEF — Panduan teknis masterplan rsud smart hospital inahef & standar radiologi digital..."
+cover_image: "/images/blog/108-strategi-penyusunan-masterplan-5-15-tahun-rsud-sesuai-kerangka-inahef.webp"
 funnel_stage: "BOFU"
 money_page: "/audit-gratis/"
 ---

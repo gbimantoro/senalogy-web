@@ -1,6 +1,6 @@
 ---
 title: "Aspek Legalitas dan Regulasi Praktik Teleradiologi di Indonesia"
-cluster: "Kluster 6: Ekosistem Teleradiologi & Diagnostik Jarak Jauh (51-60)"
+cluster: "Ekosistem Teleradiologi & Diagnostik Jarak Jauh"
 cluster_number: 6
 article_number: 55
 focus_keyword: "legalitas teleradiologi indonesia"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Aspek Legalitas dan Regulasi Praktik Teleradiologi di Indonesia — Panduan teknis legalitas teleradiologi indonesia & standar radiologi digital Indonesia..."
+cover_image: "/images/blog/055-aspek-legalitas-dan-regulasi-praktik-teleradiologi-di-indonesia.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/teleradiologi/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Standar Keamanan Data Citra Medis Pasien Menurut UU Perlindungan Data Pribadi (PDP)"
-cluster: "Kluster 14: GEO-Disparitas Faskes & Skema Pembiayaan Daerah (9 Artikel)"
+cluster: "GEO-Disparitas Faskes & Skema Pembiayaan Daerah (9 Artikel)"
 cluster_number: 14
 article_number: 134
 focus_keyword: "uu pdp enkripsi data radiologi rs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Standar Keamanan Data Citra Medis Pasien Menurut UU Perlindungan Data Pribadi (PDP) — Panduan teknis uu pdp enkripsi data radiologi rs & standar radiologi..."
+cover_image: "/images/blog/134-standar-keamanan-data-citra-medis-pasien-menurut-uu-perlindungan-data-pribadi-pdp.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/cloud-pacs/"
 ---

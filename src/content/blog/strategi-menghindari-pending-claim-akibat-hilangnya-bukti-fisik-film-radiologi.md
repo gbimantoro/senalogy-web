@@ -1,6 +1,6 @@
 ---
 title: "Strategi Menghindari Pending Claim Akibat Hilangnya Bukti Fisik Film Radiologi"
-cluster: "Kluster 13: Revenue Cycle Management (RCM) & Kebijakan \"No EMR, No Claim\" (9 Artikel)"
+cluster: "Revenue Cycle Management (RCM) & Kebijakan \"No EMR, No Claim\" (9 Artikel)"
 cluster_number: 13
 article_number: 125
 focus_keyword: "pending claim radiologi tanpa film"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Strategi Menghindari Pending Claim Akibat Hilangnya Bukti Fisik Film Radiologi — Panduan teknis pending claim radiologi tanpa film & standar radiologi..."
+cover_image: "/images/blog/125-strategi-menghindari-pending-claim-akibat-hilangnya-bukti-fisik-film-radiologi.webp"
 funnel_stage: "BOFU"
 money_page: "/harga/"
 ---

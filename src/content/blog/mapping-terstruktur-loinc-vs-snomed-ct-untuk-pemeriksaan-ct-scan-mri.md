@@ -1,6 +1,6 @@
 ---
 title: "Mapping Terstruktur LOINC vs SNOMED-CT untuk Pemeriksaan CT-Scan & MRI"
-cluster: "Kluster 12: Integrasi Lanjutan SATUSEHAT, NIDR, & DICOM Router (9 Artikel)"
+cluster: "Integrasi Lanjutan SATUSEHAT, NIDR, & DICOM Router (9 Artikel)"
 cluster_number: 12
 article_number: 114
 focus_keyword: "loinc snomed ct radiologi mapping"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Mapping Terstruktur LOINC vs SNOMED-CT untuk Pemeriksaan CT-Scan & MRI — Panduan teknis loinc snomed ct radiologi mapping & standar radiologi digital..."
+cover_image: "/images/blog/114-mapping-terstruktur-loinc-vs-snomed-ct-untuk-pemeriksaan-ct-scan-mri.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

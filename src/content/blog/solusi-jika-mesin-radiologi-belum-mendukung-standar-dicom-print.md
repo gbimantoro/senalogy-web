@@ -1,6 +1,6 @@
 ---
 title: "Solusi Jika Mesin Radiologi Belum Mendukung Standar DICOM Print"
-cluster: "Kluster 7: Konektivitas Hardware & Sinkronisasi Modalitas (61-70)"
+cluster: "Konektivitas Hardware & Sinkronisasi Modalitas"
 cluster_number: 7
 article_number: 69
 focus_keyword: "solusi dicom print radiologi"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Solusi Jika Mesin Radiologi Belum Mendukung Standar DICOM Print — Panduan teknis solusi dicom print radiologi & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/069-solusi-jika-mesin-radiologi-belum-mendukung-standar-dicom-print.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

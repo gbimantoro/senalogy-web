@@ -47,20 +47,59 @@ const solutions = [
   description="Jelajahi solusi Senalogy PACS RIS: Vendor Neutral Archive (VNA), VISTA Cloud & Mobile PACS, On-Premise & Hybrid PACS, 3D Visualization Workstation, RIS, dan integrasi SATUSEHAT."
   canonicalPath="/solusi/"
 >
-  <section class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-    <div class="max-w-3xl">
-      <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">
-        Ekosistem Senalogy PACS RIS
-      </p>
-      <h1 class="mt-2 font-display text-3xl font-extrabold text-slate-950 sm:text-4xl">
-        Vendor Neutral Archive (VNA), PACS RIS, dan Integrasi SATUSEHAT
-      </h1>
-      <p class="mt-4 text-base leading-relaxed text-slate-600">
-        Dimulai dari Vendor Neutral Archive (VNA) untuk menyatukan modalitas multi-merek hingga Cloud, On-Premise, dan Hybrid PACS, Web &amp; Mobile DICOM Viewer, Workstation 3D Advanced Visualization, serta integrasi penuh ke SIMRS dan SATUSEHAT.
-      </p>
+  <header class="relative overflow-hidden border-b border-slate-200 bg-slate-50 py-14 sm:py-16">
+    <div class="pointer-events-none absolute inset-0 z-0 select-none overflow-hidden" aria-hidden="true">
+      <img
+        src="/images/bg-hero-diagnostic.webp"
+        alt=""
+        width="1376"
+        height="768"
+        loading="eager"
+        decoding="async"
+        class="h-full w-full object-cover object-right opacity-[0.22] md:opacity-[0.30]"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-slate-50 via-slate-50/88 to-slate-50/35"></div>
     </div>
 
-    <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+    <div class="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">
+          Ekosistem Senalogy PACS RIS
+        </p>
+        <h1 class="mt-2 font-display text-3xl font-extrabold text-slate-950 sm:text-4xl lg:text-5xl">
+          Vendor Neutral Archive (VNA), PACS RIS, dan Integrasi SATUSEHAT
+        </h1>
+        <p class="mt-4 text-base leading-relaxed text-slate-700 sm:text-lg">
+          Dimulai dari Vendor Neutral Archive (VNA) untuk menyatukan modalitas multi-merek hingga Cloud, On-Premise, dan Hybrid PACS, Web &amp; Mobile DICOM Viewer, Workstation 3D Advanced Visualization, serta integrasi penuh ke SIMRS dan SATUSEHAT.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <section class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+    <div class="mb-10 grid items-center gap-6 overflow-hidden rounded-2xl border border-slate-200 bg-white p-4 sm:p-6 lg:grid-cols-12">
+      <div class="overflow-hidden rounded-xl border border-slate-200 bg-slate-100 lg:col-span-6">
+        <img
+          src="/images/photo-indonesian-doctors.webp"
+          alt="Dokter spesialis radiologi Indonesia berdiskusi di ruang baca radiologi rumah sakit"
+          width="1280"
+          height="714"
+          loading="lazy"
+          decoding="async"
+          class="h-auto w-full object-cover"
+        />
+      </div>
+      <div class="space-y-3 lg:col-span-6 lg:pl-4">
+        <h2 class="font-display text-2xl font-bold text-slate-950">
+          Satu Ekosistem untuk Radiolog, Radiografer, dan Tim IT RS
+        </h2>
+        <p class="text-sm leading-relaxed text-slate-600">
+          Setiap modul Senalogy dirancang agar mudah diadopsi oleh klinisi sekaligus memenuhi standar interoperabilitas DICOM 3.0, HL7 v2, FHIR R4, dan kepatuhan UU PDP No. 27/2022.
+        </p>
+      </div>
+    </div>
+
+    <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
       {solutions.map((s) => (
         <a href={s.href} class="clinical-card group flex flex-col justify-between p-6">
           <div>

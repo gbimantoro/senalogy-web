@@ -1,6 +1,6 @@
 ---
 title: "Mengapa Rumah Sakit Harus Meninggalkan Cetak Film Rontgen"
-cluster: "Kluster 3: Pemahaman Fundamental PACS & RIS (21-30)"
+cluster: "Pemahaman Fundamental PACS & RIS"
 cluster_number: 3
 article_number: 28
 focus_keyword: "film rontgen vs digital pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Mengapa Rumah Sakit Harus Meninggalkan Cetak Film Rontgen — Panduan teknis film rontgen vs digital pacs & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/028-mengapa-rumah-sakit-harus-meninggalkan-cetak-film-rontgen.webp"
 funnel_stage: "TOFU"
 money_page: "/solusi/cloud-pacs/"
 ---

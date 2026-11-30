@@ -1,6 +1,6 @@
 ---
 title: "Integrasi Alat Pengukuran Ortopedi Digital pada Modul PACS"
-cluster: "Kluster 9: Tata Kelola Klinis & Workflow Radiologi Sub-Spesialistik (81-90)"
+cluster: "Tata Kelola Klinis & Workflow Radiologi Sub-Spesialistik"
 cluster_number: 9
 article_number: 86
 focus_keyword: "pengukuran ortopedi digital pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Integrasi Alat Pengukuran Ortopedi Digital pada Modul PACS — Panduan teknis pengukuran ortopedi digital pacs & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/086-integrasi-alat-pengukuran-ortopedi-digital-pada-modul-pacs.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/ris/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Strategi Pelatihan Staf Radiografer untuk Adaptasi Sistem PACS Baru"
-cluster: "Kluster 8: Manajemen Manfaat, Pembiayaan, & Strategi RS (71-80)"
+cluster: "Manajemen Manfaat, Pembiayaan, & Strategi RS"
 cluster_number: 8
 article_number: 76
 focus_keyword: "pelatihan radiografer pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Strategi Pelatihan Staf Radiografer untuk Adaptasi Sistem PACS Baru — Panduan teknis pelatihan radiografer pacs & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/076-strategi-pelatihan-staf-radiografer-untuk-adaptasi-sistem-pacs-baru.webp"
 funnel_stage: "BOFU"
 money_page: "/harga/"
 ---

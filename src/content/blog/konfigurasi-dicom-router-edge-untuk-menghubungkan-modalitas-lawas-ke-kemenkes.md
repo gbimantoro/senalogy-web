@@ -1,6 +1,6 @@
 ---
 title: "Konfigurasi DICOM Router Edge untuk Menghubungkan Modalitas Lawas ke Kemenkes"
-cluster: "Kluster 12: Integrasi Lanjutan SATUSEHAT, NIDR, & DICOM Router (9 Artikel)"
+cluster: "Integrasi Lanjutan SATUSEHAT, NIDR, & DICOM Router (9 Artikel)"
 cluster_number: 12
 article_number: 110
 focus_keyword: "dicom router kemenkes modalitas lama"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Konfigurasi DICOM Router Edge untuk Menghubungkan Modalitas Lawas ke Kemenkes — Panduan teknis dicom router kemenkes modalitas lama & standar radiologi..."
+cover_image: "/images/blog/110-konfigurasi-dicom-router-edge-untuk-menghubungkan-modalitas-lawas-ke-kemenkes.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

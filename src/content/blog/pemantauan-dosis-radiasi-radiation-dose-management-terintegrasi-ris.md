@@ -1,6 +1,6 @@
 ---
 title: "Pemantauan Dosis Radiasi (Radiation Dose Management) Terintegrasi RIS"
-cluster: "Kluster 9: Tata Kelola Klinis & Workflow Radiologi Sub-Spesialistik (81-90)"
+cluster: "Tata Kelola Klinis & Workflow Radiologi Sub-Spesialistik"
 cluster_number: 9
 article_number: 87
 focus_keyword: "radiation dose management ris"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Pemantauan Dosis Radiasi (Radiation Dose Management) Terintegrasi RIS — Panduan teknis radiation dose management ris & standar radiologi digital Indonesia..."
+cover_image: "/images/blog/087-pemantauan-dosis-radiasi-radiation-dose-management-terintegrasi-ris.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/ris/"
 ---

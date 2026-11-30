@@ -1,6 +1,6 @@
 ---
 title: "Cara Menarik Banyak Pasien dengan Layanan Radiologi Digital Cepat"
-cluster: "Kluster 8: Manajemen Manfaat, Pembiayaan, & Strategi RS (71-80)"
+cluster: "Manajemen Manfaat, Pembiayaan, & Strategi RS"
 cluster_number: 8
 article_number: 75
 focus_keyword: "radiologi digital pasien puas"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Cara Menarik Banyak Pasien dengan Layanan Radiologi Digital Cepat — Panduan teknis radiologi digital pasien puas & standar radiologi digital Indonesia..."
+cover_image: "/images/blog/075-cara-menarik-banyak-pasien-dengan-layanan-radiologi-digital-cepat.webp"
 funnel_stage: "BOFU"
 money_page: "/harga/"
 ---

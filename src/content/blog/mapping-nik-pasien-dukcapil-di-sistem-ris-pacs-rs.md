@@ -1,6 +1,6 @@
 ---
 title: "Mapping NIK Pasien Dukcapil di Sistem RIS PACS RS"
-cluster: "Kluster 1: Integrasi & Regulasi SATUSEHAT Kemenkes (1-10)"
+cluster: "Integrasi & Regulasi SATUSEHAT Kemenkes"
 cluster_number: 1
 article_number: 7
 focus_keyword: "nik pasien satusehat radiologi"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Mapping NIK Pasien Dukcapil di Sistem RIS PACS RS — Panduan teknis nik pasien satusehat radiologi & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/007-mapping-nik-pasien-dukcapil-di-sistem-ris-pacs-rs.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

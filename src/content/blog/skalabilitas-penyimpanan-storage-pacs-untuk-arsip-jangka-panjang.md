@@ -1,6 +1,6 @@
 ---
 title: "Skalabilitas Penyimpanan (Storage) PACS untuk Arsip Jangka Panjang"
-cluster: "Kluster 4: Arsitektur Infrastruktur (Cloud vs On-Premise) (31-40)"
+cluster: "Arsitektur Infrastruktur (Cloud vs On-Premise)"
 cluster_number: 4
 article_number: 40
 focus_keyword: "penyimpanan data pacs rs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Skalabilitas Penyimpanan (Storage) PACS untuk Arsip Jangka Panjang — Panduan teknis penyimpanan data pacs rs & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/040-skalabilitas-penyimpanan-storage-pacs-untuk-arsip-jangka-panjang.webp"
 funnel_stage: "BOFU"
 money_page: "/bandingkan/cloud-pacs-vs-on-premise-pacs/"
 ---

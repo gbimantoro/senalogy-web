@@ -1,6 +1,6 @@
 ---
 title: "Penerapan Local Caching Node untuk Mengatasi Putusnya Jaringan SATUSEHAT Daerah"
-cluster: "Kluster 14: GEO-Disparitas Faskes & Skema Pembiayaan Daerah (9 Artikel)"
+cluster: "GEO-Disparitas Faskes & Skema Pembiayaan Daerah (9 Artikel)"
 cluster_number: 14
 article_number: 128
 focus_keyword: "local caching edge pacs offline"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Penerapan Local Caching Node untuk Mengatasi Putusnya Jaringan SATUSEHAT Daerah — Panduan teknis local caching edge pacs offline & standar radiologi..."
+cover_image: "/images/blog/128-penerapan-local-caching-node-untuk-mengatasi-putusnya-jaringan-satusehat-daerah.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/cloud-pacs/"
 ---

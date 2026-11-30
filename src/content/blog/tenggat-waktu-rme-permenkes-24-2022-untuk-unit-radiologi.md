@@ -1,6 +1,6 @@
 ---
 title: "Tenggat Waktu RME Permenkes 24/2022 untuk Unit Radiologi"
-cluster: "Kluster 1: Integrasi & Regulasi SATUSEHAT Kemenkes (1-10)"
+cluster: "Integrasi & Regulasi SATUSEHAT Kemenkes"
 cluster_number: 1
 article_number: 5
 focus_keyword: "permenkes rme radiologi"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Tenggat Waktu RME Permenkes 24/2022 untuk Unit Radiologi — Panduan teknis permenkes rme radiologi & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/005-tenggat-waktu-rme-permenkes-24-2022-untuk-unit-radiologi.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

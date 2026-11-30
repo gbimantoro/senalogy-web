@@ -1,6 +1,6 @@
 ---
 title: "Memahami Resource DiagnosticReport pada FHIR SATUSEHAT"
-cluster: "Kluster 1: Integrasi & Regulasi SATUSEHAT Kemenkes (1-10)"
+cluster: "Integrasi & Regulasi SATUSEHAT Kemenkes"
 cluster_number: 1
 article_number: 4
 focus_keyword: "diagnosticreport satusehat"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Memahami Resource DiagnosticReport pada FHIR SATUSEHAT — Panduan teknis diagnosticreport satusehat & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/004-memahami-resource-diagnosticreport-pada-fhir-satusehat.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

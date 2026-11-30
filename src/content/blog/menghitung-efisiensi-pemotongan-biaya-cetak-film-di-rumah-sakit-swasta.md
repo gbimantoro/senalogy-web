@@ -1,6 +1,6 @@
 ---
 title: "Menghitung Efisiensi Pemotongan Biaya Cetak Film di Rumah Sakit Swasta"
-cluster: "Kluster 10: Skalabilitas & Ketahanan Sistem (91-100)"
+cluster: "Skalabilitas & Ketahanan Sistem"
 cluster_number: 10
 article_number: 98
 focus_keyword: "efisiensi bhp film radiologi"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Menghitung Efisiensi Pemotongan Biaya Cetak Film di Rumah Sakit Swasta — Panduan teknis efisiensi bhp film radiologi & standar radiologi digital Indonesia..."
+cover_image: "/images/blog/098-menghitung-efisiensi-pemotongan-biaya-cetak-film-di-rumah-sakit-swasta.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/on-premise-pacs/"
 ---

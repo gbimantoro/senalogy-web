@@ -1,6 +1,6 @@
 ---
 title: "7 Penyebab Utama Data Radiologi Gagal Terkirim ke SATUSEHAT"
-cluster: "Kluster 2: Troubleshooting Teknis & Bridging API (11-20)"
+cluster: "Troubleshooting Teknis & Bridging API"
 cluster_number: 2
 article_number: 11
 focus_keyword: "error bridging satusehat radiologi"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "7 Penyebab Utama Data Radiologi Gagal Terkirim ke SATUSEHAT — Panduan teknis error bridging satusehat radiologi & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/011-7-penyebab-utama-data-radiologi-gagal-terkirim-ke-satusehat.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

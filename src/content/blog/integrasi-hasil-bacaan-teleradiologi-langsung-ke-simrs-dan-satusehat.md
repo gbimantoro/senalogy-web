@@ -1,6 +1,6 @@
 ---
 title: "Integrasi Hasil Bacaan Teleradiologi Langsung ke SIMRS dan SATUSEHAT"
-cluster: "Kluster 6: Ekosistem Teleradiologi & Diagnostik Jarak Jauh (51-60)"
+cluster: "Ekosistem Teleradiologi & Diagnostik Jarak Jauh"
 cluster_number: 6
 article_number: 57
 focus_keyword: "bridging teleradiologi satusehat"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Integrasi Hasil Bacaan Teleradiologi Langsung ke SIMRS dan SATUSEHAT — Panduan teknis bridging teleradiologi satusehat & standar radiologi digital..."
+cover_image: "/images/blog/057-integrasi-hasil-bacaan-teleradiologi-langsung-ke-simrs-dan-satusehat.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/teleradiologi/"
 ---

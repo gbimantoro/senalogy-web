@@ -1,6 +1,6 @@
 ---
 title: "Kecepatan Transmisi Gambar Jarak Jauh dengan Teknologi Kompresi Lossless"
-cluster: "Kluster 6: Ekosistem Teleradiologi & Diagnostik Jarak Jauh (51-60)"
+cluster: "Ekosistem Teleradiologi & Diagnostik Jarak Jauh"
 cluster_number: 6
 article_number: 59
 focus_keyword: "kompresi lossless pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Kecepatan Transmisi Gambar Jarak Jauh dengan Teknologi Kompresi Lossless — Panduan teknis kompresi lossless pacs & standar radiologi digital Indonesia..."
+cover_image: "/images/blog/059-kecepatan-transmisi-gambar-jarak-jauh-dengan-teknologi-kompresi-lossless.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/teleradiologi/"
 ---

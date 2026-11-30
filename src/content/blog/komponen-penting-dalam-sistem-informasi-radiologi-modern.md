@@ -1,6 +1,6 @@
 ---
 title: "Komponen Penting dalam Sistem Informasi Radiologi Modern"
-cluster: "Kluster 3: Pemahaman Fundamental PACS & RIS (21-30)"
+cluster: "Pemahaman Fundamental PACS & RIS"
 cluster_number: 3
 article_number: 24
 focus_keyword: "komponen sistem informasi radiologi"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Komponen Penting dalam Sistem Informasi Radiologi Modern — Panduan teknis komponen sistem informasi radiologi & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/024-komponen-penting-dalam-sistem-informasi-radiologi-modern.webp"
 funnel_stage: "TOFU"
 money_page: "/solusi/cloud-pacs/"
 ---

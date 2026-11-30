@@ -1,6 +1,6 @@
 ---
 title: "Kapan Waktu yang Paling Tepat untuk Migrasi dari Vendor PACS Lama?"
-cluster: "Kluster 8: Manajemen Manfaat, Pembiayaan, & Strategi RS (71-80)"
+cluster: "Manajemen Manfaat, Pembiayaan, & Strategi RS"
 cluster_number: 8
 article_number: 77
 focus_keyword: "migrasi data vendor pacs lama"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Kapan Waktu yang Paling Tepat untuk Migrasi dari Vendor PACS Lama? — Panduan teknis migrasi data vendor pacs lama & standar radiologi digital Indonesia..."
+cover_image: "/images/blog/077-kapan-waktu-yang-paling-tepat-untuk-migrasi-dari-vendor-pacs-lama.webp"
 funnel_stage: "BOFU"
 money_page: "/harga/"
 ---

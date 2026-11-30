@@ -1,6 +1,6 @@
 ---
 title: "Perbedaan Utama Antara Sistem RIS dan PACS"
-cluster: "Kluster 3: Pemahaman Fundamental PACS & RIS (21-30)"
+cluster: "Pemahaman Fundamental PACS & RIS"
 cluster_number: 3
 article_number: 22
 focus_keyword: "perbedaan ris dan pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Perbedaan Utama Antara Sistem RIS dan PACS — Panduan teknis perbedaan ris dan pacs & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/022-perbedaan-utama-antara-sistem-ris-dan-pacs.webp"
 funnel_stage: "TOFU"
 money_page: "/solusi/cloud-pacs/"
 ---

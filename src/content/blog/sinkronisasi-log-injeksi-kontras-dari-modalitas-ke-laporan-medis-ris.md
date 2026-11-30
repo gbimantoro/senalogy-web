@@ -1,6 +1,6 @@
 ---
 title: "Sinkronisasi Log Injeksi Kontras dari Modalitas ke Laporan Medis RIS"
-cluster: "Kluster 9: Tata Kelola Klinis & Workflow Radiologi Sub-Spesialistik (81-90)"
+cluster: "Tata Kelola Klinis & Workflow Radiologi Sub-Spesialistik"
 cluster_number: 9
 article_number: 90
 focus_keyword: "injeksi kontras medis ris"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Sinkronisasi Log Injeksi Kontras dari Modalitas ke Laporan Medis RIS — Panduan teknis injeksi kontras medis ris & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/090-sinkronisasi-log-injeksi-kontras-dari-modalitas-ke-laporan-medis-ris.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/ris/"
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Manfaat Integrasi HIS (SIMRS) secara Penuh dengan PACS"
-cluster: "Kluster 3: Pemahaman Fundamental PACS & RIS (21-30)"
+cluster: "Pemahaman Fundamental PACS & RIS"
 cluster_number: 3
 article_number: 25
 focus_keyword: "integrasi simrs dan pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Manfaat Integrasi HIS (SIMRS) secara Penuh dengan PACS — Panduan teknis integrasi simrs dan pacs & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/025-manfaat-integrasi-his-simrs-secara-penuh-dengan-pacs.webp"
 funnel_stage: "TOFU"
 money_page: "/solusi/cloud-pacs/"
 ---

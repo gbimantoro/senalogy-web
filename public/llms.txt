@@ -24,7 +24,7 @@
 - [FAQ Radiologi Digital](https://www.senalogy.com/faq/): Pertanyaan umum seputar VNA, PACS, RIS, DICOM, SATUSEHAT, dan UU PDP.
 - [Glosarium Radiologi Digital](https://www.senalogy.com/glosarium/): Definisi istilah teknis VNA, PACS, RIS, DICOM, HL7, FHIR, MWL, SIMRS.
 - [Keamanan Data & UU PDP](https://www.senalogy.com/keamanan-data/): Arsitektur keamanan, enkripsi, audit trail, dan kepatuhan UU PDP No. 27/2022.
-- [Blog & 135+ Publikasi Klinis](https://www.senalogy.com/blog/): 14 kluster edukasi radiologi digital Indonesia (SATUSEHAT, DICOM/HL7, PACS/RIS, Cloud vs On-Premise, UU PDP, Teleradiologi, SNI 9459:2026, RCM BPJS).
+- [Blog & 135+ Publikasi Klinis](https://www.senalogy.com/blog/): 14 topik edukasi radiologi digital Indonesia (SATUSEHAT, DICOM/HL7, PACS/RIS, Cloud vs On-Premise, UU PDP, Teleradiologi, SNI 9459:2026, RCM BPJS).
 
 ## Kontak & Identitas Resmi
 - Entitas: PT Senalogy Mitra Gemilang

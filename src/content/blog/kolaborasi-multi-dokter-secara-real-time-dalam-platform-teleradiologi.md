@@ -1,6 +1,6 @@
 ---
 title: "Kolaborasi Multi-Dokter secara Real-Time dalam Platform Teleradiologi"
-cluster: "Kluster 6: Ekosistem Teleradiologi & Diagnostik Jarak Jauh (51-60)"
+cluster: "Ekosistem Teleradiologi & Diagnostik Jarak Jauh"
 cluster_number: 6
 article_number: 56
 focus_keyword: "kolaborasi dokter teleradiologi"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Kolaborasi Multi-Dokter secara Real-Time dalam Platform Teleradiologi — Panduan teknis kolaborasi dokter teleradiologi & standar radiologi digital..."
+cover_image: "/images/blog/056-kolaborasi-multi-dokter-secara-real-time-dalam-platform-teleradiologi.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/teleradiologi/"
 ---

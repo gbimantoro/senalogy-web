@@ -1,6 +1,6 @@
 ---
 title: "Estimasi Biaya Server PACS On-Premise untuk RS Kelas B dan C"
-cluster: "Kluster 4: Arsitektur Infrastruktur (Cloud vs On-Premise) (31-40)"
+cluster: "Arsitektur Infrastruktur (Cloud vs On-Premise)"
 cluster_number: 4
 article_number: 32
 focus_keyword: "biaya server pacs on premise"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Estimasi Biaya Server PACS On-Premise untuk RS Kelas B dan C — Panduan teknis biaya server pacs on premise & standar radiologi digital Indonesia oleh..."
+cover_image: "/images/blog/032-estimasi-biaya-server-pacs-on-premise-untuk-rs-kelas-b-dan-c.webp"
 funnel_stage: "BOFU"
 money_page: "/bandingkan/cloud-pacs-vs-on-premise-pacs/"
 ---

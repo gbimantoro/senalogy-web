@@ -1,6 +1,6 @@
 ---
 title: "Teleradiologi untuk Menutupi Kekurangan Dokter Spesialis Radiologi"
-cluster: "Kluster 6: Ekosistem Teleradiologi & Diagnostik Jarak Jauh (51-60)"
+cluster: "Ekosistem Teleradiologi & Diagnostik Jarak Jauh"
 cluster_number: 6
 article_number: 53
 focus_keyword: "teleradiologi solusi kurang dokter"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Teleradiologi untuk Menutupi Kekurangan Dokter Spesialis Radiologi — Panduan teknis teleradiologi solusi kurang dokter & standar radiologi digital..."
+cover_image: "/images/blog/053-teleradiologi-untuk-menutupi-kekurangan-dokter-spesialis-radiologi.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/teleradiologi/"
 ---

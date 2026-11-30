@@ -1,6 +1,6 @@
 ---
 title: "Mekanisme Auto-Retry Sistem PACS saat Server Kemenkes Down"
-cluster: "Kluster 2: Troubleshooting Teknis & Bridging API (11-20)"
+cluster: "Troubleshooting Teknis & Bridging API"
 cluster_number: 2
 article_number: 20
 focus_keyword: "auto retry satusehat fhir"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Mekanisme Auto-Retry Sistem PACS saat Server Kemenkes Down — Panduan teknis auto retry satusehat fhir & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/020-mekanisme-auto-retry-sistem-pacs-saat-server-kemenkes-down.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

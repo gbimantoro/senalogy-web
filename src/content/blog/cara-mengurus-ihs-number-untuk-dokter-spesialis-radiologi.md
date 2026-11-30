@@ -1,6 +1,6 @@
 ---
 title: "Cara Mengurus IHS Number untuk Dokter Spesialis Radiologi"
-cluster: "Kluster 1: Integrasi & Regulasi SATUSEHAT Kemenkes (1-10)"
+cluster: "Integrasi & Regulasi SATUSEHAT Kemenkes"
 cluster_number: 1
 article_number: 6
 focus_keyword: "ihs number satusehat dokter"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Cara Mengurus IHS Number untuk Dokter Spesialis Radiologi — Panduan teknis ihs number satusehat dokter & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/006-cara-mengurus-ihs-number-untuk-dokter-spesialis-radiologi.webp"
 funnel_stage: "BOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---

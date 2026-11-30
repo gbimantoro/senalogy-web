@@ -1,6 +1,6 @@
 ---
 title: "Model Bisnis Pay-Per-Study (SaaS) PACS Sangat Cocok untuk Klinik Kecil"
-cluster: "Kluster 8: Manajemen Manfaat, Pembiayaan, & Strategi RS (71-80)"
+cluster: "Manajemen Manfaat, Pembiayaan, & Strategi RS"
 cluster_number: 8
 article_number: 80
 focus_keyword: "pacs pay per study klinik"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Model Bisnis Pay-Per-Study (SaaS) PACS Sangat Cocok untuk Klinik Kecil — Panduan teknis pacs pay per study klinik & standar radiologi digital Indonesia..."
+cover_image: "/images/blog/080-model-bisnis-pay-per-study-saas-pacs-sangat-cocok-untuk-klinik-kecil.webp"
 funnel_stage: "BOFU"
 money_page: "/harga/"
 ---

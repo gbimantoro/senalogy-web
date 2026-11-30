@@ -1,6 +1,6 @@
 ---
 title: "Manajemen Hak Akses (Role-Based Access Control) di RIS PACS"
-cluster: "Kluster 5: Keamanan, Enkripsi, & Kepatuhan Data (PDP) (41-50)"
+cluster: "Keamanan, Enkripsi, & Kepatuhan Data (PDP)"
 cluster_number: 5
 article_number: 50
 focus_keyword: "role based access ris pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Manajemen Hak Akses (Role-Based Access Control) di RIS PACS — Panduan teknis role based access ris pacs & standar radiologi digital Indonesia oleh Senalogy."
+cover_image: "/images/blog/050-manajemen-hak-akses-role-based-access-control-di-ris-pacs.webp"
 funnel_stage: "MOFU"
 money_page: "/keamanan-data/"
 ---

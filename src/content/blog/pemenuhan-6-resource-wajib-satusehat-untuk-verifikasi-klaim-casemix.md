@@ -1,6 +1,6 @@
 ---
 title: "Pemenuhan 6 Resource Wajib SATUSEHAT untuk Verifikasi Klaim Casemix"
-cluster: "Kluster 13: Revenue Cycle Management (RCM) & Kebijakan \"No EMR, No Claim\" (9 Artikel)"
+cluster: "Revenue Cycle Management (RCM) & Kebijakan \"No EMR, No Claim\" (9 Artikel)"
 cluster_number: 13
 article_number: 124
 focus_keyword: "6 resource wajib satusehat klaim jkn"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Pemenuhan 6 Resource Wajib SATUSEHAT untuk Verifikasi Klaim Casemix — Panduan teknis 6 resource wajib satusehat klaim jkn & standar radiologi digital..."
+cover_image: "/images/blog/124-pemenuhan-6-resource-wajib-satusehat-untuk-verifikasi-klaim-casemix.webp"
 funnel_stage: "BOFU"
 money_page: "/harga/"
 ---

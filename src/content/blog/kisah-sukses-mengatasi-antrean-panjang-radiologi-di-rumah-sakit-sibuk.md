@@ -1,6 +1,6 @@
 ---
 title: "Kisah Sukses: Mengatasi Antrean Panjang Radiologi di Rumah Sakit Sibuk"
-cluster: "Kluster 10: Skalabilitas & Ketahanan Sistem (91-100)"
+cluster: "Skalabilitas & Ketahanan Sistem"
 cluster_number: 10
 article_number: 92
 focus_keyword: "atasi antrean radiologi pacs"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Kisah Sukses: Mengatasi Antrean Panjang Radiologi di Rumah Sakit Sibuk — Panduan teknis atasi antrean radiologi pacs & standar radiologi digital Indonesia..."
+cover_image: "/images/blog/092-kisah-sukses-mengatasi-antrean-panjang-radiologi-di-rumah-sakit-sibuk.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/on-premise-pacs/"
 ---

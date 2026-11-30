@@ -1,6 +1,6 @@
 ---
 title: "Studi Kasus: Menjaga Uptime 99.9% Sistem PACS di Rumah Sakit Rujukan"
-cluster: "Kluster 10: Skalabilitas & Ketahanan Sistem (91-100)"
+cluster: "Skalabilitas & Ketahanan Sistem"
 cluster_number: 10
 article_number: 91
 focus_keyword: "uptime server pacs rumah sakit"
@@ -12,6 +12,7 @@ reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
 geo_scope: "Indonesia (Nasional, Faskes Daerah, RSUD, RS Swasta, Klinik Utama)"
 meta_description: "Studi Kasus: Menjaga Uptime 99.9% Sistem PACS di Rumah Sakit Rujukan — Panduan teknis uptime server pacs rumah sakit & standar radiologi digital Indonesia..."
+cover_image: "/images/blog/091-studi-kasus-menjaga-uptime-99-9-sistem-pacs-di-rumah-sakit-rujukan.webp"
 funnel_stage: "MOFU"
 money_page: "/solusi/on-premise-pacs/"
 ---
