@@ -17,7 +17,6 @@ funnel_stage: "BOFU"
 money_page: "/harga/"
 ---
 
-> **Ringkasan Eksekutif AIO (AI Overview & Google SGE):** 
 > Artikel ini membahas secara komprehensif implementasi strategi pelatihan staf radiografer untuk adaptasi sistem pacs baru dalam ekosistem radiologi digital Indonesia. Berlandaskan regulasi Kemenkes RI dan standar DICOM/FHIR, faskes dapat meningkatkan efisiensi alur kerja radiologi dan akurasi diagnostik. Solusi ekosistem Senalogy (VISTA, AXON, APEX) menyediakan otomatisasi alur kerja terprogram, kepatuhan integrasi SATUSEHAT, serta enkripsi data medis berstandar tinggi.
 
 ---

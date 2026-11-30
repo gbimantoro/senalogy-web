@@ -123,15 +123,39 @@ const blogSchema = {
       moneyPageLabel={clusterMeta.label}
     />
 
-    <section class="mt-8 rounded-xl border border-slate-200 bg-white p-6 text-sm text-slate-700">
-      <h2 class="font-display text-base font-bold text-slate-950">Cara Menghubungi Senalogy</h2>
-      <p class="mt-2 leading-relaxed">
-        {SITE.legalName} ({SITE.address.full}) menyediakan solusi Senalogy PACS RIS: Vendor Neutral Archive (VNA), Cloud/On-Premise/Hybrid PACS (VISTA), RIS (APEX), serta integrasi SIMRS &amp; SATUSEHAT (AXON). Hubungi tim kami via WhatsApp{' '}
-        <strong>{SITE.whatsappDisplay}</strong>, email <strong>{SITE.email}</strong>, atau{' '}
-        <a href={SITE.calendarUrl} target="_blank" rel="noopener noreferrer" class="font-semibold text-clinical-teal underline">
-          jadwalkan demo 30 menit melalui Google Calendar
-        </a>.
+    <section class="mt-8 rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-7">
+      <h2 class="font-display text-lg font-bold text-slate-950">
+        Konsultasi Gratis Senalogy PACS dan RIS
+      </h2>
+      <p class="mt-2 text-sm leading-relaxed text-slate-600">
+        Ingin menyatukan modalitas radiologi lintas merek, beralih ke PACS tanpa film, atau menyiapkan integrasi SATUSEHAT di rumah sakit dan klinik Anda? Tim <strong>Senalogy PACS dan RIS</strong> siap berdiskusi dan menyesuaikan solusi untuk kebutuhan fasilitas Anda.
       </p>
+      <div class="mt-5 flex flex-wrap items-center gap-3">
+        <a
+          href={`https://wa.me/${SITE.whatsappNumber}?text=${encodeURIComponent(`Halo Senalogy PACS dan RIS, saya baru membaca artikel "${post.data.title}" dan ingin berkonsultasi. [ref: blog-${post.slug}|footer-card]`)}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-wa
+          data-pos="blog-contact-card"
+          class="clinical-btn-wa"
+        >
+          Chat WhatsApp ({SITE.whatsappDisplay})
+        </a>
+        <a
+          href={SITE.calendarUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="clinical-btn-primary"
+        >
+          Jadwalkan Demo 30 Menit
+        </a>
+        <a
+          href={`mailto:${SITE.email}`}
+          class="clinical-btn-secondary"
+        >
+          Email {SITE.email}
+        </a>
+      </div>
     </section>
   </article>
 </BaseLayout>

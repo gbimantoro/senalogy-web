@@ -146,6 +146,9 @@ for (const f of files) {
   body = body.replace(/628788871011/g, '6287888871011');
   // Strip any "Kluster N:" or "Kluster N" references
   body = body.replace(/\bKluster\s+\d+\s*:?\s*/gi, '');
+  // Strip "Ringkasan Eksekutif AIO (AI Overview & Google SGE):" label
+  body = body.replace(/^\s*>\s*\*\*Ringkasan Eksekutif AIO\s*\([^)]*\)\s*:?\*\*\s*\r?\n?>\s*/gim, '> ');
+  body = body.replace(/\*\*Ringkasan Eksekutif AIO\s*\([^)]*\)\s*:?\*\*\s*/gi, '');
 
   const title = stripEmojis(m?.title || fm.title || slug);
   const metaDesc = stripEmojis(m?.meta_description || fm.meta_description || title);

@@ -17,7 +17,6 @@ funnel_stage: "MOFU"
 money_page: "/solusi/on-premise-pacs/"
 ---
 
-> **Ringkasan Eksekutif AIO (AI Overview & Google SGE):** 
 > Artikel ini membahas secara komprehensif implementasi roadmap teknologi senalogy 2026: pacs terintegrasi penuh dan resilien dalam ekosistem radiologi digital Indonesia. Berlandaskan regulasi Kemenkes RI dan standar DICOM/FHIR, faskes dapat meningkatkan efisiensi alur kerja radiologi dan akurasi diagnostik. Solusi ekosistem Senalogy (VISTA, AXON, APEX) menyediakan otomatisasi alur kerja terprogram, kepatuhan integrasi SATUSEHAT, serta enkripsi data medis berstandar tinggi.
 
 ---

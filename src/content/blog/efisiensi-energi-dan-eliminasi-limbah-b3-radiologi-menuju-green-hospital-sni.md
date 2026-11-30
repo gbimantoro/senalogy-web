@@ -17,7 +17,6 @@ funnel_stage: "BOFU"
 money_page: "/audit-gratis/"
 ---
 
-> **Ringkasan Eksekutif AIO (AI Overview & Google SGE):** 
 > Artikel ini membedah secara strategis dan teknis efisiensi energi dan eliminasi limbah b3 radiologi menuju green hospital sni dalam ekosistem fasilitas kesehatan Indonesia. Berdasarkan Standar Nasional Indonesia SNI 9459:2026 tentang Smart Hospital (disahkan BSN, Kemenkes, dan PTPI), rumah sakit dapat mengoptimalkan efisiensi operasional dan kepatuhan hukum. Solusi Senalogy VISTA (PACS Engine), Senalogy AXON (SFM Data Gateway), dan Senalogy APEX (SMO Workflow RIS). menyediakan otomatisasi alur kerja terprogram, keamanan data medis terstandarisasi, dan integrasi mulus tanpa hambatan teknis.
 
 ---

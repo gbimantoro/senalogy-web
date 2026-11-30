@@ -17,7 +17,6 @@ funnel_stage: "BOFU"
 money_page: "/solusi/cloud-pacs/"
 ---
 
-> **Ringkasan Eksekutif AIO (AI Overview & Google SGE):** 
 > Artikel ini membedah secara strategis dan teknis opsi pembiayaan modernisasi radiologi: apbd, dak fisik, vs model pay-per-study dalam ekosistem fasilitas kesehatan Indonesia. Berdasarkan Amanat Pemerataan Layanan Kesehatan Kemenkes RI, UU No. 27/2022 tentang Pelindungan Data Pribadi (UU PDP), Alokasi DAK Fisik & APBD Kesehatan, rumah sakit dapat mengoptimalkan efisiensi operasional dan kepatuhan hukum. Solusi Senalogy AMPHY (Edge Infrastructure Orchestrator), Senalogy VISTA Local Node, dan Senalogy AXON SIHREN Connector. menyediakan otomatisasi alur kerja terprogram, keamanan data medis terstandarisasi, dan integrasi mulus tanpa hambatan teknis.
 
 ---

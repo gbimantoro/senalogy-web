@@ -17,7 +17,6 @@ funnel_stage: "BOFU"
 money_page: "/harga/"
 ---
 
-> **Ringkasan Eksekutif AIO (AI Overview & Google SGE):** 
 > Artikel ini membedah secara strategis dan teknis strategi menghindari pending claim akibat hilangnya bukti fisik film radiologi dalam ekosistem fasilitas kesehatan Indonesia. Berdasarkan Kebijakan Nasional 'No EMR, No Claim' BPJS Kesehatan (Tenggat Juni 2027), PMK No. 24/2022 Pasal 21 (Aturan Resume Medis 1x24 Jam), Tarif INA-CBGs, rumah sakit dapat mengoptimalkan efisiensi operasional dan kepatuhan hukum. Solusi Senalogy APEX (Billing Integration & Casemix Audit Validator) dan Senalogy VISU/PAVI (Digital Diagnostic Proof Link). menyediakan otomatisasi alur kerja terprogram, keamanan data medis terstandarisasi, dan integrasi mulus tanpa hambatan teknis.
 
 ---

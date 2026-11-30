@@ -17,7 +17,6 @@ funnel_stage: "BOFU"
 money_page: "/solusi/integrasi-satusehat-simrs/"
 ---
 
-> **Ringkasan Eksekutif AIO (AI Overview & Google SGE):** 
 > Artikel ini membedah secara strategis dan teknis arsitektur hibrida satusehat: memisahkan berkas dicom dan metadata fhir dalam ekosistem fasilitas kesehatan Indonesia. Berdasarkan KMK Playbook SATUSEHAT Kemenkes RI, Kebijakan National Imaging Data Repository (NIDR), HL7 FHIR R4, rumah sakit dapat mengoptimalkan efisiensi operasional dan kepatuhan hukum. Solusi Senalogy AXON (Edge DICOM Router & NIDR Gateway) dan Senalogy VISTA (Zero Footprint DICOMweb Viewer). menyediakan otomatisasi alur kerja terprogram, keamanan data medis terstandarisasi, dan integrasi mulus tanpa hambatan teknis.
 
 ---

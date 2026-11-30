@@ -67,6 +67,8 @@ assert.ok(samplePost.includes('"@type":"BreadcrumbList"'), 'Blog article must co
 assert.ok(samplePost.includes('wa.me/6287888871011'), 'Blog article must contain WhatsApp CTA');
 assert.ok(samplePost.includes('/images/blog/'), 'Blog article must include its cover image');
 assert.ok(!/\bkluster\b/i.test(samplePost), 'Blog article must NOT mention Kluster');
+assert.ok(!/Ringkasan Eksekutif AIO/i.test(samplePost), 'Blog article must NOT mention Ringkasan Eksekutif AIO');
+assert.ok(samplePost.includes('Senalogy PACS dan RIS'), 'Blog article must include Senalogy PACS dan RIS consultation card');
 
 // 7. Verify infinity favicon, zero hero photo, cropped light/dark logos, VNA pill, pt@senalogy.com, VISTA Mobile & /solusi/ visuals
 assert.ok(home.includes('data-type="software"'), 'Homepage must declare data-type="software"');
