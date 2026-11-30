@@ -72,6 +72,9 @@ assert.ok(!home.includes('contact@senalogy.com'), 'Homepage must NOT contain old
 assert.ok(home.includes('/images/vista-mobile-gestures.webp'), 'Homepage must include VISTA Mobile gestures screenshot');
 assert.ok(home.includes('/images/vista-mobile-tools.webp'), 'Homepage must include VISTA Mobile tools screenshot');
 assert.ok(home.includes('/images/vista-mobile-report.webp'), 'Homepage must include VISTA Mobile report screenshot');
+assert.ok(home.includes('/images/photo-indonesian-doctors.webp'), 'Homepage must include Indonesian doctors photojournalism image');
+assert.ok(home.includes('/images/photo-indonesian-radiographer.webp'), 'Homepage must include Indonesian radiographer photojournalism image');
+assert.ok(home.includes('/images/ui-vna-studies.webp'), 'Homepage must include real PDP-blurred Senalogy VNA UI');
 assert.ok(!/<a\s[^>]*href="https:\/\/www\.senalogy\.com\//.test(home), 'Internal <a> links on homepage must be relative');
 
 // 8. Verify JSON-LD parses cleanly on homepage

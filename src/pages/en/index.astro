@@ -1,9 +1,9 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import ClinicalSimulator from '@/components/islands/ClinicalSimulator';
+import SenalogyUiShowcase from '@/components/islands/SenalogyUiShowcase';
 import VistaMobileShowcase from '@/components/islands/VistaMobileShowcase';
+import DeploymentPackageSelector from '@/components/islands/DeploymentPackageSelector';
 import WhatsAppCtaBlock from '@/components/WhatsAppCtaBlock.astro';
-import { CORE_PRODUCTS, SITE } from '@/data/site';
 import { buildWhatsAppUrl } from '@/utils/whatsapp';
 
 const waHero = buildWhatsAppUrl({
@@ -21,49 +21,23 @@ const waHero = buildWhatsAppUrl({
   altIdPath="/"
   altEnPath="/en/"
 >
-  <section data-enter class="relative overflow-hidden border-b border-slate-200 bg-slate-50 pb-14 pt-10 sm:pb-20 sm:pt-16 lg:pb-24 lg:pt-20">
-    <div class="pointer-events-none absolute inset-0 z-0 select-none overflow-hidden" aria-hidden="true">
-      <img
-        src="/images/radiology-reading-room.webp"
-        alt=""
-        width="1200"
-        height="669"
-        loading="eager"
-        decoding="async"
-        class="h-full w-full object-cover object-right opacity-[0.14] md:opacity-[0.22]"
-      />
-      <div class="absolute inset-0 bg-gradient-to-r from-slate-50 via-slate-50/90 to-slate-50/40"></div>
-      <div class="absolute inset-0 bg-gradient-to-t from-slate-50 via-transparent to-slate-50/90"></div>
-      <div class="absolute left-1/4 top-1/4 h-80 w-80 -translate-x-1/2 -translate-y-1/2 rounded-full bg-cyan-500/10 blur-[110px]"></div>
-      <div class="absolute right-1/4 top-1/3 h-72 w-72 rounded-full bg-blue-500/10 blur-[100px]"></div>
-    </div>
-
-    <div class="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
+  <section data-enter class="border-b border-slate-200 bg-white py-10 sm:py-16 lg:py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12">
         <div class="min-w-0 space-y-5 lg:col-span-6">
-          <div class="inline-flex max-w-full items-center gap-2 rounded-full border border-cyan-500/25 bg-cyan-50/90 px-3.5 py-1.5 backdrop-blur-sm">
-            <span class="relative flex h-2 w-2 shrink-0">
-              <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-cyan-400 opacity-75"></span>
-              <span class="relative inline-flex h-2 w-2 rounded-full bg-cyan-500"></span>
-            </span>
-            <span class="font-mono text-[10px] font-bold leading-snug tracking-wider text-cyan-900 sm:text-[11px]">
-              VENDOR NEUTRAL ARCHIVE (VNA) • CLOUD &amp; ON-PREMISE PACS • SATUSEHAT INTEGRATION
-            </span>
-          </div>
-
-          <h1 class="font-display text-3xl font-extrabold leading-[1.1] tracking-tight text-slate-950 sm:text-5xl lg:text-[3.35rem]">
-            Senalogy PACS RIS for{' '}
-            <span class="bg-gradient-to-r from-cyan-600 via-teal-500 to-blue-600 bg-clip-text text-transparent">
-              Digital Radiology
-            </span>{' '}
-            in Indonesia
-          </h1>
-
-          <p class="max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">
-            Starting with a unified <strong>Vendor Neutral Archive (VNA)</strong> for multi-brand, multi-modality imaging, paired with VISTA Web &amp; Mobile DICOM Viewer, RIS (APEX), SATUSEHAT/SIMRS bridging (AXON), and workstation-based 3D Advanced Visualization — across <strong>Cloud, On-Premise, and Hybrid</strong> deployments.
+          <p class="inline-flex max-w-full rounded-md border border-cyan-200 bg-cyan-50 px-3 py-1.5 font-mono text-[10px] font-semibold leading-snug tracking-wider text-cyan-950 sm:text-[11px]">
+            VENDOR NEUTRAL ARCHIVE (VNA) • CLOUD &amp; ON-PREMISE PACS • SATUSEHAT INTEGRATION
           </p>
 
-          <div class="flex w-full flex-col items-stretch gap-3 pt-1 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center">
+          <h1 class="font-display text-3xl font-extrabold leading-[1.08] tracking-tight text-slate-950 sm:text-5xl">
+            Senalogy PACS RIS for Hospitals and Clinics in Indonesia
+          </h1>
+
+          <p class="max-w-[60ch] text-base leading-relaxed text-slate-600 sm:text-lg">
+            Unify multi-brand, multi-modality imaging inside a single <strong>Vendor Neutral Archive (VNA)</strong> paired with VISTA Web &amp; Mobile DICOM Viewer, APEX RIS, SATUSEHAT/SIMRS bridging (AXON), and workstation-based 3D Advanced Visualization — across <strong>Cloud, On-Premise, and Hybrid</strong> deployments.
+          </p>
+
+          <div class="flex w-full flex-col gap-3 pt-1 sm:w-auto sm:flex-row sm:flex-wrap">
             <a href={waHero} target="_blank" rel="noopener noreferrer" data-wa data-pos="en-hero" class="clinical-btn-wa w-full sm:w-auto">
               Discuss on WhatsApp
             </a>
@@ -77,46 +51,59 @@ const waHero = buildWhatsAppUrl({
         </div>
 
         <div class="min-w-0 lg:col-span-6">
-          <ClinicalSimulator client:visible lang="en" />
+          <div class="overflow-hidden rounded-2xl border border-slate-200 bg-slate-100">
+            <img
+              src="/images/photo-indonesian-doctors.webp"
+              alt="Indonesian hospital radiologists collaborating inside a radiology reading room"
+              width="1280"
+              height="714"
+              loading="eager"
+              decoding="async"
+              class="h-auto w-full object-cover"
+            />
+          </div>
         </div>
       </div>
 
-      <dl class="mt-12 grid grid-cols-2 gap-4 border-t border-slate-200/90 pt-8 sm:mt-16 sm:gap-6 lg:grid-cols-4">
+      <dl class="mt-10 grid grid-cols-2 gap-4 border-t border-slate-200 pt-7 sm:mt-14 lg:grid-cols-4">
         {[
           { label: 'Foundation', value: 'Multi-Brand VNA' },
           { label: 'Deployment', value: 'Cloud, On-Prem & Hybrid' },
           { label: 'Clinical Viewer', value: 'Web & Mobile DICOM' },
           { label: 'Standards', value: 'DICOM 3.0 & FHIR R4' },
         ].map((item) => (
-          <div class="flex items-start gap-3 rounded-xl border border-slate-200/80 bg-white/80 p-3.5 backdrop-blur-sm">
-            <span class="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-cyan-100 bg-cyan-50 text-cyan-600">
-              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round" />
-                <circle cx="12" cy="12" r="9" />
-              </svg>
-            </span>
-            <div class="min-w-0">
-              <dt class="font-mono text-[10px] font-bold uppercase tracking-wider text-slate-500">{item.label}</dt>
-              <dd class="mt-0.5 font-display text-xs font-bold text-slate-900 sm:text-sm">{item.value}</dd>
-            </div>
+          <div class="rounded-lg border border-slate-200 bg-slate-50 px-4 py-3">
+            <dt class="text-xs font-medium text-slate-500">{item.label}</dt>
+            <dd class="mt-0.5 font-display text-sm font-bold text-slate-950">{item.value}</dd>
           </div>
         ))}
       </dl>
     </div>
   </section>
 
-  <!-- VISTA Mobile DICOM Viewer Showcase -->
-  <section id="vista-mobile" class="relative overflow-hidden border-b border-slate-800 bg-slate-950 py-16 text-white sm:py-24">
-    <div class="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-cyan-500/60 to-transparent" aria-hidden="true"></div>
-    <div class="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+  <section id="platform-ui" class="border-b border-slate-200 bg-slate-50 py-14 sm:py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl">
-        <p class="font-mono text-xs font-bold uppercase tracking-widest text-cyan-400">
-          Featured Highlight · VISTA Mobile DICOM Viewer
-        </p>
-        <h2 class="mt-2 font-display text-2xl font-extrabold text-white sm:text-4xl">
-          Review DICOM Studies &amp; Submit Template Reports Directly on Smartphone
+        <h2 class="font-display text-2xl font-extrabold text-slate-950 sm:text-4xl">
+          Actual Senalogy PACS RIS Interface: VNA, Web Viewer &amp; RIS Worklist
         </h2>
-        <p class="mt-3 text-base leading-relaxed text-slate-300">
+        <p class="mt-3 max-w-[68ch] text-base leading-relaxed text-slate-600">
+          Explore Senalogy&apos;s production clinical interface — consolidating multi-modality DICOM studies, zero-footprint web viewing, worklist tracking, and pre-exam checklists.
+        </p>
+      </div>
+      <div class="mt-8">
+        <SenalogyUiShowcase client:visible lang="en" />
+      </div>
+    </div>
+  </section>
+
+  <section id="vista-mobile" class="border-b border-slate-800 bg-slate-950 py-16 text-white sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <h2 class="font-display text-2xl font-extrabold text-white sm:text-4xl">
+          VISTA Mobile DICOM Viewer: Review Studies &amp; Submit Template Reports on Smartphone
+        </h2>
+        <p class="mt-3 max-w-[68ch] text-base leading-relaxed text-slate-300">
           Connected directly to Senalogy&apos;s VNA, radiologists can inspect studies with touch gestures, compare Prior Studies, use full clinical tools (W/L, Measure, CTR, MPR, Cine), and draft expertise reports with template selections right from their phone.
         </p>
       </div>
@@ -126,74 +113,58 @@ const waHero = buildWhatsAppUrl({
     </div>
   </section>
 
-  <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
-    <h2 class="font-display text-2xl font-extrabold text-slate-950 sm:text-3xl">
-      Vendor Neutral Archive (VNA) First — Unified Senalogy PACS RIS
-    </h2>
-    <p class="mt-2 max-w-3xl text-base text-slate-600">
-      Solve multi-brand, multi-modality imaging silos with an integrated VNA + Web &amp; Mobile DICOM Viewer, connected seamlessly to RIS and SATUSEHAT.
-    </p>
-    <div class="mt-8 grid gap-6 md:grid-cols-3">
-      {CORE_PRODUCTS.map((p) => (
-        <a href={p.href} class="clinical-card relative block overflow-hidden p-6">
-          <div class="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-cyan-500 via-blue-500 to-cyan-400"></div>
-          <span class="inline-block rounded-md border border-cyan-200 bg-cyan-50 px-2.5 py-1 font-mono text-[11px] font-bold text-cyan-900">
-            {p.code}
-          </span>
-          <h3 class="mt-4 font-display text-lg font-bold text-slate-950">{p.nameEn}</h3>
-          <p class="mt-2 text-sm leading-relaxed text-slate-600">{p.taglineEn}</p>
-          <span class="mt-4 inline-block text-sm font-semibold text-cyan-700">
-            View details &rarr;
-          </span>
-        </a>
-      ))}
-    </div>
-
-    <!-- Advanced Visualization 3D Workstation -->
-    <div class="relative mt-12 overflow-hidden rounded-2xl border border-slate-800 bg-slate-950 text-white shadow-xl">
-      <div class="h-1 w-full bg-gradient-to-r from-cyan-500 via-blue-500 to-cyan-400"></div>
-      <div class="grid items-center gap-6 p-6 sm:p-8 lg:grid-cols-12">
-        <div class="lg:col-span-7">
-          <p class="font-mono text-xs font-bold uppercase tracking-widest text-cyan-400">
-            Advanced Visualization · Dedicated 3D Reconstruction Workstation (Not a Web Viewer)
-          </p>
-          <h3 class="mt-2 font-display text-xl font-extrabold text-white sm:text-2xl">
-            Workstation-Based 3D Reconstruction for Segmentation, Cardiology &amp; Vascular Imaging
-          </h3>
-          <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
-            For demanding clinical post-processing beyond routine web viewing, Senalogy provides a dedicated <strong>workstation-based 3D reconstruction application (GRANDE)</strong> engineered for advanced organ segmentation, cardiology / coronary analysis, and blood vessel (vascular) reconstruction.
-          </p>
+  <section class="border-b border-slate-200 bg-white py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid items-center gap-10 lg:grid-cols-12">
+        <div class="min-w-0 lg:col-span-6">
+          <div class="overflow-hidden rounded-2xl border border-slate-200 bg-slate-100">
+            <img
+              src="/images/photo-indonesian-radiographer.webp"
+              alt="Indonesian hospital radiographer preparing a CT scan and digital X-ray examination room"
+              width="1280"
+              height="714"
+              loading="lazy"
+              decoding="async"
+              class="h-auto w-full object-cover"
+            />
+          </div>
         </div>
-        <div class="overflow-hidden rounded-xl border border-slate-800 bg-slate-900 lg:col-span-5">
-          <img
-            src="/images/radiology-reading-room.webp"
-            alt="Modern 3D radiology reconstruction workstation room"
-            width="600"
-            height="335"
-            loading="lazy"
-            decoding="async"
-            class="h-full w-full object-cover"
-          />
+        <div class="min-w-0 space-y-6 lg:col-span-6">
+          <div>
+            <h2 class="font-display text-2xl font-extrabold text-slate-950 sm:text-3xl">
+              Vendor Neutral Archive (VNA) First for Multi-Brand Modalities
+            </h2>
+            <p class="mt-3 text-base leading-relaxed text-slate-600">
+              Eliminate imaging silos across CT, MRI, CR/DR, Ultrasound, and Cath Lab vendors. Senalogy places a standards-based VNA at the core of your hospital, seamlessly connected to VISTA Viewer, APEX RIS, HIS/SIMRS, and SATUSEHAT.
+            </p>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-slate-50 p-6">
+            <h3 class="font-display text-lg font-bold text-slate-950">
+              Workstation-Based 3D Advanced Visualization (Not a Web Viewer)
+            </h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              For demanding clinical post-processing beyond routine web viewing, Senalogy provides a dedicated <strong>workstation-based 3D reconstruction application (GRANDE)</strong> built for advanced segmentation, cardiology / coronary analysis, and blood vessel (vascular) reconstruction.
+            </p>
+          </div>
         </div>
       </div>
     </div>
+  </section>
 
-    <div class="relative mt-10 overflow-hidden rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-      <div class="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-cyan-500 via-blue-500 to-cyan-400"></div>
-      <h2 class="font-display text-xl font-bold text-slate-950">Pricing &amp; Deployment Consultation</h2>
-      <p class="mt-2 max-w-3xl text-sm leading-relaxed text-slate-600">
-        Senalogy PACS RIS offers study-volume subscription tiers (Silver, Gold, and Platinum Enterprise) across <strong>Cloud, On-Premise, and Hybrid</strong> deployments. All pricing proposals are provided directly via WhatsApp based on your modality mix and monthly study volume.
-      </p>
-      <div class="mt-5 flex flex-col gap-3 sm:flex-row">
-        <a href={waHero} target="_blank" rel="noopener noreferrer" data-wa data-pos="en-pricing" class="clinical-btn-wa w-full sm:w-auto">
-          Request Pricing via WhatsApp
-        </a>
-        <a href={SITE.calendarUrl} target="_blank" rel="noopener noreferrer" class="clinical-btn-primary w-full sm:w-auto">
-          Schedule Demo on Google Calendar
-        </a>
+  <section class="border-b border-slate-200 bg-slate-50 py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <h2 class="font-display text-2xl font-extrabold text-slate-950 sm:text-4xl">
+          Choose Deployment Architecture &amp; Study Capacity
+        </h2>
+        <p class="mt-3 max-w-[68ch] text-base leading-relaxed text-slate-600">
+          Available across Cloud, On-Premise, and Hybrid deployments. All pricing quotes are delivered directly via WhatsApp.
+        </p>
       </div>
+      <div class="mt-10">
+        <DeploymentPackageSelector client:visible lang="en" />
+      </div>
+      <WhatsAppCtaBlock lang="en" page="en-home" pos="en-bottom" />
     </div>
-
-    <WhatsAppCtaBlock lang="en" page="en-home" pos="en-bottom" />
   </section>
 </BaseLayout>
