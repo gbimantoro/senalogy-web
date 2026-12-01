@@ -5,8 +5,8 @@ cluster_number: 14
 article_number: 128
 focus_keyword: "local caching edge pacs offline"
 secondary_keywords: ["local caching edge pacs offline rumah sakit", "panduan local caching edge pacs offline", "implementasi local caching edge pacs offline", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-10-16"
-dateModified: "2026-11-28"
+date: "2026-03-30"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

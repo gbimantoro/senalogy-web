@@ -5,8 +5,8 @@ cluster_number: 14
 article_number: 134
 focus_keyword: "uu pdp enkripsi data radiologi rs"
 secondary_keywords: ["uu pdp enkripsi data radiologi rs rumah sakit", "panduan uu pdp enkripsi data radiologi rs", "implementasi uu pdp enkripsi data radiologi rs", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-11-02"
-dateModified: "2026-11-28"
+date: "2026-10-24"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

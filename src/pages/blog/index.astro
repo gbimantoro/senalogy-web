@@ -3,9 +3,32 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import WhatsAppCtaBlock from '@/components/WhatsAppCtaBlock.astro';
 
-const posts = (await getCollection('blog')).sort(
-  (a, b) => a.data.article_number - b.data.article_number,
+const posts = (await getCollection('blog')).sort((a, b) =>
+  b.data.date.localeCompare(a.data.date),
 );
+
+const headerPhotos = [
+  {
+    src: '/images/photo-indonesian-doctors.webp',
+    alt: 'Dokter spesialis radiologi Indonesia berdiskusi di ruang baca radiologi rumah sakit',
+    caption: 'Konsultasi Klinis Radiolog',
+  },
+  {
+    src: '/images/photo-indonesian-radiographer.webp',
+    alt: 'Radiografer Indonesia mengoperasikan modalitas digital terhubung ke PACS',
+    caption: 'Operasional Modalitas Digital',
+  },
+  {
+    src: '/images/photo-indonesian-health-it.webp',
+    alt: 'Tim Health-IT rumah sakit Indonesia mengelola infrastruktur server PACS dan integrasi SATUSEHAT',
+    caption: 'Infrastruktur & Bridging SATUSEHAT',
+  },
+  {
+    src: '/images/photo-indonesian-3d-workstation.webp',
+    alt: 'Dokter spesialis radiologi Indonesia menganalisis rekonstruksi 3D kardiologi dan vaskular',
+    caption: 'Workstation 3D & Vaskular',
+  },
+];
 
 const categories = Array.from(
   posts.reduce((map, post) => {
@@ -23,7 +46,7 @@ const categories = Array.from(
 
 <BaseLayout
   title="Blog Radiologi Digital: PACS, RIS, DICOM & SATUSEHAT — Senalogy"
-  description="Kumpulan 135+ artikel panduan praktis untuk manajemen RS, kepala instalasi radiologi, dan tim IT: PACS cloud, RIS, DICOM, integrasi SATUSEHAT, UU PDP, dan teleradiologi."
+  description="Kumpulan artikel panduan praktis untuk manajemen RS, kepala instalasi radiologi, dan tim IT: PACS cloud, RIS, DICOM, integrasi SATUSEHAT, UU PDP, dan teleradiologi."
   canonicalPath="/blog/"
 >
   <!-- Atmospheric Blog Header -->
@@ -44,14 +67,34 @@ const categories = Array.from(
     <div class="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl">
         <p class="font-mono text-xs font-semibold uppercase tracking-wider text-clinical-teal">
-          Publikasi Klinis &amp; Health-IT ({posts.length} Artikel)
+          Publikasi Klinis &amp; Health-IT
         </p>
         <h1 class="mt-2 font-display text-3xl font-extrabold text-slate-950 sm:text-4xl">
           Blog Radiologi Digital Indonesia
         </h1>
         <p class="mt-3 text-base leading-relaxed text-slate-600">
-          Panduan teknis dan manajerial terstruktur dalam {categories.length} topik utama — mencakup integrasi SATUSEHAT, DICOM/HL7, PACS Cloud vs On-Premise, keamanan UU PDP, teleradiologi, SNI 9459:2026, hingga strategi efisiensi rumah sakit.
+          Panduan teknis dan manajerial dalam berbagai topik utama — mencakup integrasi SATUSEHAT, DICOM/HL7, PACS Cloud vs On-Premise, keamanan UU PDP, teleradiologi, SNI 9459:2026, hingga strategi efisiensi rumah sakit.
         </p>
+      </div>
+
+      <!-- Photojournalism Editorial Showcase -->
+      <div class="mt-8 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+        {headerPhotos.map((photo) => (
+          <figure class="group overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
+            <img
+              src={photo.src}
+              alt={photo.alt}
+              width="640"
+              height="357"
+              loading="eager"
+              decoding="async"
+              class="aspect-video w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+            />
+            <figcaption class="border-t border-slate-100 px-3 py-2 font-mono text-[11px] font-medium text-slate-600">
+              {photo.caption}
+            </figcaption>
+          </figure>
+        ))}
       </div>
 
       <!-- Topic Jump Navigation -->
@@ -61,7 +104,7 @@ const categories = Array.from(
             href={`#topik-${cat.number}`}
             class="rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-medium text-slate-700 transition hover:border-clinical-teal hover:text-clinical-teal"
           >
-            {cat.name} ({cat.posts.length})
+            {cat.name}
           </a>
         ))}
       </nav>

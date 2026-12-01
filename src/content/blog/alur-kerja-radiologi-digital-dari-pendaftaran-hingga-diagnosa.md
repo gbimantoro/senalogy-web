@@ -5,8 +5,8 @@ cluster_number: 3
 article_number: 23
 focus_keyword: "alur kerja radiologi digital"
 secondary_keywords: ["alur kerja radiologi digital rumah sakit", "panduan alur kerja radiologi digital", "implementasi alur kerja radiologi digital", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2025-12-07"
-dateModified: "2026-11-28"
+date: "2026-08-09"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

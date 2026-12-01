@@ -5,8 +5,8 @@ cluster_number: 2
 article_number: 16
 focus_keyword: "loinc radiologi satusehat"
 secondary_keywords: ["loinc radiologi satusehat rumah sakit", "panduan loinc radiologi satusehat", "implementasi loinc radiologi satusehat", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-04-04"
-dateModified: "2026-11-28"
+date: "2025-12-19"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

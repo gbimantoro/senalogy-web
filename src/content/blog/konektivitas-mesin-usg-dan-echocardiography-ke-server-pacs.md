@@ -5,8 +5,8 @@ cluster_number: 7
 article_number: 65
 focus_keyword: "usg terhubung ke pacs"
 secondary_keywords: ["usg terhubung ke pacs rumah sakit", "panduan usg terhubung ke pacs", "implementasi usg terhubung ke pacs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-02-19"
-dateModified: "2026-11-28"
+date: "2026-04-03"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

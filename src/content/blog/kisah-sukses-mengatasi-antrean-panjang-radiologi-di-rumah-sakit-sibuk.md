@@ -5,8 +5,8 @@ cluster_number: 10
 article_number: 92
 focus_keyword: "atasi antrean radiologi pacs"
 secondary_keywords: ["atasi antrean radiologi pacs rumah sakit", "panduan atasi antrean radiologi pacs", "implementasi atasi antrean radiologi pacs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2025-11-28"
-dateModified: "2026-11-28"
+date: "2026-06-19"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

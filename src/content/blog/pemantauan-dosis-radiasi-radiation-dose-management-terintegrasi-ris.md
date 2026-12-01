@@ -5,8 +5,8 @@ cluster_number: 9
 article_number: 87
 focus_keyword: "radiation dose management ris"
 secondary_keywords: ["radiation dose management ris rumah sakit", "panduan radiation dose management ris", "implementasi radiation dose management ris", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-05-25"
-dateModified: "2026-11-28"
+date: "2026-02-02"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

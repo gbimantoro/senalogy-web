@@ -5,8 +5,8 @@ cluster_number: 8
 article_number: 80
 focus_keyword: "pacs pay per study klinik"
 secondary_keywords: ["pacs pay per study klinik rumah sakit", "panduan pacs pay per study klinik", "implementasi pacs pay per study klinik", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-08-22"
-dateModified: "2026-11-28"
+date: "2026-04-11"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

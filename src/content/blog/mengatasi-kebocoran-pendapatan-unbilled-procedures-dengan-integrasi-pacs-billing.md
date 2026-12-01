@@ -5,8 +5,8 @@ cluster_number: 13
 article_number: 120
 focus_keyword: "unbilled procedures radiologi billing"
 secondary_keywords: ["unbilled procedures radiologi billing rumah sakit", "panduan unbilled procedures radiologi billing", "implementasi unbilled procedures radiologi billing", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-09-24"
-dateModified: "2026-11-28"
+date: "2026-07-29"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

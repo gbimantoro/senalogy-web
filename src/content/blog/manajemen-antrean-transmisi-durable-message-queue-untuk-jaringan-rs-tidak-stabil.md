@@ -5,8 +5,8 @@ cluster_number: 12
 article_number: 117
 focus_keyword: "message queue satusehat sqlite redis"
 secondary_keywords: ["message queue satusehat sqlite redis rumah sakit", "panduan message queue satusehat sqlite redis", "implementasi message queue satusehat sqlite redis", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-09-15"
-dateModified: "2026-11-28"
+date: "2026-04-26"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

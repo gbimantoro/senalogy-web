@@ -5,8 +5,8 @@ cluster_number: 1
 article_number: 3
 focus_keyword: "imagingstudy fhir satusehat"
 secondary_keywords: ["imagingstudy fhir satusehat rumah sakit", "panduan imagingstudy fhir satusehat", "implementasi imagingstudy fhir satusehat", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2025-12-01"
-dateModified: "2026-11-28"
+date: "2026-05-07"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

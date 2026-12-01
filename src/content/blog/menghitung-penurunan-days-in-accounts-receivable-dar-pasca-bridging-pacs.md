@@ -5,8 +5,8 @@ cluster_number: 13
 article_number: 122
 focus_keyword: "menurunkan dar piutang klaim rs"
 secondary_keywords: ["menurunkan dar piutang klaim rs rumah sakit", "panduan menurunkan dar piutang klaim rs", "implementasi menurunkan dar piutang klaim rs", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-09-29"
-dateModified: "2026-11-28"
+date: "2026-07-03"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

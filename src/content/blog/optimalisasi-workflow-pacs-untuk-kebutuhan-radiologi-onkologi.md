@@ -5,8 +5,8 @@ cluster_number: 9
 article_number: 81
 focus_keyword: "pacs radiologi onkologi rs"
 secondary_keywords: ["pacs radiologi onkologi rs rumah sakit", "panduan pacs radiologi onkologi rs", "implementasi pacs radiologi onkologi rs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2025-10-25"
-dateModified: "2026-11-28"
+date: "2026-04-01"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

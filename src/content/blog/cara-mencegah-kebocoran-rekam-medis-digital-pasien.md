@@ -5,8 +5,8 @@ cluster_number: 5
 article_number: 43
 focus_keyword: "mencegah kebocoran data medis"
 secondary_keywords: ["mencegah kebocoran data medis rumah sakit", "panduan mencegah kebocoran data medis", "implementasi mencegah kebocoran data medis", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2025-12-13"
-dateModified: "2026-11-28"
+date: "2026-02-15"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

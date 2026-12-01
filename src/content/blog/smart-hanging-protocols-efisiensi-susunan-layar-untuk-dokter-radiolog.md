@@ -5,8 +5,8 @@ cluster_number: 9
 article_number: 84
 focus_keyword: "hanging protocol dicom viewer"
 secondary_keywords: ["hanging protocol dicom viewer rumah sakit", "panduan hanging protocol dicom viewer", "implementasi hanging protocol dicom viewer", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-01-25"
-dateModified: "2026-11-28"
+date: "2026-07-11"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

@@ -5,8 +5,8 @@ cluster_number: 6
 article_number: 53
 focus_keyword: "teleradiologi solusi kurang dokter"
 secondary_keywords: ["teleradiologi solusi kurang dokter rumah sakit", "panduan teleradiologi solusi kurang dokter", "implementasi teleradiologi solusi kurang dokter", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2025-12-16"
-dateModified: "2026-11-28"
+date: "2025-12-13"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

@@ -5,8 +5,8 @@ cluster_number: 1
 article_number: 9
 focus_keyword: "rme rsud kemenkes"
 secondary_keywords: ["rme rsud kemenkes rumah sakit", "panduan rme rsud kemenkes", "implementasi rme rsud kemenkes", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-07-01"
-dateModified: "2026-11-28"
+date: "2026-03-18"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

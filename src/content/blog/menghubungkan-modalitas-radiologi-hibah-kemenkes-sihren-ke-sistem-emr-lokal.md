@@ -5,8 +5,8 @@ cluster_number: 14
 article_number: 132
 focus_keyword: "integrasi alkes sihren kemenkes rme"
 secondary_keywords: ["integrasi alkes sihren kemenkes rme rumah sakit", "panduan integrasi alkes sihren kemenkes rme", "implementasi integrasi alkes sihren kemenkes rme", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-10-28"
-dateModified: "2026-11-28"
+date: "2026-08-26"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

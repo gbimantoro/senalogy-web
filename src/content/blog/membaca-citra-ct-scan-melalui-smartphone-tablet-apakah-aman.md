@@ -5,8 +5,8 @@ cluster_number: 6
 article_number: 58
 focus_keyword: "baca ct scan di smartphone"
 secondary_keywords: ["baca ct scan di smartphone rumah sakit", "panduan baca ct scan di smartphone", "implementasi baca ct scan di smartphone", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-06-16"
-dateModified: "2026-11-28"
+date: "2026-10-24"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

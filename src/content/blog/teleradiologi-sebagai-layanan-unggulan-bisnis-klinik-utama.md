@@ -5,8 +5,8 @@ cluster_number: 6
 article_number: 60
 focus_keyword: "teleradiologi untuk klinik utama"
 secondary_keywords: ["teleradiologi untuk klinik utama rumah sakit", "panduan teleradiologi untuk klinik utama", "implementasi teleradiologi untuk klinik utama", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-08-16"
-dateModified: "2026-11-28"
+date: "2026-02-15"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

@@ -5,8 +5,8 @@ cluster_number: 13
 article_number: 121
 focus_keyword: "resume medis 24 jam radiologi rme"
 secondary_keywords: ["resume medis 24 jam radiologi rme rumah sakit", "panduan resume medis 24 jam radiologi rme", "implementasi resume medis 24 jam radiologi rme", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-09-26"
-dateModified: "2026-11-28"
+date: "2026-07-17"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

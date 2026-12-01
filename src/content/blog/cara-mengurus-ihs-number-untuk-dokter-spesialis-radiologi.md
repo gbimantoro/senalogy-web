@@ -5,8 +5,8 @@ cluster_number: 1
 article_number: 6
 focus_keyword: "ihs number satusehat dokter"
 secondary_keywords: ["ihs number satusehat dokter rumah sakit", "panduan ihs number satusehat dokter", "implementasi ihs number satusehat dokter", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-04-01"
-dateModified: "2026-11-28"
+date: "2026-03-24"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

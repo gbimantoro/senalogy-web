@@ -5,8 +5,8 @@ cluster_number: 4
 article_number: 40
 focus_keyword: "penyimpanan data pacs rs"
 secondary_keywords: ["penyimpanan data pacs rs rumah sakit", "panduan penyimpanan data pacs rs", "implementasi penyimpanan data pacs rs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-08-10"
-dateModified: "2026-11-28"
+date: "2026-06-16"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

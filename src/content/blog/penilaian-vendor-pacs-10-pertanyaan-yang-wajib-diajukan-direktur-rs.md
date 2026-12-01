@@ -5,8 +5,8 @@ cluster_number: 8
 article_number: 79
 focus_keyword: "cara menilai vendor pacs rs"
 secondary_keywords: ["cara menilai vendor pacs rs rumah sakit", "panduan cara menilai vendor pacs rs", "implementasi cara menilai vendor pacs rs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-07-22"
-dateModified: "2026-11-28"
+date: "2026-07-28"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

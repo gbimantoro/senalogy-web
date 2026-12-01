@@ -5,8 +5,8 @@ cluster_number: 10
 article_number: 95
 focus_keyword: "pacs untuk medical check up mcu"
 secondary_keywords: ["pacs untuk medical check up mcu rumah sakit", "panduan pacs untuk medical check up mcu", "implementasi pacs untuk medical check up mcu", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-02-28"
-dateModified: "2026-11-28"
+date: "2026-07-27"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

@@ -5,8 +5,8 @@ cluster_number: 10
 article_number: 97
 focus_keyword: "local caching server pacs"
 secondary_keywords: ["local caching server pacs rumah sakit", "panduan local caching server pacs", "implementasi local caching server pacs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-05-28"
-dateModified: "2026-11-28"
+date: "2026-09-24"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

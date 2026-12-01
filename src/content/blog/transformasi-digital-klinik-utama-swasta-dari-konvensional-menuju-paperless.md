@@ -5,8 +5,8 @@ cluster_number: 14
 article_number: 130
 focus_keyword: "digitalisasi radiologi klinik swasta"
 secondary_keywords: ["digitalisasi radiologi klinik swasta rumah sakit", "panduan digitalisasi radiologi klinik swasta", "implementasi digitalisasi radiologi klinik swasta", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-10-22"
-dateModified: "2026-11-28"
+date: "2026-09-06"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

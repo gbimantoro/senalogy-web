@@ -5,8 +5,8 @@ cluster_number: 4
 article_number: 36
 focus_keyword: "bandwidth internet cloud pacs"
 secondary_keywords: ["bandwidth internet cloud pacs rumah sakit", "panduan bandwidth internet cloud pacs", "implementasi bandwidth internet cloud pacs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-04-10"
-dateModified: "2026-11-28"
+date: "2026-08-29"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

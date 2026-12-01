@@ -5,8 +5,8 @@ cluster_number: 4
 article_number: 39
 focus_keyword: "disaster recovery pacs rs"
 secondary_keywords: ["disaster recovery pacs rs rumah sakit", "panduan disaster recovery pacs rs", "implementasi disaster recovery pacs rs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-07-10"
-dateModified: "2026-11-28"
+date: "2026-04-08"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

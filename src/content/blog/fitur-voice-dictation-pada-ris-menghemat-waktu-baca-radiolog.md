@@ -5,8 +5,8 @@ cluster_number: 3
 article_number: 30
 focus_keyword: "voice dictation ris radiologi"
 secondary_keywords: ["voice dictation ris radiologi rumah sakit", "panduan voice dictation ris radiologi", "implementasi voice dictation ris radiologi", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-08-07"
-dateModified: "2026-11-28"
+date: "2026-04-08"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

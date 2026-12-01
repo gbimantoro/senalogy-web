@@ -5,8 +5,8 @@ cluster_number: 12
 article_number: 110
 focus_keyword: "dicom router kemenkes modalitas lama"
 secondary_keywords: ["dicom router kemenkes modalitas lama rumah sakit", "panduan dicom router kemenkes modalitas lama", "implementasi dicom router kemenkes modalitas lama", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-08-26"
-dateModified: "2026-11-28"
+date: "2026-07-19"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

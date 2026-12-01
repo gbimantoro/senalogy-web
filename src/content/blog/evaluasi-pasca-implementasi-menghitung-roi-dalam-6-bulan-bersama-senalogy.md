@@ -5,8 +5,8 @@ cluster_number: 10
 article_number: 93
 focus_keyword: "roi 6 bulan pacs senalogy"
 secondary_keywords: ["roi 6 bulan pacs senalogy rumah sakit", "panduan roi 6 bulan pacs senalogy", "implementasi roi 6 bulan pacs senalogy", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2025-12-28"
-dateModified: "2026-11-28"
+date: "2026-03-11"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

@@ -5,8 +5,8 @@ cluster_number: 6
 article_number: 55
 focus_keyword: "legalitas teleradiologi indonesia"
 secondary_keywords: ["legalitas teleradiologi indonesia rumah sakit", "panduan legalitas teleradiologi indonesia", "implementasi legalitas teleradiologi indonesia", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-02-16"
-dateModified: "2026-11-28"
+date: "2026-01-17"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

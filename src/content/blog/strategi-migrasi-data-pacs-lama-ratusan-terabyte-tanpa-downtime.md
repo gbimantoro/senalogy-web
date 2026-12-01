@@ -5,8 +5,8 @@ cluster_number: 10
 article_number: 94
 focus_keyword: "migrasi data pacs rumah sakit"
 secondary_keywords: ["migrasi data pacs rumah sakit rumah sakit", "panduan migrasi data pacs rumah sakit", "implementasi migrasi data pacs rumah sakit", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-01-28"
-dateModified: "2026-11-28"
+date: "2025-12-16"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

@@ -5,8 +5,8 @@ cluster_number: 12
 article_number: 112
 focus_keyword: "x imagingstudy id fhir satusehat"
 secondary_keywords: ["x imagingstudy id fhir satusehat rumah sakit", "panduan x imagingstudy id fhir satusehat", "implementasi x imagingstudy id fhir satusehat", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-09-01"
-dateModified: "2026-11-28"
+date: "2026-04-17"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

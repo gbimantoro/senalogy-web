@@ -5,8 +5,8 @@ cluster_number: 9
 article_number: 89
 focus_keyword: "critical results reporting radiologi"
 secondary_keywords: ["critical results reporting radiologi rumah sakit", "panduan critical results reporting radiologi", "implementasi critical results reporting radiologi", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-07-25"
-dateModified: "2026-11-28"
+date: "2025-12-05"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

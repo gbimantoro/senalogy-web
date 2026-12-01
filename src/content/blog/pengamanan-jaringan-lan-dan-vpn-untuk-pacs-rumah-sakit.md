@@ -5,8 +5,8 @@ cluster_number: 5
 article_number: 45
 focus_keyword: "keamanan jaringan vpn pacs"
 secondary_keywords: ["keamanan jaringan vpn pacs rumah sakit", "panduan keamanan jaringan vpn pacs", "implementasi keamanan jaringan vpn pacs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-02-13"
-dateModified: "2026-11-28"
+date: "2026-01-22"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

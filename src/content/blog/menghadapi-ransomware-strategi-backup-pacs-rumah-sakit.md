@@ -5,8 +5,8 @@ cluster_number: 5
 article_number: 48
 focus_keyword: "ransomware rs backup pacs"
 secondary_keywords: ["ransomware rs backup pacs rumah sakit", "panduan ransomware rs backup pacs", "implementasi ransomware rs backup pacs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-06-13"
-dateModified: "2026-11-28"
+date: "2026-04-23"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

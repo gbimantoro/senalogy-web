@@ -5,8 +5,8 @@ cluster_number: 5
 article_number: 44
 focus_keyword: "audit log sistem pacs"
 secondary_keywords: ["audit log sistem pacs rumah sakit", "panduan audit log sistem pacs", "implementasi audit log sistem pacs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-01-13"
-dateModified: "2026-11-28"
+date: "2026-08-07"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

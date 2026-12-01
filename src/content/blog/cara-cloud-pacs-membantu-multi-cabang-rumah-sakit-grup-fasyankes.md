@@ -5,8 +5,8 @@ cluster_number: 4
 article_number: 38
 focus_keyword: "pacs rs multi cabang"
 secondary_keywords: ["pacs rs multi cabang rumah sakit", "panduan pacs rs multi cabang", "implementasi pacs rs multi cabang", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-06-10"
-dateModified: "2026-11-28"
+date: "2026-01-28"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

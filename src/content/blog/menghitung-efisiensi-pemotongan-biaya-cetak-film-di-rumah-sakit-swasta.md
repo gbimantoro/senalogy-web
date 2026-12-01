@@ -5,8 +5,8 @@ cluster_number: 10
 article_number: 98
 focus_keyword: "efisiensi bhp film radiologi"
 secondary_keywords: ["efisiensi bhp film radiologi rumah sakit", "panduan efisiensi bhp film radiologi", "implementasi efisiensi bhp film radiologi", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-06-28"
-dateModified: "2026-11-28"
+date: "2026-10-17"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

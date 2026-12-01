@@ -5,8 +5,8 @@ cluster_number: 11
 article_number: 108
 focus_keyword: "masterplan rsud smart hospital inahef"
 secondary_keywords: ["masterplan rsud smart hospital inahef rumah sakit", "panduan masterplan rsud smart hospital inahef", "implementasi masterplan rsud smart hospital inahef", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-08-21"
-dateModified: "2026-11-28"
+date: "2026-04-16"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

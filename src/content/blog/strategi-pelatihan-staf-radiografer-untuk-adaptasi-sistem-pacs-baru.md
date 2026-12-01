@@ -5,8 +5,8 @@ cluster_number: 8
 article_number: 76
 focus_keyword: "pelatihan radiografer pacs"
 secondary_keywords: ["pelatihan radiografer pacs rumah sakit", "panduan pelatihan radiografer pacs", "implementasi pelatihan radiografer pacs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-04-22"
-dateModified: "2026-11-28"
+date: "2025-12-05"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

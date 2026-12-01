@@ -5,8 +5,8 @@ cluster_number: 8
 article_number: 71
 focus_keyword: "pilih pacs rs tipe c dan d"
 secondary_keywords: ["pilih pacs rs tipe c dan d rumah sakit", "panduan pilih pacs rs tipe c dan d", "implementasi pilih pacs rs tipe c dan d", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2025-10-22"
-dateModified: "2026-11-28"
+date: "2026-03-18"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

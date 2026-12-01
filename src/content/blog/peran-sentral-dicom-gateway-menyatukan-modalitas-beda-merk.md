@@ -5,8 +5,8 @@ cluster_number: 7
 article_number: 70
 focus_keyword: "dicom gateway rs beda merk"
 secondary_keywords: ["dicom gateway rs beda merk rumah sakit", "panduan dicom gateway rs beda merk", "implementasi dicom gateway rs beda merk", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-08-19"
-dateModified: "2026-11-28"
+date: "2026-04-28"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

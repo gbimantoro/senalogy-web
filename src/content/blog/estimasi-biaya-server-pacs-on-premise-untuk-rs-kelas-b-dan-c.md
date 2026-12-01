@@ -5,8 +5,8 @@ cluster_number: 4
 article_number: 32
 focus_keyword: "biaya server pacs on premise"
 secondary_keywords: ["biaya server pacs on premise rumah sakit", "panduan biaya server pacs on premise", "implementasi biaya server pacs on premise", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2025-11-10"
-dateModified: "2026-11-28"
+date: "2026-10-07"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

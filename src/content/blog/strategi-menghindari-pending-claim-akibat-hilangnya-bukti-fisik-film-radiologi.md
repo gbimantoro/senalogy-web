@@ -5,8 +5,8 @@ cluster_number: 13
 article_number: 125
 focus_keyword: "pending claim radiologi tanpa film"
 secondary_keywords: ["pending claim radiologi tanpa film rumah sakit", "panduan pending claim radiologi tanpa film", "implementasi pending claim radiologi tanpa film", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-10-08"
-dateModified: "2026-11-28"
+date: "2026-09-04"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

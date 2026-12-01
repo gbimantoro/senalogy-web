@@ -5,8 +5,8 @@ cluster_number: 12
 article_number: 115
 focus_keyword: "kompresi dicom mri satusehat nidr"
 secondary_keywords: ["kompresi dicom mri satusehat nidr rumah sakit", "panduan kompresi dicom mri satusehat nidr", "implementasi kompresi dicom mri satusehat nidr", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-09-10"
-dateModified: "2026-11-28"
+date: "2026-09-12"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

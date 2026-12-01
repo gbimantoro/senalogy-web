@@ -5,8 +5,8 @@ cluster_number: 7
 article_number: 68
 focus_keyword: "konversi jpeg ke dicom pacs"
 secondary_keywords: ["konversi jpeg ke dicom pacs rumah sakit", "panduan konversi jpeg ke dicom pacs", "implementasi konversi jpeg ke dicom pacs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-06-19"
-dateModified: "2026-11-28"
+date: "2026-03-02"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

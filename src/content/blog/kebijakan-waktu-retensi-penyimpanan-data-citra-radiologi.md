@@ -5,8 +5,8 @@ cluster_number: 5
 article_number: 46
 focus_keyword: "retensi data radiologi indonesia"
 secondary_keywords: ["retensi data radiologi indonesia rumah sakit", "panduan retensi data radiologi indonesia", "implementasi retensi data radiologi indonesia", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-04-13"
-dateModified: "2026-11-28"
+date: "2026-06-23"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

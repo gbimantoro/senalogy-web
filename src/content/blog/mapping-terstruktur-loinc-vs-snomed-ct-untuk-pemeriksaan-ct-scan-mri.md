@@ -5,8 +5,8 @@ cluster_number: 12
 article_number: 114
 focus_keyword: "loinc snomed ct radiologi mapping"
 secondary_keywords: ["loinc snomed ct radiologi mapping rumah sakit", "panduan loinc snomed ct radiologi mapping", "implementasi loinc snomed ct radiologi mapping", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-09-07"
-dateModified: "2026-11-28"
+date: "2026-07-01"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

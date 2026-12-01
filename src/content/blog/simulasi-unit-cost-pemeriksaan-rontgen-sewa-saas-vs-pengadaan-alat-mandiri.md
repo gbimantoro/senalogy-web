@@ -5,8 +5,8 @@ cluster_number: 13
 article_number: 123
 focus_keyword: "unit cost rontgen pacs saas opex"
 secondary_keywords: ["unit cost rontgen pacs saas opex rumah sakit", "panduan unit cost rontgen pacs saas opex", "implementasi unit cost rontgen pacs saas opex", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-10-02"
-dateModified: "2026-11-28"
+date: "2026-07-08"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

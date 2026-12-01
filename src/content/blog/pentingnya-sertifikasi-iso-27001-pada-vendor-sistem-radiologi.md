@@ -5,8 +5,8 @@ cluster_number: 5
 article_number: 49
 focus_keyword: "iso 27001 vendor simrs pacs"
 secondary_keywords: ["iso 27001 vendor simrs pacs rumah sakit", "panduan iso 27001 vendor simrs pacs", "implementasi iso 27001 vendor simrs pacs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-07-13"
-dateModified: "2026-11-28"
+date: "2026-01-06"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

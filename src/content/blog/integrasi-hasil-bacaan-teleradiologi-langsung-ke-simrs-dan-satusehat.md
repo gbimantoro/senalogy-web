@@ -5,8 +5,8 @@ cluster_number: 6
 article_number: 57
 focus_keyword: "bridging teleradiologi satusehat"
 secondary_keywords: ["bridging teleradiologi satusehat rumah sakit", "panduan bridging teleradiologi satusehat", "implementasi bridging teleradiologi satusehat", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-05-16"
-dateModified: "2026-11-28"
+date: "2026-08-26"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

@@ -5,8 +5,8 @@ cluster_number: 4
 article_number: 31
 focus_keyword: "cloud pacs vs on premise"
 secondary_keywords: ["cloud pacs vs on premise rumah sakit", "panduan cloud pacs vs on premise", "implementasi cloud pacs vs on premise", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2025-10-10"
-dateModified: "2026-11-28"
+date: "2026-09-06"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

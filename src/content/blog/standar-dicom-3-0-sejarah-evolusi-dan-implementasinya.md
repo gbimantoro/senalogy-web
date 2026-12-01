@@ -5,8 +5,8 @@ cluster_number: 3
 article_number: 29
 focus_keyword: "standar dicom 3.0"
 secondary_keywords: ["standar dicom 3.0 rumah sakit", "panduan standar dicom 3.0", "implementasi standar dicom 3.0", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-07-07"
-dateModified: "2026-11-28"
+date: "2026-09-06"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

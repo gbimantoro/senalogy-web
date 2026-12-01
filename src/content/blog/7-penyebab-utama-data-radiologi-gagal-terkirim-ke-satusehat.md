@@ -5,8 +5,8 @@ cluster_number: 2
 article_number: 11
 focus_keyword: "error bridging satusehat radiologi"
 secondary_keywords: ["error bridging satusehat radiologi rumah sakit", "panduan error bridging satusehat radiologi", "implementasi error bridging satusehat radiologi", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2025-10-04"
-dateModified: "2026-11-28"
+date: "2025-12-21"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

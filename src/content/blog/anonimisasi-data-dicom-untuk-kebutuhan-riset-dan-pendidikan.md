@@ -5,8 +5,8 @@ cluster_number: 5
 article_number: 47
 focus_keyword: "anonimisasi dicom riset medis"
 secondary_keywords: ["anonimisasi dicom riset medis rumah sakit", "panduan anonimisasi dicom riset medis", "implementasi anonimisasi dicom riset medis", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-05-13"
-dateModified: "2026-11-28"
+date: "2026-01-22"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

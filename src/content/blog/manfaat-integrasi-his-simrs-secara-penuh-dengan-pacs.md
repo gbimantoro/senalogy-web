@@ -5,8 +5,8 @@ cluster_number: 3
 article_number: 25
 focus_keyword: "integrasi simrs dan pacs"
 secondary_keywords: ["integrasi simrs dan pacs rumah sakit", "panduan integrasi simrs dan pacs", "implementasi integrasi simrs dan pacs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-02-07"
-dateModified: "2026-11-28"
+date: "2026-07-14"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

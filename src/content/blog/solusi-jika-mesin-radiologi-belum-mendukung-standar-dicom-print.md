@@ -5,8 +5,8 @@ cluster_number: 7
 article_number: 69
 focus_keyword: "solusi dicom print radiologi"
 secondary_keywords: ["solusi dicom print radiologi rumah sakit", "panduan solusi dicom print radiologi", "implementasi solusi dicom print radiologi", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-07-19"
-dateModified: "2026-11-28"
+date: "2026-01-17"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

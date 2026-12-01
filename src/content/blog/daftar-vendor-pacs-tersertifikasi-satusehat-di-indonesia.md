@@ -5,8 +5,8 @@ cluster_number: 1
 article_number: 10
 focus_keyword: "vendor pacs satusehat"
 secondary_keywords: ["vendor pacs satusehat rumah sakit", "panduan vendor pacs satusehat", "implementasi vendor pacs satusehat", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-08-01"
-dateModified: "2026-11-28"
+date: "2026-06-18"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

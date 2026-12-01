@@ -5,8 +5,8 @@ cluster_number: 2
 article_number: 19
 focus_keyword: "contoh payload json imagingstudy"
 secondary_keywords: ["contoh payload json imagingstudy rumah sakit", "panduan contoh payload json imagingstudy", "implementasi contoh payload json imagingstudy", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-07-04"
-dateModified: "2026-11-28"
+date: "2026-05-02"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

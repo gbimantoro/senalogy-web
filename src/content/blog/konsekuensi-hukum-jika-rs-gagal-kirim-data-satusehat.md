@@ -5,8 +5,8 @@ cluster_number: 1
 article_number: 8
 focus_keyword: "sanksi satusehat kemenkes"
 secondary_keywords: ["sanksi satusehat kemenkes rumah sakit", "panduan sanksi satusehat kemenkes", "implementasi sanksi satusehat kemenkes", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-06-01"
-dateModified: "2026-11-28"
+date: "2026-05-26"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

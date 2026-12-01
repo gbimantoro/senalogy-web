@@ -5,8 +5,8 @@ cluster_number: 10
 article_number: 96
 focus_keyword: "teleradiologi daerah terpencil"
 secondary_keywords: ["teleradiologi daerah terpencil rumah sakit", "panduan teleradiologi daerah terpencil", "implementasi teleradiologi daerah terpencil", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-04-28"
-dateModified: "2026-11-28"
+date: "2026-08-01"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

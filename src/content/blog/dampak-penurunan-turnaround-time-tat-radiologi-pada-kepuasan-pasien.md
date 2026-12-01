@@ -5,8 +5,8 @@ cluster_number: 10
 article_number: 99
 focus_keyword: "tat radiologi kepuasan pasien"
 secondary_keywords: ["tat radiologi kepuasan pasien rumah sakit", "panduan tat radiologi kepuasan pasien", "implementasi tat radiologi kepuasan pasien", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-07-28"
-dateModified: "2026-11-28"
+date: "2026-08-18"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

@@ -5,8 +5,8 @@ cluster_number: 9
 article_number: 83
 focus_keyword: "standar jci radiologi pacs"
 secondary_keywords: ["standar jci radiologi pacs rumah sakit", "panduan standar jci radiologi pacs", "implementasi standar jci radiologi pacs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2025-12-25"
-dateModified: "2026-11-28"
+date: "2026-08-27"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

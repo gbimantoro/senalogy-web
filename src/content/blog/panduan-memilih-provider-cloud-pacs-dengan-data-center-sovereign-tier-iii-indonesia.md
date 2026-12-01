@@ -5,8 +5,8 @@ cluster_number: 14
 article_number: 133
 focus_keyword: "cloud pacs data center lokal indonesia"
 secondary_keywords: ["cloud pacs data center lokal indonesia rumah sakit", "panduan cloud pacs data center lokal indonesia", "implementasi cloud pacs data center lokal indonesia", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-10-30"
-dateModified: "2026-11-28"
+date: "2026-06-30"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

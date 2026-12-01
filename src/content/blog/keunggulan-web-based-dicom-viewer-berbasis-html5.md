@@ -5,8 +5,8 @@ cluster_number: 3
 article_number: 26
 focus_keyword: "web based dicom viewer html5"
 secondary_keywords: ["web based dicom viewer html5 rumah sakit", "panduan web based dicom viewer html5", "implementasi web based dicom viewer html5", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-04-07"
-dateModified: "2026-11-28"
+date: "2026-09-14"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

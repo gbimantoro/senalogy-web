@@ -5,8 +5,8 @@ cluster_number: 11
 article_number: 105
 focus_keyword: "sop downtime pacs smart hospital"
 secondary_keywords: ["sop downtime pacs smart hospital rumah sakit", "panduan sop downtime pacs smart hospital", "implementasi sop downtime pacs smart hospital", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-08-12"
-dateModified: "2026-11-28"
+date: "2026-05-23"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

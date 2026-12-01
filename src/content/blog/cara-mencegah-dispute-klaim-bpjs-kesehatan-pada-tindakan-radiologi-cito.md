@@ -5,8 +5,8 @@ cluster_number: 13
 article_number: 119
 focus_keyword: "dispute klaim bpjs radiologi cito"
 secondary_keywords: ["dispute klaim bpjs radiologi cito rumah sakit", "panduan dispute klaim bpjs radiologi cito", "implementasi dispute klaim bpjs radiologi cito", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-09-21"
-dateModified: "2026-11-28"
+date: "2026-04-02"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

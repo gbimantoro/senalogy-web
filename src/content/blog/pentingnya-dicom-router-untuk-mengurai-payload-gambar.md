@@ -5,8 +5,8 @@ cluster_number: 2
 article_number: 15
 focus_keyword: "dicom router simrs"
 secondary_keywords: ["dicom router simrs rumah sakit", "panduan dicom router simrs", "implementasi dicom router simrs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-02-04"
-dateModified: "2026-11-28"
+date: "2026-03-07"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

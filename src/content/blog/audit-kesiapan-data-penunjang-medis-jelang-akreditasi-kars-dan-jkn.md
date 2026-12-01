@@ -5,8 +5,8 @@ cluster_number: 13
 article_number: 126
 focus_keyword: "audit kesiapan data penunjang medis"
 secondary_keywords: ["audit kesiapan data penunjang medis rumah sakit", "panduan audit kesiapan data penunjang medis", "implementasi audit kesiapan data penunjang medis", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-10-11"
-dateModified: "2026-11-28"
+date: "2026-01-16"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

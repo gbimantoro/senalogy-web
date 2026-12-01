@@ -5,8 +5,8 @@ cluster_number: 8
 article_number: 77
 focus_keyword: "migrasi data vendor pacs lama"
 secondary_keywords: ["migrasi data vendor pacs lama rumah sakit", "panduan migrasi data vendor pacs lama", "implementasi migrasi data vendor pacs lama", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-05-22"
-dateModified: "2026-11-28"
+date: "2025-12-05"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

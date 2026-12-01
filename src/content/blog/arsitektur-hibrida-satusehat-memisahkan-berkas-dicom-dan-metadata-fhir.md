@@ -5,8 +5,8 @@ cluster_number: 12
 article_number: 109
 focus_keyword: "integrasi nidr satusehat dicom"
 secondary_keywords: ["integrasi nidr satusehat dicom rumah sakit", "panduan integrasi nidr satusehat dicom", "implementasi integrasi nidr satusehat dicom", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-08-24"
-dateModified: "2026-11-28"
+date: "2026-06-21"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

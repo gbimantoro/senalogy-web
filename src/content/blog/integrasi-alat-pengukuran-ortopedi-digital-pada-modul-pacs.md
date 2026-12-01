@@ -5,8 +5,8 @@ cluster_number: 9
 article_number: 86
 focus_keyword: "pengukuran ortopedi digital pacs"
 secondary_keywords: ["pengukuran ortopedi digital pacs rumah sakit", "panduan pengukuran ortopedi digital pacs", "implementasi pengukuran ortopedi digital pacs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-04-25"
-dateModified: "2026-11-28"
+date: "2026-03-07"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

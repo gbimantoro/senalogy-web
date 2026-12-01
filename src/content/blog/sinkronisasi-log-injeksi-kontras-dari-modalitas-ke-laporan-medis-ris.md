@@ -5,8 +5,8 @@ cluster_number: 9
 article_number: 90
 focus_keyword: "injeksi kontras medis ris"
 secondary_keywords: ["injeksi kontras medis ris rumah sakit", "panduan injeksi kontras medis ris", "implementasi injeksi kontras medis ris", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-08-25"
-dateModified: "2026-11-28"
+date: "2025-12-02"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

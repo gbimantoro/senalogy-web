@@ -5,8 +5,8 @@ cluster_number: 2
 article_number: 17
 focus_keyword: "snomed ct radiologi"
 secondary_keywords: ["snomed ct radiologi rumah sakit", "panduan snomed ct radiologi", "implementasi snomed ct radiologi", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-05-04"
-dateModified: "2026-11-28"
+date: "2026-07-21"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

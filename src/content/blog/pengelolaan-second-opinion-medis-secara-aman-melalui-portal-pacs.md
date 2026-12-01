@@ -5,8 +5,8 @@ cluster_number: 9
 article_number: 88
 focus_keyword: "second opinion radiologi pacs"
 secondary_keywords: ["second opinion radiologi pacs rumah sakit", "panduan second opinion radiologi pacs", "implementasi second opinion radiologi pacs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-06-25"
-dateModified: "2026-11-28"
+date: "2026-10-24"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

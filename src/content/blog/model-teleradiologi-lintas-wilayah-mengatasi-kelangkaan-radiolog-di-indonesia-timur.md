@@ -5,8 +5,8 @@ cluster_number: 14
 article_number: 131
 focus_keyword: "teleradiologi indonesia timur rsud"
 secondary_keywords: ["teleradiologi indonesia timur rsud rumah sakit", "panduan teleradiologi indonesia timur rsud", "implementasi teleradiologi indonesia timur rsud", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-10-25"
-dateModified: "2026-11-28"
+date: "2026-05-24"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

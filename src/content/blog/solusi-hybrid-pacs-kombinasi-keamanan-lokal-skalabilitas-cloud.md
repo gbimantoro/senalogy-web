@@ -5,8 +5,8 @@ cluster_number: 4
 article_number: 35
 focus_keyword: "hybrid pacs indonesia"
 secondary_keywords: ["hybrid pacs indonesia rumah sakit", "panduan hybrid pacs indonesia", "implementasi hybrid pacs indonesia", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-02-10"
-dateModified: "2026-11-28"
+date: "2025-12-01"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

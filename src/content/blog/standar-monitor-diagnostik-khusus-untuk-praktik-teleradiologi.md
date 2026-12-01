@@ -5,8 +5,8 @@ cluster_number: 6
 article_number: 54
 focus_keyword: "monitor diagnostik teleradiologi"
 secondary_keywords: ["monitor diagnostik teleradiologi rumah sakit", "panduan monitor diagnostik teleradiologi", "implementasi monitor diagnostik teleradiologi", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-01-16"
-dateModified: "2026-11-28"
+date: "2026-02-27"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

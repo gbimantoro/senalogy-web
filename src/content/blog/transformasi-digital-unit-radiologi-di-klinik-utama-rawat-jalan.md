@@ -5,8 +5,8 @@ cluster_number: 8
 article_number: 72
 focus_keyword: "digitalisasi radiologi klinik utama"
 secondary_keywords: ["digitalisasi radiologi klinik utama rumah sakit", "panduan digitalisasi radiologi klinik utama", "implementasi digitalisasi radiologi klinik utama", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2025-11-22"
-dateModified: "2026-11-28"
+date: "2026-10-03"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

@@ -5,8 +5,8 @@ cluster_number: 5
 article_number: 50
 focus_keyword: "role based access ris pacs"
 secondary_keywords: ["role based access ris pacs rumah sakit", "panduan role based access ris pacs", "implementasi role based access ris pacs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-08-13"
-dateModified: "2026-11-28"
+date: "2026-11-01"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

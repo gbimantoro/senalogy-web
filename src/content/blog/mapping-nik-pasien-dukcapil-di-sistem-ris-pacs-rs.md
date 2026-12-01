@@ -5,8 +5,8 @@ cluster_number: 1
 article_number: 7
 focus_keyword: "nik pasien satusehat radiologi"
 secondary_keywords: ["nik pasien satusehat radiologi rumah sakit", "panduan nik pasien satusehat radiologi", "implementasi nik pasien satusehat radiologi", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-05-01"
-dateModified: "2026-11-28"
+date: "2025-12-19"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

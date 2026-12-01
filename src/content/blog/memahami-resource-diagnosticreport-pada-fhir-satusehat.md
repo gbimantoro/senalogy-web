@@ -5,8 +5,8 @@ cluster_number: 1
 article_number: 4
 focus_keyword: "diagnosticreport satusehat"
 secondary_keywords: ["diagnosticreport satusehat rumah sakit", "panduan diagnosticreport satusehat", "implementasi diagnosticreport satusehat", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-01-01"
-dateModified: "2026-11-28"
+date: "2026-08-12"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

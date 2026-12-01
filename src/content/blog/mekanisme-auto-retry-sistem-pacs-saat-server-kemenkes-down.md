@@ -5,8 +5,8 @@ cluster_number: 2
 article_number: 20
 focus_keyword: "auto retry satusehat fhir"
 secondary_keywords: ["auto retry satusehat fhir rumah sakit", "panduan auto retry satusehat fhir", "implementasi auto retry satusehat fhir", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-08-04"
-dateModified: "2026-11-28"
+date: "2026-01-06"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

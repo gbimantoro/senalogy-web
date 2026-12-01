@@ -5,8 +5,8 @@ cluster_number: 6
 article_number: 59
 focus_keyword: "kompresi lossless pacs"
 secondary_keywords: ["kompresi lossless pacs rumah sakit", "panduan kompresi lossless pacs", "implementasi kompresi lossless pacs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-07-16"
-dateModified: "2026-11-28"
+date: "2025-12-06"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

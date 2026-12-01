@@ -5,8 +5,8 @@ cluster_number: 7
 article_number: 64
 focus_keyword: "file dicom besar mri pacs"
 secondary_keywords: ["file dicom besar mri pacs rumah sakit", "panduan file dicom besar mri pacs", "implementasi file dicom besar mri pacs", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-01-19"
-dateModified: "2026-11-28"
+date: "2026-05-30"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

@@ -5,8 +5,8 @@ cluster_number: 2
 article_number: 14
 focus_keyword: "format iso 8601 fhir"
 secondary_keywords: ["format iso 8601 fhir rumah sakit", "panduan format iso 8601 fhir", "implementasi format iso 8601 fhir", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-01-04"
-dateModified: "2026-11-28"
+date: "2026-06-07"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

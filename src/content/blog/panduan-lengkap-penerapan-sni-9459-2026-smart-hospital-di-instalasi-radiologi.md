@@ -5,8 +5,8 @@ cluster_number: 11
 article_number: 101
 focus_keyword: "sni 9459 2026 smart hospital radiologi"
 secondary_keywords: ["sni 9459 2026 smart hospital radiologi rumah sakit", "panduan sni 9459 2026 smart hospital radiologi", "implementasi sni 9459 2026 smart hospital radiologi", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-08-01"
-dateModified: "2026-11-28"
+date: "2026-05-17"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

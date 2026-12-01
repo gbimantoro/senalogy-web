@@ -5,8 +5,8 @@ cluster_number: 8
 article_number: 75
 focus_keyword: "radiologi digital pasien puas"
 secondary_keywords: ["radiologi digital pasien puas rumah sakit", "panduan radiologi digital pasien puas", "implementasi radiologi digital pasien puas", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-02-22"
-dateModified: "2026-11-28"
+date: "2026-06-17"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

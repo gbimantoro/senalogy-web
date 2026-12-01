@@ -5,8 +5,8 @@ cluster_number: 14
 article_number: 129
 focus_keyword: "anggaran apbd dak pacs radiologi"
 secondary_keywords: ["anggaran apbd dak pacs radiologi rumah sakit", "panduan anggaran apbd dak pacs radiologi", "implementasi anggaran apbd dak pacs radiologi", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-10-19"
-dateModified: "2026-11-28"
+date: "2026-08-03"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

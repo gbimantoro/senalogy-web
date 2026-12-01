@@ -5,8 +5,8 @@ cluster_number: 13
 article_number: 124
 focus_keyword: "6 resource wajib satusehat klaim jkn"
 secondary_keywords: ["6 resource wajib satusehat klaim jkn rumah sakit", "panduan 6 resource wajib satusehat klaim jkn", "implementasi 6 resource wajib satusehat klaim jkn", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-10-05"
-dateModified: "2026-11-28"
+date: "2025-12-11"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

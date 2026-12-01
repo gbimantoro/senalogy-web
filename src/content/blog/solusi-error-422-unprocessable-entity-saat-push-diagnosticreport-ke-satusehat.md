@@ -5,8 +5,8 @@ cluster_number: 12
 article_number: 113
 focus_keyword: "error 422 diagnosticreport satusehat"
 secondary_keywords: ["error 422 diagnosticreport satusehat rumah sakit", "panduan error 422 diagnosticreport satusehat", "implementasi error 422 diagnosticreport satusehat", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-09-04"
-dateModified: "2026-11-28"
+date: "2026-05-26"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

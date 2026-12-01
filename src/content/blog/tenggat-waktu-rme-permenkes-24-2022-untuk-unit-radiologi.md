@@ -5,8 +5,8 @@ cluster_number: 1
 article_number: 5
 focus_keyword: "permenkes rme radiologi"
 secondary_keywords: ["permenkes rme radiologi rumah sakit", "panduan permenkes rme radiologi", "implementasi permenkes rme radiologi", "pacs radiologi indonesia", "satusehat kemenkes radiologi"]
-date: "2026-02-01"
-dateModified: "2026-11-28"
+date: "2026-09-19"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"

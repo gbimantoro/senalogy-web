@@ -5,8 +5,8 @@ cluster_number: 14
 article_number: 135
 focus_keyword: "retrofit cr ke dr pacs hemat biaya"
 secondary_keywords: ["retrofit cr ke dr pacs hemat biaya rumah sakit", "panduan retrofit cr ke dr pacs hemat biaya", "implementasi retrofit cr ke dr pacs hemat biaya", "smart hospital indonesia pacs", "satusehat radiologi kemenkes"]
-date: "2026-11-05"
-dateModified: "2026-11-28"
+date: "2026-07-30"
+dateModified: "2026-11-30"
 author: "Tim Kontributor Artikel"
 reviewer: "dr. G. Bimantoro & Tim Medis Senalogy"
 reading_time: "7 Menit"
