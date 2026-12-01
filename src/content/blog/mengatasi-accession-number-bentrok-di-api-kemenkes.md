@@ -82,7 +82,7 @@ Perlu bantuan dalam merancang atau mengimplementasikan sistem radiologi digital 
 - [Solusi Error Code 400 Bad Request di Modul SATUSEHAT](/blog/solusi-error-code-400-bad-request-di-modul-satusehat/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Standar Format Tanggal ISO 8601 untuk Bridging FHIR](/blog/standar-format-tanggal-iso-8601-untuk-bridging-fhir/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Panduan Lengkap Integrasi Radiologi ke SATUSEHAT Kemenkes](/blog/panduan-lengkap-integrasi-radiologi-ke-satusehat-kemenkes/): Membahas topik terkait dalam ekosistem radiologi digital.
-- [Kembali ke Indeks 100 Artikel Blog Senalogy](./README.md): Direktori lengkap 100 panduan edukasi radiologi digital.
+- [Kembali ke Indeks 100 Artikel Blog Senalogy](/blog/): Direktori lengkap 100 panduan edukasi radiologi digital.
 
 ---
 *Penulis: Tim Kontributor Artikel | Reviewer: Tim Medis & Teknis Senalogy*

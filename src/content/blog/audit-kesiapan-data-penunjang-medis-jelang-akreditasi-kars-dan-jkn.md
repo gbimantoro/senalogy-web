@@ -78,7 +78,7 @@ Perlu bantuan dalam merancang atau mengimplementasikan sistem radiologi digital 
 - [Cara Mencegah Dispute Klaim BPJS Kesehatan pada Tindakan Radiologi Cito](/blog/cara-mencegah-dispute-klaim-bpjs-kesehatan-pada-tindakan-radiologi-cito/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Menghitung ROI (Return of Investment) dari Implementasi PACS](/blog/menghitung-roi-return-of-investment-dari-implementasi-pacs/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Strategi Efisiensi Anggaran Radiologi Tanpa Menurunkan Mutu Diagnostik](/blog/strategi-efisiensi-anggaran-radiologi-tanpa-menurunkan-mutu-diagnostik/): Membahas topik terkait dalam ekosistem radiologi digital.
-- [Kembali ke Indeks 135 Artikel Blog Senalogy](./README.md): Direktori lengkap 135 panduan edukasi radiologi digital.
+- [Kembali ke Indeks 135 Artikel Blog Senalogy](/blog/): Direktori lengkap 135 panduan edukasi radiologi digital.
 
 ---
 *Penulis: Tim Kontributor Artikel | Reviewer: Tim Medis & Teknis Senalogy*

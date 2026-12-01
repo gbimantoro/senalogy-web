@@ -98,4 +98,28 @@ for (const m of jsonLdMatches) {
   JSON.parse(m[1]);
 }
 
-console.log(`PASS: All SEO, GEO, AIO, WhatsApp pricing, Google Calendar, VISTA Mobile, relative-link, and ${blogDirs.length} blog build checks succeeded.`);
+// 9. Verify zero broken internal links across all built HTML files
+const brokenLinks = [];
+function walkHtml(dir) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) walkHtml(full);
+    else if (entry.name.endsWith('.html')) {
+      const html = fs.readFileSync(full, 'utf8');
+      for (const m of html.matchAll(/(?:href|src)=["']([^"'#?]+)["']/g)) {
+        const u = m[1];
+        if (/^(?:https?:|mailto:|tel:|data:|javascript:)/i.test(u)) continue;
+        const target = u.startsWith('/')
+          ? path.join(DIST, u.slice(1))
+          : path.resolve(path.dirname(full), u);
+        if (!fs.existsSync(target) && !fs.existsSync(path.join(target, 'index.html'))) {
+          brokenLinks.push(`${path.relative(DIST, full)} -> ${u}`);
+        }
+      }
+    }
+  }
+}
+walkHtml(DIST);
+assert.strictEqual(brokenLinks.length, 0, `Broken internal links found:\n${brokenLinks.slice(0, 10).join('\n')}`);
+
+console.log(`PASS: All SEO, GEO, AIO, WhatsApp pricing, Google Calendar, VISTA Mobile, relative-link, zero-broken-links, and ${blogDirs.length} blog build checks succeeded.`);

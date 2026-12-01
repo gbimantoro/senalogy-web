@@ -78,7 +78,7 @@ Perlu bantuan dalam merancang atau mengimplementasikan sistem radiologi digital 
 - [Penerapan Local Caching Node untuk Mengatasi Putusnya Jaringan SATUSEHAT Daerah](/blog/penerapan-local-caching-node-untuk-mengatasi-putusnya-jaringan-satusehat-daerah/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Solusi Hybrid PACS: Kombinasi Keamanan Lokal & Skalabilitas Cloud](/blog/solusi-hybrid-pacs-kombinasi-keamanan-lokal-skalabilitas-cloud/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Kebutuhan Infrastruktur Dasar Teleradiologi di RS Daerah](/blog/kebutuhan-infrastruktur-dasar-teleradiologi-di-rs-daerah/): Membahas topik terkait dalam ekosistem radiologi digital.
-- [Kembali ke Indeks 135 Artikel Blog Senalogy](./README.md): Direktori lengkap 135 panduan edukasi radiologi digital.
+- [Kembali ke Indeks 135 Artikel Blog Senalogy](/blog/): Direktori lengkap 135 panduan edukasi radiologi digital.
 
 ---
 *Penulis: Tim Kontributor Artikel | Reviewer: Tim Medis & Teknis Senalogy*

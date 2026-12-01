@@ -82,7 +82,7 @@ Perlu bantuan dalam merancang atau mengimplementasikan sistem radiologi digital 
 - [Keuntungan Finansial Model Langganan (SaaS) Cloud PACS](/blog/keuntungan-finansial-model-langganan-saas-cloud-pacs/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Mitos dan Fakta Tentang Kecepatan Render Cloud PACS](/blog/mitos-dan-fakta-tentang-kecepatan-render-cloud-pacs/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Apa Itu PACS Radiologi dan Fungsinya di Rumah Sakit?](/blog/apa-itu-pacs-radiologi-dan-fungsinya-di-rumah-sakit/): Membahas topik terkait dalam ekosistem radiologi digital.
-- [Kembali ke Indeks 100 Artikel Blog Senalogy](./README.md): Direktori lengkap 100 panduan edukasi radiologi digital.
+- [Kembali ke Indeks 100 Artikel Blog Senalogy](/blog/): Direktori lengkap 100 panduan edukasi radiologi digital.
 
 ---
 *Penulis: Tim Kontributor Artikel | Reviewer: Tim Medis & Teknis Senalogy*

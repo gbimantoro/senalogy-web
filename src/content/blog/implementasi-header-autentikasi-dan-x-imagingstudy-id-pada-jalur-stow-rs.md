@@ -78,7 +78,7 @@ Perlu bantuan dalam merancang atau mengimplementasikan sistem radiologi digital 
 - [Konfigurasi DICOM Router Edge untuk Menghubungkan Modalitas Lawas ke Kemenkes](/blog/konfigurasi-dicom-router-edge-untuk-menghubungkan-modalitas-lawas-ke-kemenkes/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Panduan Lengkap Integrasi Radiologi ke SATUSEHAT Kemenkes](/blog/panduan-lengkap-integrasi-radiologi-ke-satusehat-kemenkes/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [7 Penyebab Utama Data Radiologi Gagal Terkirim ke SATUSEHAT](/blog/7-penyebab-utama-data-radiologi-gagal-terkirim-ke-satusehat/): Membahas topik terkait dalam ekosistem radiologi digital.
-- [Kembali ke Indeks 135 Artikel Blog Senalogy](./README.md): Direktori lengkap 135 panduan edukasi radiologi digital.
+- [Kembali ke Indeks 135 Artikel Blog Senalogy](/blog/): Direktori lengkap 135 panduan edukasi radiologi digital.
 
 ---
 *Penulis: Tim Kontributor Artikel | Reviewer: Tim Medis & Teknis Senalogy*

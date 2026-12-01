@@ -142,6 +142,7 @@ for (const f of files) {
     const targetSlug = fileToSlug.get(targetFile);
     return targetSlug ? `](/blog/${targetSlug}/)` : `](/blog/)`;
   });
+  body = body.replace(/\]\((?:\.\/)?README\.md\)/gi, '](/blog/)');
   // Fix any old WhatsApp number typo (628788871011 -> 6287888871011)
   body = body.replace(/628788871011/g, '6287888871011');
   // Strip any "Kluster N:" or "Kluster N" references

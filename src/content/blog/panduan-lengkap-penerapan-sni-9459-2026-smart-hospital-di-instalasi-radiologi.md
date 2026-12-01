@@ -78,7 +78,7 @@ Perlu bantuan dalam merancang atau mengimplementasikan sistem radiologi digital 
 - [Standar Penilaian Ambang Batas Sistem Fisik Maya (SFM) untuk SIMRS dan PACS](/blog/standar-penilaian-ambang-batas-sistem-fisik-maya-sfm-untuk-simrs-dan-pacs/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Apa Itu PACS Radiologi dan Fungsinya di Rumah Sakit?](/blog/apa-itu-pacs-radiologi-dan-fungsinya-di-rumah-sakit/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Cloud PACS vs On-Premise: Mana yang Tepat untuk RS Anda?](/blog/cloud-pacs-vs-on-premise-mana-yang-tepat-untuk-rs-anda/): Membahas topik terkait dalam ekosistem radiologi digital.
-- [Kembali ke Indeks 135 Artikel Blog Senalogy](./README.md): Direktori lengkap 135 panduan edukasi radiologi digital.
+- [Kembali ke Indeks 135 Artikel Blog Senalogy](/blog/): Direktori lengkap 135 panduan edukasi radiologi digital.
 
 ---
 *Penulis: Tim Kontributor Artikel | Reviewer: Tim Medis & Teknis Senalogy*

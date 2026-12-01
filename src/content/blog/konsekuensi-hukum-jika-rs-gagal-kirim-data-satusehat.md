@@ -82,7 +82,7 @@ Perlu bantuan dalam merancang atau mengimplementasikan sistem radiologi digital 
 - [Syarat Wajib Fasyankes untuk Bridging SATUSEHAT Radiologi](/blog/syarat-wajib-fasyankes-untuk-bridging-satusehat-radiologi/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Memahami Resource ImagingStudy pada API FHIR SATUSEHAT](/blog/memahami-resource-imagingstudy-pada-api-fhir-satusehat/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [7 Penyebab Utama Data Radiologi Gagal Terkirim ke SATUSEHAT](/blog/7-penyebab-utama-data-radiologi-gagal-terkirim-ke-satusehat/): Membahas topik terkait dalam ekosistem radiologi digital.
-- [Kembali ke Indeks 100 Artikel Blog Senalogy](./README.md): Direktori lengkap 100 panduan edukasi radiologi digital.
+- [Kembali ke Indeks 100 Artikel Blog Senalogy](/blog/): Direktori lengkap 100 panduan edukasi radiologi digital.
 
 ---
 *Penulis: Tim Kontributor Artikel | Reviewer: Tim Medis & Teknis Senalogy*

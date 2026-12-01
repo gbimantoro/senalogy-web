@@ -82,7 +82,7 @@ Perlu bantuan dalam merancang atau mengimplementasikan sistem radiologi digital 
 - [Kebutuhan Infrastruktur Dasar Teleradiologi di RS Daerah](/blog/kebutuhan-infrastruktur-dasar-teleradiologi-di-rs-daerah/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Teleradiologi untuk Menutupi Kekurangan Dokter Spesialis Radiologi](/blog/teleradiologi-untuk-menutupi-kekurangan-dokter-spesialis-radiologi/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Apa Itu PACS Radiologi dan Fungsinya di Rumah Sakit?](/blog/apa-itu-pacs-radiologi-dan-fungsinya-di-rumah-sakit/): Membahas topik terkait dalam ekosistem radiologi digital.
-- [Kembali ke Indeks 100 Artikel Blog Senalogy](./README.md): Direktori lengkap 100 panduan edukasi radiologi digital.
+- [Kembali ke Indeks 100 Artikel Blog Senalogy](/blog/): Direktori lengkap 100 panduan edukasi radiologi digital.
 
 ---
 *Penulis: Tim Kontributor Artikel | Reviewer: Tim Medis & Teknis Senalogy*

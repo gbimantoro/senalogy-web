@@ -27,3 +27,10 @@
 # /id/ alias -> root Indonesian canonical
 /id / 301
 /id/ / 301
+
+# Legacy SPA section routes -> dedicated pages
+/ecosystem /solusi/ 301
+/ecosystem/ /solusi/ 301
+/ai-clinical /solusi/ai-clinical/ 301
+/ai-clinical/ /solusi/ai-clinical/ 301
+

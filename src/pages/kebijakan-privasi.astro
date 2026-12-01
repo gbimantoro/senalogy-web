@@ -1,6 +1,166 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { SITE } from '@/data/site';
+
+const sections = [
+  {
+    id: 1,
+    title: 'PENDAHULUAN',
+    paragraphs: [
+      `${SITE.legalName} ("Senalogy", "kami", atau "milik kami") berkomitmen untuk melindungi informasi pribadi Anda dan hak privasi Anda sesuai Undang-Undang No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP). Kebijakan Privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan, mengungkapkan, dan menjaga informasi Anda saat Anda mengunjungi situs web kami atau menggunakan layanan kami, termasuk VISTA PACS, APEX RIS, AXON, dan SENAVISION AI.`,
+      'Harap baca kebijakan ini dengan saksama. Jika Anda tidak menyetujui ketentuannya, mohon segera hentikan penggunaan Situs dan layanan kami.',
+    ],
+  },
+  {
+    id: 2,
+    title: 'INFORMASI YANG KAMI KUMPULKAN',
+    paragraphs: ['Kami dapat mengumpulkan kategori informasi berikut:'],
+    bullets: [
+      'Informasi Identitas Pribadi: nama, alamat email, nomor telepon, jabatan, dan nama organisasi/fasilitas kesehatan.',
+      'Kredensial Akun: nama pengguna, kata sandi terenkripsi, dan token autentikasi.',
+      'Data Kesehatan & Klinis: rekam medis pasien, data pencitraan DICOM, laporan diagnostik, dan informasi klinis terkait yang diproses atas nama institusi layanan kesehatan yang menggunakan platform kami.',
+      'Data Teknis: alamat IP, jenis dan versi browser, pengenal perangkat, sistem operasi, dan URL perujuk.',
+      'Data Penggunaan: halaman yang dikunjungi, fitur yang digunakan, durasi sesi, klik, dan log interaksi.',
+      'Data Komunikasi: pesan, permintaan demo/dukungan, dan masukan yang Anda kirimkan kepada kami.',
+    ],
+    afterBullets: 'Kami mengumpulkan informasi ini hanya sebatas yang diperlukan untuk menyediakan dan meningkatkan layanan kami.',
+  },
+  {
+    id: 3,
+    title: 'CARA KAMI MENGUMPULKAN INFORMASI ANDA',
+    paragraphs: ['Kami mengumpulkan informasi melalui cara-cara berikut:'],
+    bullets: [
+      'Langsung dari Anda: saat Anda mendaftarkan akun, mengisi formulir, menghubungi tim dukungan kami via WhatsApp/email, atau menjadwalkan demo.',
+      'Secara otomatis: melalui cookie, file log, dan teknologi serupa saat Anda berinteraksi dengan Situs atau layanan kami.',
+      'Dari pihak ketiga: seperti layanan verifikasi identitas atau mitra integrasi yang sah sesuai izin hukum yang berlaku.',
+      'Dari institusi Anda: saat rumah sakit, klinik, atau organisasi layanan kesehatan Anda menggunakan platform kami dan memproses data atas nama Anda.',
+    ],
+  },
+  {
+    id: 4,
+    title: 'CARA KAMI MENGGUNAKAN INFORMASI ANDA',
+    paragraphs: ['Kami menggunakan informasi yang kami kumpulkan untuk tujuan-tujuan berikut:'],
+    bullets: [
+      'Membuat dan mengelola akun Anda serta memberikan akses ke layanan kami.',
+      'Memproses transaksi dan mengirimkan pemberitahuan terkait (faktur, kuitansi, pembaruan layanan).',
+      'Mempersonalisasi pengalaman Anda dan menyajikan konten yang relevan dengan peran dan institusi Anda.',
+      'Memberikan dukungan teknis dan merespons pertanyaan Anda.',
+      'Memantau dan menganalisis pola penggunaan untuk meningkatkan performa, keamanan, dan fungsionalitas platform kami.',
+      'Mengirimkan komunikasi administratif, seperti pembaruan kebijakan atau peringatan keamanan.',
+      'Memenuhi kewajiban hukum dan regulasi berdasarkan hukum Indonesia dan peraturan data kesehatan (termasuk PMK 24/2022 & UU PDP).',
+      'Mendeteksi, mencegah, dan menangani penipuan, insiden keamanan, atau aktivitas yang berpotensi melanggar hukum.',
+    ],
+  },
+  {
+    id: 5,
+    title: 'COOKIE DAN TEKNOLOGI PELACAKAN',
+    paragraphs: [
+      'Kami menggunakan cookie dan teknologi pelacakan serupa untuk meningkatkan pengalaman Anda di Situs kami. Cookie adalah file data kecil yang disimpan di browser atau perangkat Anda.',
+    ],
+    bullets: [
+      'Cookie Esensial: diperlukan agar Situs dapat berfungsi dengan baik (misalnya, manajemen sesi, autentikasi).',
+      'Cookie Performa: mengumpulkan data anonim tentang cara pengunjung menggunakan Situs untuk membantu kami meningkatkannya.',
+      'Cookie Fungsional: menyimpan preferensi dan pengaturan Anda untuk mempersonalisasi pengalaman Anda.',
+      'Cookie Analitik: digunakan untuk memahami perilaku pengguna dan mengukur efektivitas layanan kami.',
+    ],
+    afterBullets:
+      'Anda dapat mengatur browser untuk menolak semua cookie atau memberi tahu Anda saat cookie dikirimkan. Namun, beberapa bagian layanan kami mungkin tidak dapat berfungsi dengan baik tanpa cookie.',
+  },
+  {
+    id: 6,
+    title: 'BERBAGI DAN PENGUNGKAPAN INFORMASI ANDA',
+    paragraphs: [
+      'Kami tidak menjual, memperdagangkan, atau menyewakan informasi pribadi Anda kepada pihak ketiga. Kami hanya dapat berbagi informasi Anda dalam keadaan terbatas berikut:',
+    ],
+    bullets: [
+      'Penyedia Layanan: vendor pihak ketiga tepercaya yang membantu pengoperasian platform kami (misalnya hosting cloud, pengiriman email), yang terikat oleh kewajiban kerahasiaan.',
+      'Kepatuhan Hukum: bila diwajibkan oleh hukum, regulasi, atau proses hukum yang sah.',
+      'Perlindungan Hak: untuk melindungi hak, properti, atau keselamatan Senalogy, pengguna kami, atau masyarakat umum.',
+      'Pengalihan Bisnis: dalam rangka merger, akuisisi, atau penjualan aset, di mana entitas penerima akan tunduk pada Kebijakan Privasi ini.',
+      'Dengan Persetujuan Anda: untuk tujuan lain apa pun dengan persetujuan eksplisit Anda sebelumnya.',
+    ],
+    afterBullets:
+      'Institusi layanan kesehatan yang menggunakan platform kami tetap menjadi pengendali data untuk rekam medis pasien, dan Senalogy bertindak sebagai pemroses data berdasarkan perjanjian yang berlaku. Mohon tidak mengirimkan data pasien (nama pasien, nomor RM, atau file DICOM berisi identitas) melalui kanal publik seperti WhatsApp atau email umum.',
+  },
+  {
+    id: 7,
+    title: 'RETENSI DATA',
+    paragraphs: [
+      'Kami menyimpan informasi pribadi Anda selama akun Anda aktif, selama diperlukan untuk menyediakan layanan kami, atau sebagaimana diwajibkan oleh hukum yang berlaku:',
+    ],
+    bullets: [
+      'Data akun disimpan selama masa langganan aktif Anda ditambah periode yang wajar setelahnya untuk keperluan hukum dan audit.',
+      'Data klinis dan pasien yang diproses melalui platform kami disimpan sesuai ketentuan retensi data yang telah disepakati dengan institusi Anda.',
+      'Catatan komunikasi dan tiket dukungan disimpan hingga 3 tahun.',
+      'Analitik penggunaan yang dianonimkan dan diagregasi dapat disimpan tanpa batas waktu untuk tujuan peningkatan produk.',
+    ],
+    afterBullets: 'Saat data tidak lagi diperlukan, kami menghapus atau menganonimkan data tersebut secara aman sesuai praktik terbaik industri.',
+  },
+  {
+    id: 8,
+    title: 'KEAMANAN DATA',
+    paragraphs: [
+      'Kami menerapkan langkah-langkah teknis dan organisasional sesuai standar industri untuk melindungi informasi pribadi Anda dari akses, pengubahan, pengungkapan, atau perusakan yang tidak sah:',
+    ],
+    bullets: [
+      'Enkripsi end-to-end untuk data dalam transit (TLS/HTTPS) dan data saat disimpan (AES-256).',
+      'Kontrol akses berbasis peran (RBAC) untuk membatasi akses ke data pribadi berdasarkan kebutuhan.',
+      'Audit keamanan berkala, penilaian kerentanan, dan uji penetrasi.',
+      'Autentikasi multi-faktor (MFA) untuk akses sistem.',
+      'Pusat data aman dengan kontrol akses fisik (serta opsi On-Premise di jaringan internal RS).',
+    ],
+  },
+  {
+    id: 9,
+    title: 'HAK DAN PILIHAN ANDA (UU PDP)',
+    paragraphs: ['Sesuai hukum yang berlaku dan UU PDP No. 27 Tahun 2022, Anda memiliki hak-hak berikut terkait informasi pribadi Anda:'],
+    bullets: [
+      'Hak Akses: meminta salinan data pribadi yang kami miliki tentang Anda.',
+      'Hak Rektifikasi: meminta koreksi atas data yang tidak akurat atau tidak lengkap.',
+      'Hak Penghapusan: meminta penghapusan data pribadi Anda, dengan tunduk pada kewajiban retensi hukum kami.',
+      'Hak Pembatasan Pemrosesan: meminta kami membatasi cara kami memproses data Anda dalam situasi tertentu.',
+      'Hak Portabilitas Data: menerima data Anda dalam format terstruktur dan dapat dibaca mesin.',
+      'Hak untuk Keberatan & Menarik Persetujuan kapan saja tanpa memengaruhi keabsahan pemrosesan sebelumnya.',
+    ],
+    afterBullets: `Untuk menggunakan hak-hak tersebut, silakan hubungi kami di ${SITE.email}.`,
+  },
+  {
+    id: 10,
+    title: 'PRIVASI ANAK-ANAK',
+    paragraphs: [
+      `Layanan kami tidak ditujukan bagi individu di bawah usia 18 tahun. Kami tidak secara sengaja mengumpulkan informasi pribadi dari anak di bawah umur. Jika Anda meyakini bahwa kami mungkin memiliki informasi dari atau tentang anak di bawah umur, segera hubungi kami di ${SITE.email}.`,
+    ],
+  },
+  {
+    id: 11,
+    title: 'TAUTAN DAN LAYANAN PIHAK KETIGA',
+    paragraphs: [
+      'Situs dan layanan kami mungkin memuat tautan ke situs web, integrasi, atau layanan pihak ketiga yang tidak dioperasikan oleh kami. Kebijakan Privasi ini tidak berlaku untuk layanan pihak ketiga tersebut, dan kami menyarankan Anda untuk membaca kebijakan privasi setiap situs atau layanan yang Anda kunjungi.',
+    ],
+  },
+  {
+    id: 12,
+    title: 'TRANSFER DATA INTERNASIONAL',
+    paragraphs: [
+      'Senalogy Indonesia berdomisili di Indonesia dan terutama memproses data di dalam Indonesia. Bila diwajibkan oleh hukum, kami memastikan pengamanan yang tepat telah diterapkan (seperti perjanjian pemrosesan data) sebelum memproses atau mentransfer data.',
+    ],
+  },
+  {
+    id: 13,
+    title: 'PERUBAHAN PADA KEBIJAKAN PRIVASI INI',
+    paragraphs: [
+      'Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu untuk mencerminkan perubahan dalam praktik, teknologi, persyaratan hukum, atau faktor lainnya. Perubahan material akan diumumkan melalui pembaruan halaman ini atau pemberitahuan email akun Anda.',
+    ],
+  },
+  {
+    id: 14,
+    title: 'HUBUNGI KAMI',
+    paragraphs: [
+      `Jika Anda memiliki pertanyaan, kekhawatiran, atau permintaan terkait Kebijakan Privasi ini atau praktik data kami, silakan hubungi tim Perlindungan Data kami melalui email ${SITE.email} atau alamat kantor kami di ${SITE.address.full}.`,
+      'Kami akan merespons semua permintaan yang sah dalam 5–10 hari kerja. Untuk kekhawatiran keamanan data yang mendesak, harap tandai baris subjek email Anda dengan "MENDESAK – Privasi Data".',
+    ],
+  },
+];
 ---
 
 <BaseLayout
@@ -8,22 +168,59 @@ import { SITE } from '@/data/site';
   description="Kebijakan privasi dan pelindungan data pribadi PT Senalogy Mitra Gemilang sesuai UU PDP No. 27 Tahun 2022."
   canonicalPath="/kebijakan-privasi/"
 >
-  <article class="prose prose-slate mx-auto max-w-4xl px-4 py-14 sm:px-6 lg:px-8">
-    <h1>Kebijakan Privasi</h1>
-    <p>
-      {SITE.legalName} (&ldquo;Senalogy&rdquo;) berkomitmen melindungi privasi pengunjung situs web dan mitra fasilitas kesehatan sesuai Undang-Undang No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP).
-    </p>
-    <h2>Data yang Dikumpulkan</h2>
-    <p>
-      Kami hanya mengumpulkan informasi bisnis yang Anda kirimkan secara sukarela saat menghubungi kami via WhatsApp, email ({SITE.email}), atau penjadwalan demo Google Calendar (seperti nama, nama fasilitas kesehatan, jabatan, dan kebutuhan teknis).
-    </p>
-    <h2>Larangan Pengiriman Data Pasien via Kanal Publik</h2>
-    <p>
-      Mohon tidak mengirimkan data medis, nama pasien, nomor rekam medis, atau file DICOM berisi identitas pasien melalui WhatsApp, email umum, maupun formulir situs web. Pertukaran data klinis hanya dilakukan melalui saluran aman setelah perjanjian kerja sama aktif.
-    </p>
-    <h2>Kontak Pelindungan Data</h2>
-    <p>
-      Pertanyaan terkait privasi dapat dikirimkan ke {SITE.email} atau ke kantor kami di {SITE.address.full}.
-    </p>
-  </article>
+  <header class="border-b border-slate-800 bg-gradient-to-br from-slate-950 via-slate-900 to-cyan-950 py-14 text-white sm:py-16">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <p class="font-mono text-xs font-semibold uppercase tracking-wider text-cyan-400">
+        Pelindungan Data &amp; UU PDP
+      </p>
+      <h1 class="mt-2 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl">
+        Kebijakan Privasi
+      </h1>
+      <p class="mt-4 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+        Privasi Anda penting bagi kami. Kebijakan ini menjelaskan bagaimana {SITE.legalName} mengumpulkan, menggunakan, mengungkapkan, dan melindungi informasi pribadi serta data klinis pada platform Senalogy.
+      </p>
+      <div class="mt-6 flex flex-wrap gap-6 border-t border-white/10 pt-5 font-mono text-xs text-slate-400">
+        <span>Kepatuhan: UU PDP No. 27/2022</span>
+        <span>Enkripsi: TLS &amp; AES-256</span>
+        <span>Kontak DPO: {SITE.email}</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
+    <div class="space-y-6">
+      {sections.map((sec) => (
+        <section id={`bagian-${sec.id}`} class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div class="flex items-baseline gap-3">
+            <span class="rounded bg-cyan-50 px-2 py-0.5 font-mono text-xs font-bold text-cyan-700">
+              {String(sec.id).padStart(2, '0')}
+            </span>
+            <h2 class="font-display text-lg font-bold text-slate-950">{sec.title}</h2>
+          </div>
+          <div class="mt-3 space-y-3 text-sm leading-relaxed text-slate-600">
+            {sec.paragraphs.map((p) => (
+              <p>{p}</p>
+            ))}
+            {sec.bullets && (
+              <ul class="list-disc space-y-1.5 pl-5 text-slate-600">
+                {sec.bullets.map((b) => (
+                  <li>{b}</li>
+                ))}
+              </ul>
+            )}
+            {sec.afterBullets && <p>{sec.afterBullets}</p>}
+          </div>
+        </section>
+      ))}
+    </div>
+
+    <div class="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-slate-200 pt-6 text-sm text-slate-500">
+      <a href="/syarat-ketentuan/" class="font-semibold text-clinical-teal hover:underline">
+        Baca Syarat &amp; Ketentuan &rarr;
+      </a>
+      <a href="/keamanan-data/" class="font-semibold text-slate-700 hover:text-clinical-teal">
+        Lihat Arsitektur Keamanan Data
+      </a>
+    </div>
+  </main>
 </BaseLayout>

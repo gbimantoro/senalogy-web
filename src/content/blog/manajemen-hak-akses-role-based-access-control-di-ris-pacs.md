@@ -82,7 +82,7 @@ Perlu bantuan dalam merancang atau mengimplementasikan sistem radiologi digital 
 - [Syarat Enkripsi Data Medis Menurut Regulasi Kemenkes RI](/blog/syarat-enkripsi-data-medis-menurut-regulasi-kemenkes-ri/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Cara Mencegah Kebocoran Rekam Medis Digital Pasien](/blog/cara-mencegah-kebocoran-rekam-medis-digital-pasien/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Panduan Lengkap Integrasi Radiologi ke SATUSEHAT Kemenkes](/blog/panduan-lengkap-integrasi-radiologi-ke-satusehat-kemenkes/): Membahas topik terkait dalam ekosistem radiologi digital.
-- [Kembali ke Indeks 100 Artikel Blog Senalogy](./README.md): Direktori lengkap 100 panduan edukasi radiologi digital.
+- [Kembali ke Indeks 100 Artikel Blog Senalogy](/blog/): Direktori lengkap 100 panduan edukasi radiologi digital.
 
 ---
 *Penulis: Tim Kontributor Artikel | Reviewer: Tim Medis & Teknis Senalogy*

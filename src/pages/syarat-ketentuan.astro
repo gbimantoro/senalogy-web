@@ -1,25 +1,210 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { SITE } from '@/data/site';
+
+const sections = [
+  {
+    id: 1,
+    title: 'KETENTUAN PENGGUNAAN',
+    paragraphs: [
+      'Senalogy disediakan kepada Anda sebagai pengguna dengan dasar Anda menerima syarat, ketentuan, dan pemberitahuan yang tercantum atau yang dimasukkan melalui referensi dalam dokumen ini, serta syarat, ketentuan, perjanjian, dan pemberitahuan tambahan yang mungkin berlaku untuk setiap halaman atau bagian dari Situs.',
+    ],
+  },
+  {
+    id: 2,
+    title: 'GAMBARAN UMUM',
+    paragraphs: [
+      'Dengan menggunakan Situs ini, Anda menyetujui Syarat dan Ketentuan ini, serta syarat, pedoman, atau aturan lain yang berlaku untuk bagian mana pun dari Situs ini tanpa batasan atau pengecualian. Jika Anda tidak menyetujui Syarat dan Ketentuan ini, Anda harus segera keluar dari Situs dan menghentikan penggunaan informasi maupun produk apa pun dari Situs ini.',
+    ],
+  },
+  {
+    id: 3,
+    title: 'PERUBAHAN PADA SITUS DAN SYARAT & KETENTUAN INI',
+    paragraphs: [
+      'Senalogy berhak mengubah, memodifikasi, menyesuaikan, memperbarui, atau menonaktifkan syarat, ketentuan, dan pemberitahuan yang mengatur penyediaan Situs ini, termasuk tautan, konten, informasi, harga, serta materi lain yang ditawarkan melalui Situs, kapan saja dan dari waktu ke waktu tanpa pemberitahuan lebih lanjut kepada Anda, kecuali sebagaimana diatur dalam ketentuan yang berlaku. Kami juga berhak menyesuaikan harga dari waktu ke waktu. Apabila terjadi kesalahan harga karena alasan tertentu, Senalogy PACS berhak menolak pesanan tersebut. Dengan tetap menggunakan Situs setelah adanya perubahan, penyesuaian, atau pembaruan tersebut, Anda dianggap menyetujui dan terikat oleh perubahan tersebut.',
+    ],
+  },
+  {
+    id: 4,
+    title: 'PEMBERIAN LISENSI',
+    paragraphs: [
+      'Senalogy memberikan kepada Anda hak untuk mengakses dan menggunakan Platform Perangkat Lunak Berlisensi semata-mata untuk keperluan bisnis internal Anda selama masa berlakunya Perjanjian ini. Hak tersebut bersifat non-eksklusif, tidak dapat dialihkan, dan dibatasi oleh ketentuan dalam Perjanjian ini. Anda dilarang untuk:',
+    ],
+    bullets: [
+      'a. Memodifikasi, mengadaptasi, membongkar (disassemble), atau merekayasa balik (reverse engineer) komponen apa pun dari Platform Perangkat Lunak Berlisensi;',
+      'b. Membuat karya turunan dari komponen apa pun dari Platform Perangkat Lunak Berlisensi;',
+      'c. Mengizinkan pihak ketiga menggunakan atau memiliki akses ke komponen apa pun dari Platform Perangkat Lunak Berlisensi maupun Dokumentasinya.',
+    ],
+  },
+  {
+    id: 5,
+    title: 'HAK KEPEMILIKAN',
+    paragraphs: ['Anda mengakui dan menyetujui bahwa:'],
+    bullets: [
+      'a. Platform Perangkat Lunak Berlisensi beserta Dokumentasinya merupakan milik Senalogy atau pemberi lisensinya, dan bukan milik Anda;',
+      'b. Anda hanya akan menggunakan Platform Perangkat Lunak Berlisensi dan Dokumentasinya sesuai dengan syarat dan ketentuan yang dijelaskan dalam dokumen ini.',
+    ],
+  },
+  {
+    id: 6,
+    title: 'BIAYA',
+    paragraphs: [
+      'Sebagai imbalan atas lisensi yang diberikan, Anda wajib membayar kepada Senalogy PACS biaya lisensi ("Biaya Lisensi") sebagaimana tercantum dalam jadwal biaya pada halaman Harga di Situs atau proposal komersial resmi. Biaya Lisensi tersebut belum termasuk PPN (VAT) dan akan ditagihkan saat adanya proses pembayaran oleh Penerima Lisensi. Seluruh tagihan akan dikirimkan ke alamat email Penerima Lisensi yang ditentukan sebagai bagian dari proses pendaftaran. Anda wajib membayar semua pajak penjualan, penggunaan serta penilaian lain dalam bentuk pajak apa pun yang ditetapkan pada Platform Perangkat Lunak Berlisensi atau lisensinya atau penggunaan yang timbul dari Perjanjian ini, kecuali Anda memberikan surat keterangan pembebasan pembayaran pajak tersebut kepada Senalogy dalam bentuk yang dapat diterima oleh Senalogy.',
+    ],
+  },
+  {
+    id: 7,
+    title: 'KELAYAKAN',
+    paragraphs: [
+      'Syarat dan Ketentuan ini mencakup penggunaan situs ini. Penggunaan Senalogy PACS, APEX RIS, AXON, dan SENAVISION tunduk pada perjanjian komersial terpisah dengan PT Senalogy Mitra Gemilang.',
+    ],
+  },
+  {
+    id: 8,
+    title: 'DUKUNGAN',
+    paragraphs: [
+      'Sebagai pemegang lisensi layanan, Anda akan menerima pemantauan (monitoring) selama 24 jam sehari, 7 hari seminggu (24×7) oleh tim teknis Senalogy. Anda juga dapat mengakses sumber daya dukungan Senalogy PACS pada tautan yang diberikan kepada Anda pada masa onboarding. Tingkat layanan dukungan yang lebih tinggi tunduk pada lisensi dan SLA terpisah dari Senalogy PACS.',
+    ],
+  },
+  {
+    id: 9,
+    title: 'PENGAKHIRAN PERJANJIAN',
+    paragraphs: [
+      'Senalogy, atas kebijakannya sendiri, dapat menangguhkan atau mengakhiri Perjanjian ini dengan segera apabila:',
+    ],
+    bullets: [
+      'Senalogy PACS menduga bahwa Anda membahayakan Platform Perangkat Lunak Berlisensi;',
+      'Anda melakukan pelanggaran yang bersifat material terhadap kewajiban Anda berdasarkan Perjanjian ini;',
+      'Anda menghentikan kegiatan usaha atau menjadi tidak mampu membayar kewajiban Anda; atau',
+      'Anda tidak lagi mampu melaksanakan kewajiban Anda berdasarkan Perjanjian ini.',
+    ],
+    afterBullets:
+      'Apabila Perjanjian ini diakhiri, Anda setuju untuk mengembalikan atau menyatakan telah memusnahkan seluruh salinan Platform Perangkat Lunak Berlisensi beserta Dokumentasi terkait, dan seluruh jumlah yang masih belum dibayarkan berdasarkan Perjanjian ini akan segera jatuh tempo dan wajib dibayarkan.',
+  },
+  {
+    id: 10,
+    title: 'KERAHASIAAN',
+    paragraphs: [
+      'Anda dapat mengungkapkan Informasi Rahasia kepada direktur, karyawan, anggota grup perusahaan Anda yang memerlukan akses terhadap informasi tersebut untuk kepentingan Perjanjian ini, dan/atau kepada penasihat profesional, dengan tetap mematuhi ketentuan kerahasiaan yang sesuai.',
+    ],
+  },
+  {
+    id: 11,
+    title: 'JAMINAN DAN TANGGUNG JAWAB',
+    paragraphs: ['Senalogy menjamin dan menyatakan kepada Anda bahwa:'],
+    bullets: [
+      'Senalogy akan melakukan upaya yang wajar untuk menyediakan Layanan serta menjalankannya dengan kehati-hatian dan keterampilan yang wajar sesuai dengan ketentuan dalam Perjanjian ini; dan',
+      'Senalogy PACS memiliki hak dan kewenangan penuh untuk menyediakan Layanan kepada Anda sesuai dengan ketentuan dalam Perjanjian ini.',
+    ],
+  },
+  {
+    id: 12,
+    title: 'KEWAJIBAN DAN JAMINAN ANDA',
+    paragraphs: [
+      'Anda menjamin dan menyatakan kepada Senalogy bahwa Anda memiliki hak yang sah atas Konten Penerima Lisensi (Licensee Content) dan sepenuhnya berhak menggunakannya untuk tujuan sebagaimana dimaksud dalam Perjanjian ini.',
+    ],
+    bullets: [
+      'Konten Penerima Lisensi tidak akan mengandung virus, worm, Trojan horse, atau kode berbahaya lainnya;',
+      'Konten Penerima Lisensi tidak akan melanggar pedoman apa pun yang berlaku pada perangkat dan infrastruktur terkait tempat layanan tersebut dijalankan;',
+      'Konten Penerima Lisensi tidak akan bersifat melanggar hukum, mengancam, kasar, berbahaya, bermaksud jahat, atau melanggar peraturan perundang-undangan yang berlaku di yurisdiksi mana pun tempat layanan tersebut diakses.',
+    ],
+  },
+  {
+    id: 13,
+    title: 'KEAMANAN',
+    paragraphs: [
+      'Senalogy akan mengambil semua langkah yang wajar untuk mencegah terjadinya pelanggaran keamanan pada interaksi servernya dengan Anda, serta mencegah pelanggaran keamanan dalam interaksi dengan sumber daya atau pengguna di luar firewall yang dibangun ke dalam server Senalogy PACS.',
+    ],
+  },
+  {
+    id: 14,
+    title: 'KEBIJAKAN PRIVASI',
+    paragraphs: [
+      'Informasi Anda aman bersama kami. Senalogy memahami bahwa masalah privasi merupakan hal yang sangat penting bagi para pelanggannya. Anda dapat yakin bahwa informasi apa pun yang Anda kirimkan kepada kami tidak akan disalahgunakan, digunakan secara tidak semestinya, atau dijual kepada pihak lain. Kami hanya menggunakan informasi pribadi Anda untuk kebutuhan layanan Anda sesuai Kebijakan Privasi kami.',
+    ],
+  },
+  {
+    id: 15,
+    title: 'HUKUM YANG BERLAKU',
+    paragraphs: [
+      'Syarat dan Ketentuan ini diatur dan ditafsirkan berdasarkan hukum yang berlaku di Negara Kesatuan Republik Indonesia.',
+    ],
+  },
+  {
+    id: 16,
+    title: 'PERTANYAAN DAN MASUKAN',
+    paragraphs: [
+      `Kami menyambut pertanyaan, komentar, dan masukan Anda mengenai Syarat dan Ketentuan maupun informasi apa pun yang kami kelola. Silakan kirimkan pertanyaan Anda melalui email ke ${SITE.email}.`,
+    ],
+  },
+];
 ---
 
 <BaseLayout
-  title="Syarat & Ketentuan — Senalogy"
-  description="Syarat dan ketentuan penggunaan situs web serta informasi layanan PT Senalogy Mitra Gemilang."
+  title="Syarat & Ketentuan — Senalogy (PT Senalogy Mitra Gemilang)"
+  description="Syarat dan ketentuan penggunaan situs web serta platform layanan Senalogy PACS, APEX RIS, AXON, dan SENAVISION AI oleh PT Senalogy Mitra Gemilang."
   canonicalPath="/syarat-ketentuan/"
 >
-  <article class="prose prose-slate mx-auto max-w-4xl px-4 py-14 sm:px-6 lg:px-8">
-    <h1>Syarat &amp; Ketentuan</h1>
-    <p>
-      Dengan mengakses situs web https://www.senalogy.com, Anda menyetujui syarat dan ketentuan penggunaan yang ditetapkan oleh {SITE.legalName}.
-    </p>
-    <h2>Informasi Edukasi &amp; Teknis</h2>
-    <p>
-      Seluruh artikel blog, glosarium, dan kalkulator estimasi di situs ini disediakan untuk tujuan informasi dan perencanaan awal bagi manajemen serta tim IT fasilitas kesehatan, bukan sebagai nasihat hukum atau diagnosis medis.
-    </p>
-    <h2>Penawaran &amp; Kerja Sama</h2>
-    <p>
-      Spesifikasi implementasi, SLA, dan penawaran harga resmi untuk setiap fasilitas kesehatan diatur secara terpisah dalam proposal dan perjanjian kerja sama tertulis.
-    </p>
-  </article>
+  <header class="border-b border-slate-800 bg-gradient-to-br from-slate-950 via-slate-900 to-cyan-950 py-14 text-white sm:py-16">
+    <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+      <p class="font-mono text-xs font-semibold uppercase tracking-wider text-cyan-400">
+        Legal &amp; Kepatuhan
+      </p>
+      <h1 class="mt-2 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl">
+        Syarat &amp; Ketentuan
+      </h1>
+      <p class="mt-4 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+        Harap baca Syarat dan Ketentuan ini dengan saksama sebelum menggunakan situs web dan layanan {SITE.legalName}. Penggunaan layanan kami menandakan bahwa Anda telah membaca, memahami, dan menyetujui ketentuan ini.
+      </p>
+      <div class="mt-6 flex flex-wrap gap-6 border-t border-white/10 pt-5 font-mono text-xs text-slate-400">
+        <span>Entitas: {SITE.legalName}</span>
+        <span>Yurisdiksi: Republik Indonesia</span>
+        <span>Kontak: {SITE.email}</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
+    <div class="mb-8 rounded-xl border border-amber-200 bg-amber-50 p-5">
+      <p class="font-display text-sm font-bold text-amber-900">Pemberitahuan Penting</p>
+      <p class="mt-1.5 text-sm leading-relaxed text-amber-800">
+        Syarat dan Ketentuan ini berlaku bagi seluruh pengguna layanan Senalogy Indonesia, termasuk VISTA PACS, APEX RIS, AXON Integration, GRANDE 3D, dan SENAVISION AI. Dengan mendaftar atau menggunakan layanan kami, Anda menyatakan berusia minimal 18 tahun atau memiliki kapasitas hukum yang sah untuk menyetujui ketentuan ini.
+      </p>
+    </div>
+
+    <div class="space-y-6">
+      {sections.map((sec) => (
+        <section id={`pasal-${sec.id}`} class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div class="flex items-baseline gap-3">
+            <span class="rounded bg-cyan-50 px-2 py-0.5 font-mono text-xs font-bold text-cyan-700">
+              {String(sec.id).padStart(2, '0')}
+            </span>
+            <h2 class="font-display text-lg font-bold text-slate-950">{sec.title}</h2>
+          </div>
+          <div class="mt-3 space-y-3 text-sm leading-relaxed text-slate-600">
+            {sec.paragraphs.map((p) => (
+              <p>{p}</p>
+            ))}
+            {sec.bullets && (
+              <ul class="list-disc space-y-1.5 pl-5 text-slate-600">
+                {sec.bullets.map((b) => (
+                  <li>{b}</li>
+                ))}
+              </ul>
+            )}
+            {sec.afterBullets && <p>{sec.afterBullets}</p>}
+          </div>
+        </section>
+      ))}
+    </div>
+
+    <div class="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-slate-200 pt-6 text-sm text-slate-500">
+      <a href="/kebijakan-privasi/" class="font-semibold text-clinical-teal hover:underline">
+        Baca Kebijakan Privasi &rarr;
+      </a>
+      <a href="/kontak/" class="font-semibold text-slate-700 hover:text-clinical-teal">
+        Hubungi Tim Senalogy
+      </a>
+    </div>
+  </main>
 </BaseLayout>

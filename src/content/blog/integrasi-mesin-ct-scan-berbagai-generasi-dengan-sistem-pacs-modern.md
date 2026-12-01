@@ -82,7 +82,7 @@ Perlu bantuan dalam merancang atau mengimplementasikan sistem radiologi digital 
 - [Modality Worklist (MWL): Mencegah Typo Input Data di Mesin Radiologi](/blog/modality-worklist-mwl-mencegah-typo-input-data-di-mesin-radiologi/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Menangani File DICOM Berukuran Super Besar dari Mesin MRI](/blog/menangani-file-dicom-berukuran-super-besar-dari-mesin-mri/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Apa Itu PACS Radiologi dan Fungsinya di Rumah Sakit?](/blog/apa-itu-pacs-radiologi-dan-fungsinya-di-rumah-sakit/): Membahas topik terkait dalam ekosistem radiologi digital.
-- [Kembali ke Indeks 100 Artikel Blog Senalogy](./README.md): Direktori lengkap 100 panduan edukasi radiologi digital.
+- [Kembali ke Indeks 100 Artikel Blog Senalogy](/blog/): Direktori lengkap 100 panduan edukasi radiologi digital.
 
 ---
 *Penulis: Tim Kontributor Artikel | Reviewer: Tim Medis & Teknis Senalogy*

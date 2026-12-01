@@ -3,40 +3,46 @@ import SolutionLayout from '@/layouts/SolutionLayout.astro';
 ---
 
 <SolutionLayout
-  title="AI Radiologi Klinis Terintegrasi PACS — SENAVISION | Senalogy"
-  description="SENAVISION menghadirkan dukungan triase dan analisis citra klinis terprogram yang terintegrasi langsung ke viewer PACS untuk membantu prioritas pembacaan radiologi."
+  title="SENAVISION AI Clinical Diagnostics & Triage Terintegrasi PACS | Senalogy"
+  description="SENAVISION AI Core menghadirkan skrining 15+ patologi, triase otomatis worklist, dan auto-draft laporan klinis langsung di dalam VISTA PACS & APEX RIS tanpa aplikasi terpisah."
   canonicalPath="/solusi/ai-clinical/"
   code="SENAVISION AI"
-  h1="AI Clinical Diagnostics & Triage Terintegrasi PACS (SENAVISION)"
-  shortAnswer="SENAVISION adalah modul dukungan keputusan klinis dan triase berbasis kecerdasan buatan yang terintegrasi ke alur kerja VISTA PACS untuk membantu dokter radiologi memprioritaskan studi berisiko tinggi secara terukur."
+  h1="SENAVISION AI Clinical Diagnostics & Triage Terintegrasi PACS"
+  shortAnswer="Tanpa aplikasi terpisah dan tanpa double login—SENAVISION berjalan native di dalam VISTA PACS & APEX RIS untuk menyaring setiap studi begitu tiba, memprioritaskan kasus kritis (15+ patologi dengan sensitivitas hingga 98,5%), dan menyiapkan draf temuan otomatis dengan validasi akhir oleh dokter spesialis radiologi."
   appCategory="HealthApplication"
   appSubCategory="Clinical AI Decision Support for Radiology"
   headerBgImage="/images/bg-chest-scan.webp"
   photoImage="/images/photo-indonesian-radiographer.webp"
-  photoAlt="Radiografer Indonesia mengoperasikan modalitas digital yang terhubung ke dukungan triase AI klinis"
+  photoAlt="Radiografer Indonesia mengoperasikan modalitas digital yang terhubung ke dukungan triase AI klinis SENAVISION"
   problemsSolved={[
-    'Antrean pembacaan rontgen dada dan studi skrining bervolume tinggi yang menumpuk.',
-    'Risiko keterlambatan penanganan kasus kritis di IGD saat beban kerja radiolog meningkat.',
-    'Kesulitan mengintegrasikan sistem AI pihak ketiga ke viewer PACS yang sudah berjalan.',
+    'Antrean pembacaan rontgen dada dan studi skrining bervolume tinggi yang menumpuk di IGD dan rawat jalan.',
+    'Risiko keterlambatan penanganan kasus kritis (Tuberculosis, Pneumothorax, Cardiomegaly, Efusi Pleura) saat beban kerja radiolog meningkat.',
+    'Aplikasi AI pihak ketiga yang terpisah alur kerja sehingga memaksa dokter berpindah software dan login ulang.',
   ]}
   features={[
-    'Triase prioritas studi yang terhubung langsung ke daftar kerja (worklist) radiolog.',
-    'Tampilan overlay pendukung langsung di dalam viewer web VISTA tanpa berpindah aplikasi.',
-    'Dirancang sebagai alat bantu dokter spesialis radiologi (human-in-the-loop), bukan pengganti keputusan klinis.',
+    'Triase otomatis instan yang menaikkan studi berisiko tinggi dan temuan kritis ke urutan teratas worklist radiolog.',
+    'Skrining hitungan milidetik untuk 15+ patologi toraks (termasuk Tuberculosis, Pneumothorax, Cardiomegaly, Infiltrat, dan Nodul) dengan sensitivitas hingga 98,5%.',
+    'Overlay bounding box, skor probabilitas terkalibrasi, dan auto-draft laporan yang langsung terpetakan ke template ekspertise VISTA & APEX RIS.',
+    'Berjalan native di dalam viewer web & worklist PACS tanpa aplikasi terpisah atau double login (human-in-the-loop clinician sign-off).',
   ]}
   integrations={[
-    'Terintegrasi native dengan VISTA PACS dan APEX RIS.',
-    'Mendukung standar DICOM untuk penerimaan studi dan penyimpanan hasil anotasi terstruktur.',
+    'Terintegrasi native dengan VISTA VNA/PACS Web Viewer dan APEX RIS Master Worklist.',
+    'Mendukung standar DICOM untuk penerimaan studi real-time dan penyimpanan anotasi terstruktur (DICOM SR / SC).',
+    'Hasil ekspertise yang telah diverifikasi radiolog otomatis tersinkronisasi ke SIMRS dan SATUSEHAT melalui AXON.',
   ]}
   securityNotes={[
-    'Tanggung jawab diagnosis akhir sepenuhnya tetap berada pada dokter spesialis radiologi.',
-    'Pemrosesan citra mengikuti kontrol privasi dan keamanan data medis fasilitas kesehatan.',
-    'Diskusikan ketersediaan modul dan skema uji coba melalui WhatsApp Senalogy.',
+    'Tanggung jawab diagnosis dan tanda tangan ekspertise akhir sepenuhnya tetap berada pada dokter spesialis radiologi.',
+    'Pemrosesan citra mengikuti kontrol privasi, enkripsi TLS/AES-256, dan kepatuhan UU PDP No. 27/2022.',
+    'Diskusikan ketersediaan modul SENAVISION dan skema uji coba klinis di fasilitas Anda melalui WhatsApp Senalogy.',
   ]}
   faqs={[
     {
-      q: 'Apakah AI radiologi menggantikan peran dokter spesialis radiologi?',
-      a: 'Tidak. SENAVISION berfungsi sebagai alat bantu triase dan dukungan keputusan klinis untuk membantu mempercepat identifikasi prioritas, sementara validasi dan tanda tangan ekspertise tetap dilakukan oleh dokter spesialis radiologi.',
+      q: 'Apakah AI radiologi SENAVISION menggantikan peran dokter spesialis radiologi?',
+      a: 'Tidak. SENAVISION berfungsi sebagai asisten klinis (human-in-the-loop) untuk triase prioritas, penandaan visual, dan draf awal laporan, sementara validasi klinis dan tanda tangan ekspertise tetap dilakukan oleh dokter spesialis radiologi.',
+    },
+    {
+      q: 'Apakah dokter perlu membuka aplikasi terpisah untuk melihat hasil SENAVISION?',
+      a: 'Tidak. SENAVISION terintegrasi langsung ke dalam antarmuka VISTA Web Viewer dan APEX RIS sehingga radiolog langsung melihat prioritas worklist dan overlay temuan tanpa login ulang.',
     },
   ]}
 />

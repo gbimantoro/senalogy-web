@@ -82,7 +82,7 @@ Perlu bantuan dalam merancang atau mengimplementasikan sistem radiologi digital 
 - [Strategi Efisiensi Anggaran Radiologi Tanpa Menurunkan Mutu Diagnostik](/blog/strategi-efisiensi-anggaran-radiologi-tanpa-menurunkan-mutu-diagnostik/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Mengurus Akreditasi KARS Paripurna dengan Dukungan RME Radiologi](/blog/mengurus-akreditasi-kars-paripurna-dengan-dukungan-rme-radiologi/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Apa Itu PACS Radiologi dan Fungsinya di Rumah Sakit?](/blog/apa-itu-pacs-radiologi-dan-fungsinya-di-rumah-sakit/): Membahas topik terkait dalam ekosistem radiologi digital.
-- [Kembali ke Indeks 100 Artikel Blog Senalogy](./README.md): Direktori lengkap 100 panduan edukasi radiologi digital.
+- [Kembali ke Indeks 100 Artikel Blog Senalogy](/blog/): Direktori lengkap 100 panduan edukasi radiologi digital.
 
 ---
 *Penulis: Tim Kontributor Artikel | Reviewer: Tim Medis & Teknis Senalogy*

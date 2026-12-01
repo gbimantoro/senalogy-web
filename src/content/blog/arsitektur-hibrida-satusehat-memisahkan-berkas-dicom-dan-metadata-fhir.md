@@ -78,7 +78,7 @@ Perlu bantuan dalam merancang atau mengimplementasikan sistem radiologi digital 
 - [Spesifikasi Server DICOM Router SATUSEHAT: RAM, SSD Caching, dan Bandwidth](/blog/spesifikasi-server-dicom-router-satusehat-ram-ssd-caching-dan-bandwidth/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Panduan Lengkap Integrasi Radiologi ke SATUSEHAT Kemenkes](/blog/panduan-lengkap-integrasi-radiologi-ke-satusehat-kemenkes/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [7 Penyebab Utama Data Radiologi Gagal Terkirim ke SATUSEHAT](/blog/7-penyebab-utama-data-radiologi-gagal-terkirim-ke-satusehat/): Membahas topik terkait dalam ekosistem radiologi digital.
-- [Kembali ke Indeks 135 Artikel Blog Senalogy](./README.md): Direktori lengkap 135 panduan edukasi radiologi digital.
+- [Kembali ke Indeks 135 Artikel Blog Senalogy](/blog/): Direktori lengkap 135 panduan edukasi radiologi digital.
 
 ---
 *Penulis: Tim Kontributor Artikel | Reviewer: Tim Medis & Teknis Senalogy*

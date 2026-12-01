@@ -82,7 +82,7 @@ Perlu bantuan dalam merancang atau mengimplementasikan sistem radiologi digital 
 - [Alur Kerja Radiologi Digital: Dari Pendaftaran hingga Diagnosa](/blog/alur-kerja-radiologi-digital-dari-pendaftaran-hingga-diagnosa/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Komponen Penting dalam Sistem Informasi Radiologi Modern](/blog/komponen-penting-dalam-sistem-informasi-radiologi-modern/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Panduan Lengkap Integrasi Radiologi ke SATUSEHAT Kemenkes](/blog/panduan-lengkap-integrasi-radiologi-ke-satusehat-kemenkes/): Membahas topik terkait dalam ekosistem radiologi digital.
-- [Kembali ke Indeks 100 Artikel Blog Senalogy](./README.md): Direktori lengkap 100 panduan edukasi radiologi digital.
+- [Kembali ke Indeks 100 Artikel Blog Senalogy](/blog/): Direktori lengkap 100 panduan edukasi radiologi digital.
 
 ---
 *Penulis: Tim Kontributor Artikel | Reviewer: Tim Medis & Teknis Senalogy*

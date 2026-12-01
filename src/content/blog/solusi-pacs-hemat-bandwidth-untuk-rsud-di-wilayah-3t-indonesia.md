@@ -78,7 +78,7 @@ Perlu bantuan dalam merancang atau mengimplementasikan sistem radiologi digital 
 - [Opsi Pembiayaan Modernisasi Radiologi: APBD, DAK Fisik, vs Model Pay-Per-Study](/blog/opsi-pembiayaan-modernisasi-radiologi-apbd-dak-fisik-vs-model-pay-per-study/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Solusi Hybrid PACS: Kombinasi Keamanan Lokal & Skalabilitas Cloud](/blog/solusi-hybrid-pacs-kombinasi-keamanan-lokal-skalabilitas-cloud/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Kebutuhan Infrastruktur Dasar Teleradiologi di RS Daerah](/blog/kebutuhan-infrastruktur-dasar-teleradiologi-di-rs-daerah/): Membahas topik terkait dalam ekosistem radiologi digital.
-- [Kembali ke Indeks 135 Artikel Blog Senalogy](./README.md): Direktori lengkap 135 panduan edukasi radiologi digital.
+- [Kembali ke Indeks 135 Artikel Blog Senalogy](/blog/): Direktori lengkap 135 panduan edukasi radiologi digital.
 
 ---
 *Penulis: Tim Kontributor Artikel | Reviewer: Tim Medis & Teknis Senalogy*

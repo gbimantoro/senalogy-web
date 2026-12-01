@@ -82,7 +82,7 @@ Perlu bantuan dalam merancang atau mengimplementasikan sistem radiologi digital 
 - [Manajemen Citra Echocardiography di Instalasi Kardiologi Menggunakan PACS](/blog/manajemen-citra-echocardiography-di-instalasi-kardiologi-menggunakan-pacs/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Smart Hanging Protocols: Efisiensi Susunan Layar untuk Dokter Radiolog](/blog/smart-hanging-protocols-efisiensi-susunan-layar-untuk-dokter-radiolog/): Membahas topik terkait dalam ekosistem radiologi digital.
 - [Apa Itu PACS Radiologi dan Fungsinya di Rumah Sakit?](/blog/apa-itu-pacs-radiologi-dan-fungsinya-di-rumah-sakit/): Membahas topik terkait dalam ekosistem radiologi digital.
-- [Kembali ke Indeks 100 Artikel Blog Senalogy](./README.md): Direktori lengkap 100 panduan edukasi radiologi digital.
+- [Kembali ke Indeks 100 Artikel Blog Senalogy](/blog/): Direktori lengkap 100 panduan edukasi radiologi digital.
 
 ---
 *Penulis: Tim Kontributor Artikel | Reviewer: Tim Medis & Teknis Senalogy*
