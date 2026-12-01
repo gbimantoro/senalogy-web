@@ -8,7 +8,6 @@ function htmlToMarkdown(html: string): string {
   const title = titleMatch ? titleMatch[1].replace(/\s+/g, ' ').trim() : 'Senalogy';
   const desc = descMatch ? descMatch[1].trim() : '';
 
-  // Prefer <main> or <article> content if present
   const mainMatch =
     html.match(/<main[^>]*>([\s\S]*?)<\/main>/i) ||
     html.match(/<article[^>]*>([\s\S]*?)<\/article>/i) ||
@@ -40,17 +39,30 @@ function htmlToMarkdown(html: string): string {
   return `${header}${body}\n`;
 }
 
-export const onRequest = async (context: { request: Request; next: () => Promise<Response> }) => {
+export const onRequest = async (context: {
+  request: Request;
+  env: Env;
+  next: () => Promise<Response>;
+}) => {
   const accept = context.request.headers.get('accept') || '';
-  const response = await context.next();
+  const isHead = context.request.method === 'HEAD';
 
-  if (!accept.includes('text/markdown')) {
-    return response;
+  let response: Response;
+  if (isHead) {
+    const getReq = new Request(context.request.url, {
+      method: 'GET',
+      headers: context.request.headers,
+    });
+    response = await context.env.ASSETS.fetch(getReq);
+  } else {
+    response = await context.next();
   }
 
   const ct = response.headers.get('content-type') || '';
-  if (!ct.includes('text/html') || response.status >= 400) {
-    return response;
+  if (!accept.includes('text/markdown') || !ct.includes('text/html') || response.status >= 400) {
+    return isHead
+      ? new Response(null, { status: response.status, headers: response.headers })
+      : response;
   }
 
   const html = await response.text();
@@ -63,7 +75,7 @@ export const onRequest = async (context: { request: Request; next: () => Promise
   headers.set('x-markdown-tokens', String(approxTokens));
   headers.delete('Content-Length');
 
-  return new Response(md, {
+  return new Response(isHead ? null : md, {
     status: 200,
     headers,
   });
