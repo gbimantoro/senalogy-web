@@ -213,5 +213,92 @@ const orgAndWebsiteSchema = {
         });
       })();
     </script>
+
+    <!-- WebMCP Tool Registration (browser AI agent interoperability) -->
+    <script is:inline>
+      (function () {
+        if (typeof document === 'undefined' || !document.modelContext || typeof document.modelContext.registerTool !== 'function') {
+          return;
+        }
+        var ac = new AbortController();
+        var signal = ac.signal;
+        window.addEventListener('pagehide', function () {
+          ac.abort();
+        }, { once: true });
+
+        var tools = [
+          {
+            name: 'calculate_pacs_roi',
+            description: 'Estimate monthly and annual radiology film/printing cost savings when migrating from physical film to Senalogy PACS & RIS.',
+            inputSchema: {
+              type: 'object',
+              properties: {
+                monthlyExams: { type: 'number', description: 'Number of radiology examinations per month', minimum: 1 },
+                filmCostPerExamIdr: { type: 'number', description: 'Average film + printing cost per exam in IDR (e.g. 45000)', minimum: 0 }
+              },
+              required: ['monthlyExams']
+            },
+            execute: async function (args) {
+              var exams = Number(args && args.monthlyExams ? args.monthlyExams : 500);
+              var filmCost = Number(args && args.filmCostPerExamIdr != null ? args.filmCostPerExamIdr : 45000);
+              var monthlyFilmSpend = exams * filmCost;
+              var estimatedSavingsMonthly = Math.round(monthlyFilmSpend * 0.85);
+              return {
+                monthlyExams: exams,
+                filmCostPerExamIdr: filmCost,
+                estimatedMonthlySavingsIdr: estimatedSavingsMonthly,
+                estimatedAnnualSavingsIdr: estimatedSavingsMonthly * 12,
+                calculatorUrl: '/tools/kalkulator-roi-pacs/'
+              };
+            }
+          },
+          {
+            name: 'get_senalogy_solutions',
+            description: 'Retrieve Senalogy PACS, RIS, VNA, SATUSEHAT (AXON), 3D Workstation (GRANDE), and Clinical AI (SENAVISION) solution pages.',
+            inputSchema: {
+              type: 'object',
+              properties: {
+                topic: { type: 'string', description: 'Optional filter keyword (vna, cloud, on-premise, hybrid, ris, satusehat, teleradiologi, ai)' }
+              }
+            },
+            execute: async function () {
+              return {
+                brand: 'Senalogy PACS dan RIS',
+                solutions: [
+                  { name: 'VNA & VISTA Cloud/Mobile PACS', url: '/solusi/cloud-pacs/' },
+                  { name: 'On-Premise, Hybrid PACS & 3D Workstation (GRANDE)', url: '/solusi/on-premise-pacs/' },
+                  { name: 'APEX RIS', url: '/solusi/ris/' },
+                  { name: 'AXON SATUSEHAT & SIMRS Integration', url: '/solusi/integrasi-satusehat-simrs/' },
+                  { name: 'Teleradiologi', url: '/solusi/teleradiologi/' },
+                  { name: 'SENAVISION Clinical AI', url: '/solusi/ai-clinical/' }
+                ]
+              };
+            }
+          },
+          {
+            name: 'request_senalogy_demo',
+            description: 'Get official links to schedule a 30-minute Senalogy PACS/RIS demo or contact the clinical & IT team via WhatsApp or email.',
+            inputSchema: {
+              type: 'object',
+              properties: {}
+            },
+            execute: async function () {
+              return {
+                calendarDemoUrl: 'https://calendar.app.google/w3rjV2FdykzCoTNb8',
+                whatsappUrl: 'https://wa.me/6287888871011',
+                email: 'pt@senalogy.com',
+                demoPageUrl: '/demo/'
+              };
+            }
+          }
+        ];
+
+        tools.forEach(function (tool) {
+          try {
+            Promise.resolve(document.modelContext.registerTool(tool, { signal: signal })).catch(function () {});
+          } catch (e) {}
+        });
+      })();
+    </script>
   </body>
 </html>

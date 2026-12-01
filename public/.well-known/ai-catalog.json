@@ -1,0 +1,46 @@
+{
+  "specVersion": "0.1.0",
+  "host": {
+    "name": "Senalogy (PT Senalogy Mitra Gemilang)",
+    "url": "https://www.senalogy.com",
+    "description": "Digital Radiology Ecosystem in Indonesia: Vendor Neutral Archive (VNA), VISTA Cloud & Mobile PACS, On-Premise & Hybrid PACS, GRANDE 3D Workstation, APEX RIS, AXON SATUSEHAT, and SENAVISION Clinical AI."
+  },
+  "entries": [
+    {
+      "id": "urn:air:www.senalogy.com:mcp:senalogy-pacs-ris",
+      "displayName": "Senalogy PACS & RIS Discovery Server",
+      "description": "MCP Server Card advertising Senalogy PACS/RIS ROI calculation, solution catalog lookup, and demo scheduling tools.",
+      "type": "application/json",
+      "url": "https://www.senalogy.com/.well-known/mcp/server-card.json",
+      "representativeQueries": [
+        "Senalogy PACS RIS hospital radiology platform Indonesia",
+        "Calculate PACS ROI and film elimination savings for Indonesian hospital",
+        "Schedule a 30-minute Senalogy PACS demo or contact clinical team"
+      ]
+    },
+    {
+      "id": "urn:air:www.senalogy.com:openapi:public-catalog",
+      "displayName": "Senalogy Public Discovery OpenAPI",
+      "description": "OpenAPI 3.1 specification for Senalogy public documentation, health check, and ROI calculator endpoints.",
+      "type": "application/openapi+json",
+      "url": "https://www.senalogy.com/openapi.json",
+      "representativeQueries": [
+        "Senalogy API documentation and public endpoints",
+        "Check Senalogy web service health status",
+        "Find Senalogy llms.txt and radiology solution pages"
+      ]
+    },
+    {
+      "id": "urn:air:www.senalogy.com:skills:senalogy-pacs-ris",
+      "displayName": "Senalogy PACS & RIS Agent Skill",
+      "description": "Markdown skill guide covering VNA, VISTA Cloud/Mobile PACS, On-Premise & Hybrid PACS, 3D Workstation, APEX RIS, AXON SATUSEHAT, and SENAVISION AI.",
+      "type": "text/markdown",
+      "url": "https://www.senalogy.com/.well-known/agent-skills/senalogy-pacs-ris/SKILL.md",
+      "representativeQueries": [
+        "How does Senalogy AXON integrate DICOM modalities with SATUSEHAT FHIR R4",
+        "Compare Senalogy Cloud PACS vs On-Premise and Hybrid PACS",
+        "Does Senalogy offer a 3D visualization workstation for cardiology and vascular CT"
+      ]
+    }
+  ]
+}

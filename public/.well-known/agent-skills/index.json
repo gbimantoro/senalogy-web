@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "senalogy-pacs-ris",
+      "type": "skill-md",
+      "description": "Discover Senalogy PACS, RIS, VNA, SATUSEHAT (AXON), 3D Visualization Workstation (GRANDE), and Clinical AI (SENAVISION) solutions for Indonesian hospitals and clinics.",
+      "url": "/.well-known/agent-skills/senalogy-pacs-ris/SKILL.md",
+      "digest": "sha256:e9733b11ecbcbe5a7196e24d635b0738dec19562aacb95da13bc9c636c7d0ca1"
+    }
+  ]
+}

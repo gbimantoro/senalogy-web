@@ -1,0 +1,36 @@
+{
+  "serverInfo": {
+    "name": "senalogy-pacs-ris",
+    "version": "1.0.0",
+    "title": "Senalogy PACS & RIS Discovery Server",
+    "description": "Public discovery card for Senalogy VNA, VISTA Cloud/Mobile PACS, On-Premise & Hybrid PACS, GRANDE 3D Workstation, APEX RIS, AXON SATUSEHAT, and SENAVISION AI."
+  },
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://www.senalogy.com/.well-known/mcp/server-card.json"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "calculate_pacs_roi",
+      "description": "Estimate monthly and annual radiology film/printing cost savings when migrating to Senalogy PACS & RIS."
+    },
+    {
+      "name": "get_senalogy_solutions",
+      "description": "Retrieve Senalogy PACS, RIS, VNA, SATUSEHAT (AXON), 3D Workstation (GRANDE), and Clinical AI (SENAVISION) solution URLs."
+    },
+    {
+      "name": "request_senalogy_demo",
+      "description": "Get official Google Calendar 30-minute demo booking and WhatsApp clinical team consultation links."
+    }
+  ],
+  "documentation": "https://www.senalogy.com/llms.txt"
+}

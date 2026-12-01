@@ -1,0 +1,61 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Senalogy PACS & RIS Public Discovery API",
+    "version": "1.0.0",
+    "description": "Public informational endpoints and agent discovery metadata for PT Senalogy Mitra Gemilang (VNA, VISTA PACS, APEX RIS, AXON SATUSEHAT, GRANDE 3D, SENAVISION AI).",
+    "contact": {
+      "name": "PT Senalogy Mitra Gemilang",
+      "email": "pt@senalogy.com",
+      "url": "https://www.senalogy.com/kontak/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://www.senalogy.com",
+      "description": "Production"
+    }
+  ],
+  "paths": {
+    "/llms.txt": {
+      "get": {
+        "summary": "Machine-readable LLM overview of Senalogy PACS & RIS",
+        "responses": {
+          "200": {
+            "description": "Plain-text product and integration summary"
+          }
+        }
+      }
+    },
+    "/.well-known/health.json": {
+      "get": {
+        "summary": "Service health check",
+        "responses": {
+          "200": {
+            "description": "JSON health status"
+          }
+        }
+      }
+    },
+    "/solusi/": {
+      "get": {
+        "summary": "Senalogy PACS RIS connected ecosystem overview",
+        "responses": {
+          "200": {
+            "description": "HTML overview page"
+          }
+        }
+      }
+    },
+    "/tools/kalkulator-roi-pacs/": {
+      "get": {
+        "summary": "Interactive PACS ROI & film elimination calculator",
+        "responses": {
+          "200": {
+            "description": "HTML calculator page"
+          }
+        }
+      }
+    }
+  }
+}

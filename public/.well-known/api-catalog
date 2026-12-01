@@ -1,0 +1,25 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://www.senalogy.com/",
+      "service-desc": [
+        {
+          "href": "https://www.senalogy.com/openapi.json",
+          "type": "application/openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://www.senalogy.com/llms.txt",
+          "type": "text/plain"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://www.senalogy.com/.well-known/health.json",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}
