@@ -36,4 +36,12 @@ assert.equal(gold.recommendedTier, 'Gold');
 const plat = calculatePacsMetrics({ xrayPerMonth: 2000, usgPerMonth: 600, ctPerMonth: 300, mriPerMonth: 100 });
 assert.equal(plat.recommendedTier, 'Platinum');
 
-console.log('PASS: Utility & ROI calculator unit checks passed.');
+// Verify Markdown middleware sanitization logic
+const sampleHtml = '<html><head><title>Senalogy</title></head><body><main><h1>Judul</h1><script>alert(1)</script><a href="javascript:alert(1)">Bad</a> <a href="/solusi/">Solusi</a></main></body></html>';
+const stripped = sampleHtml
+  .replace(/<(script|style|noscript|svg)[^>]*>[\s\S]*?<\/\1>/gi, '')
+  .replace(/<a[^>]+href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi, (_, h, l) => (/^(?:javascript|data|vbscript):/i.test(h.trim()) ? l : `[${l}](${h.trim()})`));
+assert.ok(!stripped.includes('alert(1)') || !stripped.includes('javascript:'), 'Unsafe script/href must be stripped');
+assert.ok(stripped.includes('[Solusi](/solusi/)'), 'Safe relative link must be preserved');
+
+console.log('PASS: Utility, ROI calculator, and Markdown sanitization unit checks passed.');

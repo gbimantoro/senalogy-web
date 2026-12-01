@@ -2,7 +2,9 @@ interface Env {
   ASSETS: { fetch: (request: Request | string) => Promise<Response> };
 }
 
-function htmlToMarkdown(html: string): string {
+const MAX_HTML_BYTES = 512 * 1024;
+
+export function htmlToMarkdown(html: string): string {
   const titleMatch = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
   const descMatch = html.match(/<meta[^>]+name=["']description["'][^>]+content=["']([^"']*)["']/i);
   const title = titleMatch ? titleMatch[1].replace(/\s+/g, ' ').trim() : 'Senalogy';
@@ -19,7 +21,13 @@ function htmlToMarkdown(html: string): string {
     .replace(/<h1[^>]*>([\s\S]*?)<\/h1>/gi, '\n# $1\n\n')
     .replace(/<h2[^>]*>([\s\S]*?)<\/h2>/gi, '\n## $1\n\n')
     .replace(/<h3[^>]*>([\s\S]*?)<\/h3>/gi, '\n### $1\n\n')
-    .replace(/<a[^>]+href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi, '[$2]($1)')
+    .replace(/<a[^>]+href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi, (_, href: string, label: string) => {
+      const cleanHref = href.trim();
+      if (/^(?:javascript|data|vbscript):/i.test(cleanHref)) {
+        return label;
+      }
+      return `[${label}](${cleanHref})`;
+    })
     .replace(/<li[^>]*>([\s\S]*?)<\/li>/gi, '- $1\n')
     .replace(/<(p|div|section|br|tr)[^>]*>/gi, '\n')
     .replace(/<[^>]+>/g, '')
@@ -44,8 +52,13 @@ export const onRequest = async (context: {
   env: Env;
   next: () => Promise<Response>;
 }) => {
+  const method = context.request.method;
+  if (method !== 'GET' && method !== 'HEAD') {
+    return context.next();
+  }
+
   const accept = context.request.headers.get('accept') || '';
-  const isHead = context.request.method === 'HEAD';
+  const isHead = method === 'HEAD';
 
   let response: Response;
   if (isHead) {
@@ -59,13 +72,25 @@ export const onRequest = async (context: {
   }
 
   const ct = response.headers.get('content-type') || '';
-  if (!accept.includes('text/markdown') || !ct.includes('text/html') || response.status >= 400) {
+  const contentLength = Number(response.headers.get('content-length') || '0');
+  if (
+    !accept.includes('text/markdown') ||
+    !ct.includes('text/html') ||
+    response.status >= 400 ||
+    contentLength > MAX_HTML_BYTES
+  ) {
     return isHead
       ? new Response(null, { status: response.status, headers: response.headers })
       : response;
   }
 
   const html = await response.text();
+  if (html.length > MAX_HTML_BYTES) {
+    return isHead
+      ? new Response(null, { status: response.status, headers: response.headers })
+      : new Response(html, { status: response.status, headers: response.headers });
+  }
+
   const md = htmlToMarkdown(html);
   const approxTokens = Math.max(1, Math.ceil(md.length / 4));
 
