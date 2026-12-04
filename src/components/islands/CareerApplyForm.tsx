@@ -1,0 +1,490 @@
+import { useState, type ChangeEvent, type FormEvent } from 'react';
+
+const MAX_CV_BYTES = 2 * 1024 * 1024; // 2 MB
+
+interface SubmitResult {
+  ok: boolean;
+  delivery: 'email' | 'webhook' | 'mailto_fallback';
+  targetEmail: string;
+  fileName: string;
+  fileSizeKb: number;
+  mailtoUrl: string;
+  plainSummary: string;
+}
+
+export default function CareerApplyForm() {
+  const [cvFile, setCvFile] = useState<File | null>(null);
+  const [cvError, setCvError] = useState('');
+  const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState('');
+  const [result, setResult] = useState<SubmitResult | null>(null);
+  const [copied, setCopied] = useState(false);
+
+  function handleFileChange(e: ChangeEvent<HTMLInputElement>) {
+    setCvError('');
+    const file = e.target.files?.[0] || null;
+    if (!file) {
+      setCvFile(null);
+      return;
+    }
+    const isPdf = file.type === 'application/pdf' || file.name.toLowerCase().endsWith('.pdf');
+    if (!isPdf) {
+      setCvFile(null);
+      setCvError('Format file harus PDF (.pdf).');
+      e.target.value = '';
+      return;
+    }
+    if (file.size > MAX_CV_BYTES) {
+      setCvFile(null);
+      setCvError(
+        `Ukuran file ${(file.size / (1024 * 1024)).toFixed(2)} MB melebihi batas maksimal 2 MB.`,
+      );
+      e.target.value = '';
+      return;
+    }
+    setCvFile(file);
+  }
+
+  async function handleSubmit(e: FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    setSubmitError('');
+
+    if (!cvFile) {
+      setCvError('Silakan unggah CV Anda dalam format PDF (maksimal 2 MB).');
+      return;
+    }
+
+    setSubmitting(true);
+    try {
+      const formData = new FormData(e.currentTarget);
+      formData.set('cv', cvFile);
+
+      const res = await fetch('/api/apply', {
+        method: 'POST',
+        body: formData,
+      });
+      const data = await res.json();
+      if (!res.ok || !data.ok) {
+        setSubmitError(data.error || 'Terjadi kesalahan saat memproses lamaran.');
+        return;
+      }
+      setResult(data as SubmitResult);
+    } catch {
+      setSubmitError('Koneksi ke server gagal. Silakan coba lagi beberapa saat lagi.');
+    } finally {
+      setSubmitting(false);
+    }
+  }
+
+  async function copySummary() {
+    if (!result?.plainSummary) return;
+    try {
+      await navigator.clipboard.writeText(result.plainSummary);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2500);
+    } catch {
+      setCopied(false);
+    }
+  }
+
+  if (result) {
+    return (
+      <div className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-6 sm:p-8">
+        <div className="inline-flex items-center gap-2 rounded-full bg-emerald-100 px-3 py-1 font-mono text-xs font-bold text-emerald-800">
+          <span>LAMARAN TERVALIDASI</span>
+          <span>&bull;</span>
+          <span>
+            CV: {result.fileName} ({result.fileSizeKb} KB)
+          </span>
+        </div>
+
+        <h3 className="mt-4 font-display text-2xl font-bold text-slate-950">
+          {result.delivery === 'mailto_fallback'
+            ? 'Data & Jawaban Tes Siap Dikirim ke Tim Rekrutmen Senalogy'
+            : 'Terima Kasih! Lamaran & Jawaban Tes Anda Berhasil Dikirim'}
+        </h3>
+
+        {result.delivery === 'mailto_fallback' ? (
+          <p className="mt-2 text-sm leading-relaxed text-slate-700">
+            Data kandidat, jawaban 4 skenario tes teknis, dan CV PDF Anda (<strong>{result.fileName}</strong>) telah divalidasi. Klik tombol di bawah untuk mengirimkannya langsung ke <strong>{result.targetEmail}</strong> (jangan lupa lampirkan file CV PDF Anda pada jendela email), atau salin ringkasan lengkapnya.
+          </p>
+        ) : (
+          <p className="mt-2 text-sm leading-relaxed text-slate-700">
+            Lamaran, jawaban Tes Teknis Level 2, dan file CV PDF Anda telah diterima oleh tim rekrutmen Senalogy ({result.targetEmail}). Kandidat yang sesuai akan dihubungi untuk Tahap 1 — Screening &amp; Live Case (25–30 Menit).
+          </p>
+        )}
+
+        <div className="mt-6 flex flex-wrap gap-3">
+          <a
+            href={result.mailtoUrl}
+            className="inline-flex min-h-[44px] items-center justify-center rounded-lg bg-clinical-teal px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-clinical-teal-hover"
+          >
+            Kirim via Email ke {result.targetEmail}
+          </a>
+          <button
+            type="button"
+            onClick={copySummary}
+            className="inline-flex min-h-[44px] items-center justify-center rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 transition hover:border-cyan-500"
+          >
+            {copied ? 'Ringkasan Disalin!' : 'Salin Ringkasan Jawaban'}
+          </button>
+          <button
+            type="button"
+            onClick={() => setResult(null)}
+            className="inline-flex min-h-[44px] items-center justify-center rounded-lg px-4 py-2.5 text-sm font-medium text-slate-600 hover:text-slate-900"
+          >
+            Ubah Jawaban
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <form
+      onSubmit={handleSubmit}
+      className="space-y-8"
+      toolname="apply_senalogy_it_support"
+      tooldescription="Submit job application, Level 2 system integration technical test answers, and a PDF CV (max 2MB) for IT Technical Support Engineer at Senalogy."
+    >
+      {/* Bagian 1: Data Kandidat */}
+      <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+        <div className="border-b border-slate-100 pb-4">
+          <span className="font-mono text-xs font-bold uppercase tracking-wider text-clinical-teal">
+            Bagian 1 dari 3
+          </span>
+          <h3 className="mt-1 font-display text-xl font-bold text-slate-950">
+            Data Diri &amp; Pengalaman Kandidat
+          </h3>
+        </div>
+
+        <div className="mt-6 grid gap-5 sm:grid-cols-2">
+          <div>
+            <label htmlFor="fullName" className="block text-xs font-semibold text-slate-800">
+              Nama Lengkap *
+            </label>
+            <input
+              id="fullName"
+              name="fullName"
+              type="text"
+              required
+              placeholder="Contoh: Budi Santoso"
+              className="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
+            />
+          </div>
+
+          <div>
+            <label htmlFor="email" className="block text-xs font-semibold text-slate-800">
+              Email Aktif *
+            </label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              required
+              placeholder="nama@email.com"
+              className="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
+            />
+          </div>
+
+          <div>
+            <label htmlFor="phone" className="block text-xs font-semibold text-slate-800">
+              No. WhatsApp / HP *
+            </label>
+            <input
+              id="phone"
+              name="phone"
+              type="tel"
+              required
+              placeholder="0812xxxxxxxx"
+              className="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
+            />
+          </div>
+
+          <div>
+            <label htmlFor="city" className="block text-xs font-semibold text-slate-800">
+              Domisili (Kota) *
+            </label>
+            <input
+              id="city"
+              name="city"
+              type="text"
+              required
+              placeholder="Jakarta / Bekasi / Bandung / dst."
+              className="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
+            />
+          </div>
+
+          <div>
+            <label htmlFor="experienceYears" className="block text-xs font-semibold text-slate-800">
+              Pengalaman IT Support / Integrasi *
+            </label>
+            <select
+              id="experienceYears"
+              name="experienceYears"
+              required
+              className="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
+            >
+              <option value="">Pilih lama pengalaman</option>
+              <option value="2 - 3 Tahun">2 – 3 Tahun</option>
+              <option value="3 - 5 Tahun">3 – 5 Tahun</option>
+              <option value="> 5 Tahun">&gt; 5 Tahun</option>
+              <option value="< 2 Tahun (memiliki pengalaman troubleshooting intensif)">
+                &lt; 2 Tahun (pengalaman troubleshooting intensif)
+              </option>
+            </select>
+          </div>
+
+          <div>
+            <label htmlFor="education" className="block text-xs font-semibold text-slate-800">
+              Pendidikan Terakhir
+            </label>
+            <input
+              id="education"
+              name="education"
+              type="text"
+              placeholder="Contoh: SMK TKJ / D3 TI / S1 Sistem Informasi"
+              className="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
+            />
+          </div>
+
+          <div>
+            <label htmlFor="hybridReady" className="block text-xs font-semibold text-slate-800">
+              Kesiapan Hybrid (Remote + Onsite Visit RS)? *
+            </label>
+            <select
+              id="hybridReady"
+              name="hybridReady"
+              required
+              className="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
+            >
+              <option value="Siap Hybrid & Onsite Visit RS">
+                Ya, siap kerja Hybrid &amp; Onsite Visit ke Rumah Sakit
+              </option>
+              <option value="Perlu diskusi jadwal visit">
+                Perlu diskusi lebih lanjut terkait jadwal visit
+              </option>
+            </select>
+          </div>
+
+          <div>
+            <label htmlFor="portfolioUrl" className="block text-xs font-semibold text-slate-800">
+              LinkedIn / GitHub / Portfolio (Opsional)
+            </label>
+            <input
+              id="portfolioUrl"
+              name="portfolioUrl"
+              type="url"
+              placeholder="https://linkedin.com/in/..."
+              className="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
+            />
+          </div>
+        </div>
+
+        <div className="mt-5">
+          <label htmlFor="troubleshootingCase" className="block text-xs font-semibold text-slate-800">
+            Cerita Singkat 1–2 Kasus Integrasi atau Troubleshooting Paling Menantang *
+          </label>
+          <p className="mt-1 text-xs text-slate-500">
+            Jelaskan konteks kendala, cara Anda melakukan investigasi (log/jaringan/API/database), dan solusi akhirnya.
+          </p>
+          <textarea
+            id="troubleshootingCase"
+            name="troubleshootingCase"
+            required
+            rows={4}
+            placeholder="Tuliskan ringkasan 1–2 kasus nyata yang pernah Anda tangani..."
+            className="mt-2 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
+          />
+        </div>
+      </div>
+
+      {/* Bagian 2: Tes Teknis Level 2 */}
+      <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+        <div className="border-b border-slate-100 pb-4">
+          <span className="font-mono text-xs font-bold uppercase tracking-wider text-clinical-teal">
+            Bagian 2 dari 3 &bull; Durasi Anjuran: 45–60 Menit
+          </span>
+          <h3 className="mt-1 font-display text-xl font-bold text-slate-950">
+            Tes Teknis: Integrasi Sistem &amp; Troubleshooting Level 2
+          </h3>
+          <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
+            Mengukur cara kandidat menganalisis masalah integrasi antar-sistem, membaca alur data/jaringan, melakukan troubleshooting Level 2 secara sistematis, serta menyiapkan kunjungan lapangan (visit) dan eskalasi teknis.
+          </p>
+        </div>
+
+        <div className="mt-6 space-y-7">
+          {/* Skenario 1 */}
+          <div className="rounded-xl border border-slate-200 bg-slate-50/60 p-5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h4 className="font-display text-base font-bold text-slate-950">
+                Skenario 1: Data Transaksi/Order Masuk di Sistem A, tetapi Tidak Muncul di Sistem B
+              </h4>
+              <span className="rounded bg-cyan-50 px-2.5 py-1 font-mono text-xs font-bold text-cyan-800">
+                Bobot 30%
+              </span>
+            </div>
+            <p className="mt-2 text-xs leading-relaxed text-slate-700">
+              <strong>Situasi:</strong> Pengguna di bagian pendaftaran baru saja membuat order/transaksi baru di Sistem Utama. Secara tampilan di Sistem Utama transaksi berhasil tersimpan, tetapi pada aplikasi/modul tujuan di unit lain data tersebut tidak muncul.
+            </p>
+            <ul className="mt-2 list-disc space-y-1 pl-5 text-xs text-slate-600">
+              <li>Susun urutan pengecekan Anda secara runtut dari sisi pengirim data, jalur/service integrasi, database, hingga tampilan aplikasi tujuan.</li>
+              <li>Bagaimana cara Anda membedakan apakah kendala ini disebabkan oleh: (a) service/proses integrasi berhenti atau hang, (b) kesalahan mapping/format data (kode item/ID tidak cocok), atau (c) bug pada logika aplikasi?</li>
+              <li>Apa langkah kerja sementara (workaround) yang dapat Anda lakukan agar antrean operasional pengguna tidak terhambat selama investigasi berlangsung?</li>
+            </ul>
+            <textarea
+              id="testScenario1"
+              name="testScenario1"
+              required
+              rows={5}
+              placeholder="Tuliskan jawaban sistematis Anda untuk Skenario 1..."
+              className="mt-3 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
+            />
+          </div>
+
+          {/* Skenario 2 */}
+          <div className="rounded-xl border border-slate-200 bg-slate-50/60 p-5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h4 className="font-display text-base font-bold text-slate-950">
+                Skenario 2: Pengiriman Data/File Gagal dan Ketidaksesuaian Identitas Data
+              </h4>
+              <span className="rounded bg-cyan-50 px-2.5 py-1 font-mono text-xs font-bold text-cyan-800">
+                Bobot 25%
+              </span>
+            </div>
+            <p className="mt-2 text-xs leading-relaxed text-slate-700">
+              <strong>Situasi:</strong> Perangkat atau aplikasi pengirim di jaringan lokal melaporkan kegagalan pengiriman paket/file data ke server tujuan (send failed / timeout). Pada kasus terpisah, ada data yang berhasil masuk ke server tujuan tetapi identitas/ID-nya tidak cocok dengan data registrasi awal.
+            </p>
+            <ul className="mt-2 list-disc space-y-1 pl-5 text-xs text-slate-600">
+              <li>Untuk kasus pengiriman gagal/timeout, aspek jaringan, konfigurasi koneksi, layanan tujuan, dan penyimpanan apa saja yang akan Anda periksa terlebih dahulu?</li>
+              <li>Untuk kasus data masuk dengan identitas/ID tidak sesuai, mengapa tindakan langsung menimpa atau menghapus data secara sembarangan berisiko tinggi, dan langkah verifikasi apa yang perlu dilakukan sebelum perbaikan data?</li>
+            </ul>
+            <textarea
+              id="testScenario2"
+              name="testScenario2"
+              required
+              rows={5}
+              placeholder="Tuliskan jawaban Anda untuk Skenario 2..."
+              className="mt-3 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
+            />
+          </div>
+
+          {/* Skenario 3 */}
+          <div className="rounded-xl border border-slate-200 bg-slate-50/60 p-5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h4 className="font-display text-base font-bold text-slate-950">
+                Skenario 3: Aplikasi Terasa Lambat dan Integrasi Layanan Eksternal Gagal
+              </h4>
+              <span className="rounded bg-cyan-50 px-2.5 py-1 font-mono text-xs font-bold text-cyan-800">
+                Bobot 25%
+              </span>
+            </div>
+            <p className="mt-2 text-xs leading-relaxed text-slate-700">
+              <strong>Situasi:</strong> Sejumlah pengguna melaporkan bahwa pembukaan/pemrosesan data berukuran besar di aplikasi web berjalan sangat lambat. Di saat yang sama, fitur integrasi menuju layanan eksternal/API pihak ketiga mulai sering mengembalikan error atau timeout.
+            </p>
+            <ul className="mt-2 list-disc space-y-1 pl-5 text-xs text-slate-600">
+              <li>Bagaimana cara Anda memisahkan apakah lambatnya aplikasi berasal dari jaringan lokal/LAN/bandwidth, performa server/storage/database, atau sisi perangkat/browser pengguna?</li>
+              <li>Untuk integrasi layanan eksternal yang gagal, parameter dan bukti apa saja yang Anda periksa pertama kali (kredensial/token/konfigurasi, validitas payload, koneksi keluar/DNS/firewall, atau status respons layanan eksternal)?</li>
+            </ul>
+            <textarea
+              id="testScenario3"
+              name="testScenario3"
+              required
+              rows={5}
+              placeholder="Tuliskan jawaban Anda untuk Skenario 3..."
+              className="mt-3 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
+            />
+          </div>
+
+          {/* Skenario 4 */}
+          <div className="rounded-xl border border-slate-200 bg-slate-50/60 p-5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h4 className="font-display text-base font-bold text-slate-950">
+                Skenario 4: Persiapan Kunjungan Lapangan (Visit) &amp; Eskalasi Level 2
+              </h4>
+              <span className="rounded bg-cyan-50 px-2.5 py-1 font-mono text-xs font-bold text-cyan-800">
+                Bobot 20%
+              </span>
+            </div>
+            <p className="mt-2 text-xs leading-relaxed text-slate-700">
+              <strong>Situasi:</strong> Integrasi di lokasi klien berjalan tidak stabil (intermittent) setelah dilakukan perubahan pada jaringan internal klien, sehingga Anda dijadwalkan melakukan kunjungan langsung (visit) dan mungkin perlu berkoordinasi dengan tim engineering internal.
+            </p>
+            <ul className="mt-2 list-disc space-y-1 pl-5 text-xs text-slate-600">
+              <li>Sebelum berangkat visit, informasi, akses, dan perlengkapan/checklist apa yang Anda siapkan atau konfirmasikan terlebih dahulu agar kunjungan efektif?</li>
+              <li>Jika masalah memerlukan eskalasi ke tim engineering senior/inti, informasi minimum apa saja yang wajib Anda sertakan dalam laporan eskalasi agar tim penerima bisa langsung menindaklanjuti tanpa mengulang investigasi dari nol?</li>
+            </ul>
+            <textarea
+              id="testScenario4"
+              name="testScenario4"
+              required
+              rows={5}
+              placeholder="Tuliskan jawaban Anda untuk Skenario 4..."
+              className="mt-3 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
+            />
+          </div>
+        </div>
+      </div>
+
+      {/* Bagian 3: Upload CV PDF Max 2MB */}
+      <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+        <div className="border-b border-slate-100 pb-4">
+          <span className="font-mono text-xs font-bold uppercase tracking-wider text-clinical-teal">
+            Bagian 3 dari 3
+          </span>
+          <h3 className="mt-1 font-display text-xl font-bold text-slate-950">
+            Unggah CV Terbaru (PDF, Maksimal 2 MB) *
+          </h3>
+        </div>
+
+        <div className="mt-5">
+          <label
+            htmlFor="cv"
+            className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-slate-300 bg-slate-50 px-6 py-8 text-center transition hover:border-cyan-500 hover:bg-cyan-50/40"
+          >
+            <span className="font-display text-sm font-bold text-slate-800">
+              {cvFile ? `Terpilih: ${cvFile.name}` : 'Pilih file CV PDF dari perangkat Anda'}
+            </span>
+            <span className="mt-1 font-mono text-xs text-slate-500">
+              {cvFile
+                ? `Ukuran: ${(cvFile.size / 1024).toFixed(0)} KB — Siap diunggah`
+                : 'Format wajib: .pdf • Ukuran maksimal: 2 MB'}
+            </span>
+            <input
+              id="cv"
+              name="cv"
+              type="file"
+              accept="application/pdf,.pdf"
+              required
+              onChange={handleFileChange}
+              className="mt-4 block text-xs text-slate-600 file:mr-3 file:rounded-lg file:border-0 file:bg-slate-900 file:px-4 file:py-2 file:text-xs file:font-semibold file:text-white hover:file:bg-slate-800"
+            />
+          </label>
+          {cvError && (
+            <p role="alert" className="mt-2 text-xs font-semibold text-red-600">
+              {cvError}
+            </p>
+          )}
+        </div>
+
+        {submitError && (
+          <div role="alert" className="mt-5 rounded-lg border border-red-200 bg-red-50 p-3.5 text-xs font-medium text-red-700">
+            {submitError}
+          </div>
+        )}
+
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-slate-100 pt-5">
+          <p className="text-xs text-slate-500">
+            Lamaran akan diproses oleh tim rekrutmen PT Senalogy Mitra Gemilang ({'pt@senalogy.com'}).
+          </p>
+          <button
+            type="submit"
+            disabled={submitting}
+            className="inline-flex min-h-[48px] items-center justify-center rounded-xl bg-clinical-teal px-7 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-clinical-teal-hover disabled:cursor-not-allowed disabled:opacity-60"
+          >
+            {submitting ? 'Memvalidasi & Mengirim...' : 'Apply & Kirim Jawaban Tes'}
+          </button>
+        </div>
+      </div>
+    </form>
+  );
+}
