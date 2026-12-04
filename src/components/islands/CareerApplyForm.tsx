@@ -4,12 +4,9 @@ const MAX_CV_BYTES = 2 * 1024 * 1024; // 2 MB
 
 interface SubmitResult {
   ok: boolean;
-  delivery: 'email' | 'webhook' | 'mailto_fallback';
-  targetEmail: string;
+  applicationId: string;
   fileName: string;
   fileSizeKb: number;
-  mailtoUrl: string;
-  plainSummary: string;
 }
 
 const SCENARIOS = [
@@ -174,22 +171,11 @@ export default function CareerApplyForm() {
     }
   }
 
-  async function copySummary() {
-    if (!result?.plainSummary) return;
-    try {
-      await navigator.clipboard.writeText(result.plainSummary);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2500);
-    } catch {
-      setCopied(false);
-    }
-  }
-
   if (result) {
     return (
       <div className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-6 sm:p-8">
         <div className="inline-flex items-center gap-2 rounded-full bg-emerald-100 px-3 py-1 font-mono text-xs font-bold text-emerald-800">
-          <span>LAMARAN TERVALIDASI</span>
+          <span>LAMARAN TERSIMPAN</span>
           <span>&bull;</span>
           <span>
             CV: {result.fileName} ({result.fileSizeKb} KB)
@@ -197,42 +183,20 @@ export default function CareerApplyForm() {
         </div>
 
         <h3 className="mt-4 font-display text-2xl font-bold text-slate-950">
-          {result.delivery === 'mailto_fallback'
-            ? 'Data & Jawaban Tes Siap Dikirim ke Tim Rekrutmen Senalogy'
-            : 'Terima Kasih! Lamaran & Jawaban Tes Anda Berhasil Dikirim'}
+          Terima Kasih! Lamaran &amp; Jawaban Tes Anda Berhasil Dikirim
         </h3>
 
-        {result.delivery === 'mailto_fallback' ? (
-          <p className="mt-2 text-sm leading-relaxed text-slate-700">
-            Data kandidat, jawaban 4 skenario tes teknis, dan CV PDF Anda (<strong>{result.fileName}</strong>) telah divalidasi. Klik tombol di bawah untuk mengirimkannya langsung ke <strong>{result.targetEmail}</strong> (jangan lupa lampirkan file CV PDF Anda pada jendela email), atau salin ringkasan lengkapnya.
-          </p>
-        ) : (
-          <p className="mt-2 text-sm leading-relaxed text-slate-700">
-            Lamaran, jawaban Tes Teknis Level 2, dan file CV PDF Anda telah diterima oleh tim rekrutmen Senalogy ({result.targetEmail}). Kandidat yang sesuai akan dihubungi untuk tahap Tes Interview.
-          </p>
-        )}
+        <p className="mt-2 text-sm leading-relaxed text-slate-700">
+          Data diri, jawaban Tes Teknis Level 2, dan file CV PDF Anda (<strong>{result.fileName}</strong>) telah tersimpan di sistem rekrutmen Senalogy (ID: <code className="font-mono text-xs">{result.applicationId}</code>). Kandidat yang sesuai akan dihubungi oleh tim kami untuk tahap Tes Interview.
+        </p>
 
         <div className="mt-6 flex flex-wrap gap-3">
           <a
-            href={result.mailtoUrl}
+            href="/karir/"
             className="inline-flex min-h-[44px] items-center justify-center rounded-lg bg-clinical-teal px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-clinical-teal-hover"
           >
-            Kirim via Email ke {result.targetEmail}
+            Kembali ke Halaman Karir
           </a>
-          <button
-            type="button"
-            onClick={copySummary}
-            className="inline-flex min-h-[44px] items-center justify-center rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 transition hover:border-cyan-500"
-          >
-            {copied ? 'Ringkasan Disalin!' : 'Salin Ringkasan Jawaban'}
-          </button>
-          <button
-            type="button"
-            onClick={() => setResult(null)}
-            className="inline-flex min-h-[44px] items-center justify-center rounded-lg px-4 py-2.5 text-sm font-medium text-slate-600 hover:text-slate-900"
-          >
-            Ubah Jawaban
-          </button>
         </div>
       </div>
     );

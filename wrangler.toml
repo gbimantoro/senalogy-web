@@ -1,0 +1,12 @@
+name = "senalogy"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "senalogy-karir"
+database_id = "51dc3c70-4498-42a1-a421-a729808d6d98"
+
+[[r2_buckets]]
+binding = "CV_BUCKET"
+bucket_name = "senalogy-karir-cv"

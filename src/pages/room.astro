@@ -1,0 +1,15 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import RoomDashboard from '@/components/islands/RoomDashboard';
+---
+
+<BaseLayout
+  title="Admin Room — Senalogy Karir"
+  description="Dashboard internal rekrutmen PT Senalogy Mitra Gemilang."
+  canonicalPath="/room/"
+  noindex={true}
+>
+  <main class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
+    <RoomDashboard client:load />
+  </main>
+</BaseLayout>
