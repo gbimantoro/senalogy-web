@@ -1,0 +1,36 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CareerApplyForm from '@/components/islands/CareerApplyForm';
+---
+
+<BaseLayout
+  title="Pendaftaran Karir: IT Technical Support Engineer — Senalogy"
+  description="Formulir pendaftaran, Tes Teknis Level 2, dan unggah CV PDF (maksimal 2 MB) untuk posisi IT Technical Support Engineer di Senalogy."
+  canonicalPath="/karir/apply/"
+>
+  <header class="border-b border-slate-200 bg-slate-50 py-10 sm:py-12">
+    <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+      <nav aria-label="Breadcrumb" class="mb-4 font-mono text-xs text-slate-500">
+        <a href="/" class="hover:text-clinical-teal">Beranda</a>
+        <span class="mx-2">/</span>
+        <a href="/karir/" class="hover:text-clinical-teal">Karir</a>
+        <span class="mx-2">/</span>
+        <span class="text-slate-800">Pendaftaran</span>
+      </nav>
+
+      <p class="font-mono text-xs font-bold uppercase tracking-wider text-clinical-teal">
+        IT Technical Support Engineer &bull; Hybrid &amp; Visit
+      </p>
+      <h1 class="mt-2 font-display text-3xl font-extrabold text-slate-950 sm:text-4xl">
+        Pendaftaran
+      </h1>
+      <p class="mt-2 max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-base">
+        Lengkapi data diri, jawab 4 skenario Tes Teknis Level 2, dan unggah CV terbaru Anda dalam format <strong>PDF (maksimal 2 MB)</strong>.
+      </p>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-5xl px-4 py-10 sm:px-6 lg:px-8">
+    <CareerApplyForm client:load />
+  </main>
+</BaseLayout>

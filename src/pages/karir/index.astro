@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import CareerApplyForm from '@/components/islands/CareerApplyForm';
 
 const responsibilities = [
   {
@@ -36,7 +35,7 @@ const qualifications = [
 const jobPostingSchema = {
   '@context': 'https://schema.org',
   '@type': 'JobPosting',
-  title: 'Junior–Middle IT Technical Support Engineer (Integrasi & Troubleshooting Level 2)',
+  title: 'IT Technical Support Engineer (Integrasi & Troubleshooting Level 2)',
   description:
     'Mendukung operasional sistem IT, integrasi REST API/webhook/Node.JS, jaringan, dan troubleshooting Level 2 secara hybrid (remote & onsite visit ke rumah sakit) di Senalogy.',
   datePosted: '2026-12-04',
@@ -60,7 +59,7 @@ const jobPostingSchema = {
 
 <BaseLayout
   title="Karir: IT Technical Support Engineer (Hybrid & Visit) — Senalogy"
-  description="Lowongan Junior–Middle IT Technical Support Engineer (Integrasi & Troubleshooting Level 2) di Senalogy. Skema kerja Hybrid (Remote & Onsite Visit RS). Apply langsung beserta tes teknis & upload CV PDF."
+  description="Lowongan IT Technical Support Engineer (Integrasi & Troubleshooting Level 2) di Senalogy. Skema kerja Hybrid (Remote & Onsite Visit RS). Isi Form & Tes langsung beserta upload CV PDF."
   canonicalPath="/karir/"
   extraSchema={jobPostingSchema}
 >
@@ -87,10 +86,10 @@ const jobPostingSchema = {
       </div>
 
       <h1 class="mt-4 max-w-4xl font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl lg:text-5xl">
-        Junior–Middle IT Technical Support Engineer
+        IT Technical Support Engineer
       </h1>
       <p class="mt-2 font-mono text-sm font-medium text-cyan-300">
-        Integrasi Sistem &amp; Troubleshooting Level 2 &bull; Healthtech Radiology (Senalogy)
+        Integrasi Sistem &amp; Troubleshooting Level 2
       </p>
       <p class="mt-4 max-w-3xl text-base leading-relaxed text-slate-300 sm:text-lg">
         Lagi cari tantangan baru di healthtech start-up bidang radiologi digital? Bergabunglah dengan tim Senalogy untuk mendukung infrastruktur IT, integrasi sistem, jaringan, dan troubleshooting Level 2 di lingkungan rumah sakit dan fasilitas kesehatan.
@@ -98,10 +97,10 @@ const jobPostingSchema = {
 
       <div class="mt-7 flex flex-wrap items-center gap-4">
         <a
-          href="#apply-form"
+          href="/karir/apply/"
           class="inline-flex min-h-[48px] items-center justify-center rounded-xl bg-clinical-teal px-7 py-3 text-sm font-bold text-white shadow-lg shadow-cyan-950/40 transition hover:bg-clinical-teal-hover"
         >
-          Apply Sekarang &amp; Kerjakan Tes &rarr;
+          Isi Form &amp; Tes &rarr;
         </a>
         <a
           href="#detail-peran"
@@ -122,11 +121,11 @@ const jobPostingSchema = {
         </div>
         <div class="rounded-lg bg-white/5 p-3">
           <p class="font-mono text-slate-400">PENDIDIKAN MIN.</p>
-          <p class="mt-1 font-semibold text-white">SMK (TKJ/TJKT/RPL) / D3 / S1</p>
+          <p class="mt-1 font-semibold text-white">SMK / D3 / S1</p>
         </div>
         <div class="rounded-lg bg-white/5 p-3">
-          <p class="font-mono text-slate-400">KANAL LAMARAN</p>
-          <p class="mt-1 font-semibold text-cyan-300">Form Online / pt@senalogy.com</p>
+          <p class="font-mono text-slate-400">KIRIM LAMARAN</p>
+          <p class="mt-1 font-semibold text-cyan-300">Form Online / email pt@senalogy.com</p>
         </div>
       </div>
     </div>
@@ -193,37 +192,20 @@ const jobPostingSchema = {
           <h2 class="font-display text-lg font-bold text-slate-950">Alur Seleksi Cepat (2 Tahap)</h2>
           <ol class="mt-3 space-y-3 text-xs leading-relaxed text-slate-700 sm:text-sm">
             <li>
-              <strong>1. Tahap 1 — Screening &amp; Live Case (25–30 Menit):</strong> Konfirmasi pengalaman minimal 2 tahun, kesiapan hybrid/visit, serta diskusi kasus troubleshooting nyata.
+              <strong>1. Tahap 1 — Isi Formulir &amp; Tes:</strong> Konfirmasi pengalaman, kesiapan hybrid/visit, serta pengerjaan tes skenario integrasi &amp; troubleshooting Level 2.
             </li>
             <li>
-              <strong>2. Tahap 2 — Tes Skenario Teknis &amp; Final Discussion:</strong> Review jawaban Tes Teknis Level 2 diikuti diskusi kompensasi dan ketentuan kerja.
+              <strong>2. Tahap 2 — Tes Interview:</strong> Pembahasan jawaban skenario teknis, pengalaman nyata, dan diskusi ketentuan kerja.
             </li>
           </ol>
           <a
-            href="#apply-form"
+            href="/karir/apply/"
             class="mt-5 inline-flex min-h-[44px] w-full items-center justify-center rounded-xl bg-slate-950 px-5 py-2.5 text-sm font-bold text-white transition hover:bg-slate-800"
           >
-            Lanjut ke Form Apply &amp; Tes Teknis &darr;
+            Isi Form &amp; Tes &rarr;
           </a>
         </div>
       </div>
-    </section>
-
-    <!-- Form Apply + Tes Teknis + Upload CV PDF Max 2MB -->
-    <section id="apply-form" class="mt-14 scroll-mt-24">
-      <div class="mb-6 max-w-3xl">
-        <p class="font-mono text-xs font-bold uppercase tracking-wider text-clinical-teal">
-          Formulir Pendaftaran Langsung
-        </p>
-        <h2 class="mt-1 font-display text-2xl font-extrabold text-slate-950 sm:text-3xl">
-          Apply: Data Kandidat, Tes Teknis Level 2 &amp; Upload CV
-        </h2>
-        <p class="mt-2 text-sm text-slate-600">
-          Lengkapi data diri, jawab 4 skenario tes teknis di bawah ini, dan unggah CV terbaru Anda dalam format <strong>PDF (maksimal 2 MB)</strong>.
-        </p>
-      </div>
-
-      <CareerApplyForm client:load />
     </section>
   </main>
 </BaseLayout>

@@ -1,4 +1,4 @@
-import { useState, type ChangeEvent, type FormEvent } from 'react';
+import { useEffect, useState, type ChangeEvent, type FormEvent } from 'react';
 
 const MAX_CV_BYTES = 2 * 1024 * 1024; // 2 MB
 
@@ -12,6 +12,64 @@ interface SubmitResult {
   plainSummary: string;
 }
 
+const SCENARIOS = [
+  {
+    id: 'testScenario1',
+    title: 'Skenario 1: Data Transaksi/Order Masuk di Sistem A, tetapi Tidak Muncul di Sistem B',
+    weight: 'Bobot 30%',
+    situation:
+      'Pengguna di bagian pendaftaran baru saja membuat order/transaksi baru di Sistem Utama. Secara tampilan di Sistem Utama transaksi berhasil tersimpan, tetapi pada aplikasi/modul tujuan di unit lain data tersebut tidak muncul.',
+    questions: [
+      'Susun urutan pengecekan Anda secara runtut dari sisi pengirim data, jalur/service integrasi, database, hingga tampilan aplikasi tujuan.',
+      'Bagaimana cara Anda membedakan apakah kendala ini disebabkan oleh: (a) service/proses integrasi berhenti atau hang, (b) kesalahan mapping/format data (kode item/ID tidak cocok), atau (c) bug pada logika aplikasi?',
+      'Apa langkah kerja sementara (workaround) yang dapat Anda lakukan agar antrean operasional pengguna tidak terhambat selama investigasi berlangsung?',
+    ],
+    placeholder: 'Tuliskan jawaban sistematis Anda untuk Skenario 1...',
+  },
+  {
+    id: 'testScenario2',
+    title: 'Skenario 2: Pengiriman Data/File Gagal dan Ketidaksesuaian Identitas Data',
+    weight: 'Bobot 25%',
+    situation:
+      'Perangkat atau aplikasi pengirim di jaringan lokal melaporkan kegagalan pengiriman paket/file data ke server tujuan (send failed / timeout). Pada kasus terpisah, ada data yang berhasil masuk ke server tujuan tetapi identitas/ID-nya tidak cocok dengan data registrasi awal.',
+    questions: [
+      'Untuk kasus pengiriman gagal/timeout, aspek jaringan, konfigurasi koneksi, layanan tujuan, dan penyimpanan apa saja yang akan Anda periksa terlebih dahulu?',
+      'Untuk kasus data masuk dengan identitas/ID tidak sesuai, mengapa tindakan langsung menimpa atau menghapus data secara sembarangan berisiko tinggi, dan langkah verifikasi apa yang perlu dilakukan sebelum perbaikan data?',
+    ],
+    placeholder: 'Tuliskan jawaban Anda untuk Skenario 2...',
+  },
+  {
+    id: 'testScenario3',
+    title: 'Skenario 3: Aplikasi Terasa Lambat dan Integrasi Layanan Eksternal Gagal',
+    weight: 'Bobot 25%',
+    situation:
+      'Sejumlah pengguna melaporkan bahwa pembukaan/pemrosesan data berukuran besar di aplikasi web berjalan sangat lambat. Di saat yang sama, fitur integrasi menuju layanan eksternal/API pihak ketiga mulai sering mengembalikan error atau timeout.',
+    questions: [
+      'Bagaimana cara Anda memisahkan apakah lambatnya aplikasi berasal dari jaringan lokal/LAN/bandwidth, performa server/storage/database, atau sisi perangkat/browser pengguna?',
+      'Untuk integrasi layanan eksternal yang gagal, parameter dan bukti apa saja yang Anda periksa pertama kali (kredensial/token/konfigurasi, validitas payload, koneksi keluar/DNS/firewall, atau status respons layanan eksternal)?',
+    ],
+    placeholder: 'Tuliskan jawaban Anda untuk Skenario 3...',
+  },
+  {
+    id: 'testScenario4',
+    title: 'Skenario 4: Persiapan Kunjungan Lapangan (Visit) & Eskalasi Level 2',
+    weight: 'Bobot 20%',
+    situation:
+      'Integrasi di lokasi klien berjalan tidak stabil (intermittent) setelah dilakukan perubahan pada jaringan internal klien, sehingga Anda dijadwalkan melakukan kunjungan langsung (visit) dan mungkin perlu berkoordinasi dengan tim engineering internal.',
+    questions: [
+      'Sebelum berangkat visit, informasi, akses, dan perlengkapan/checklist apa yang Anda siapkan atau konfirmasikan terlebih dahulu agar kunjungan efektif?',
+      'Jika masalah memerlukan eskalasi ke tim engineering senior/inti, informasi minimum apa saja yang wajib Anda sertakan dalam laporan eskalasi agar tim penerima bisa langsung menindaklanjuti tanpa mengulang investigasi dari nol?',
+    ],
+    placeholder: 'Tuliskan jawaban Anda untuk Skenario 4...',
+  },
+] as const;
+
+function formatElapsed(seconds: number): string {
+  const mins = Math.floor(seconds / 60);
+  const secs = seconds % 60;
+  return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+}
+
 export default function CareerApplyForm() {
   const [cvFile, setCvFile] = useState<File | null>(null);
   const [cvError, setCvError] = useState('');
@@ -19,6 +77,29 @@ export default function CareerApplyForm() {
   const [submitError, setSubmitError] = useState('');
   const [result, setResult] = useState<SubmitResult | null>(null);
   const [copied, setCopied] = useState(false);
+
+  // Accordion state: all closed initially
+  const [openAccordions, setOpenAccordions] = useState<Record<string, boolean>>({});
+  const [startedAtMs, setStartedAtMs] = useState<number | null>(null);
+  const [startedAtIso, setStartedAtIso] = useState<string>('');
+  const [elapsedSec, setElapsedSec] = useState<number>(0);
+
+  useEffect(() => {
+    if (startedAtMs === null || result) return;
+    const id = window.setInterval(() => {
+      setElapsedSec(Math.floor((Date.now() - startedAtMs) / 1000));
+    }, 1000);
+    return () => window.clearInterval(id);
+  }, [startedAtMs, result]);
+
+  function toggleScenario(id: string) {
+    if (startedAtMs === null) {
+      const now = Date.now();
+      setStartedAtMs(now);
+      setStartedAtIso(new Date(now).toISOString());
+    }
+    setOpenAccordions((prev) => ({ ...prev, [id]: !prev[id] }));
+  }
 
   function handleFileChange(e: ChangeEvent<HTMLInputElement>) {
     setCvError('');
@@ -54,11 +135,28 @@ export default function CareerApplyForm() {
       return;
     }
 
+    const formEl = e.currentTarget;
+    const formData = new FormData(formEl);
+
+    // Ensure all 4 scenarios are answered (if any accordion was left closed/empty, open it and alert user)
+    for (const sc of SCENARIOS) {
+      const val = String(formData.get(sc.id) ?? '').trim();
+      if (!val) {
+        setOpenAccordions((prev) => ({ ...prev, [sc.id]: true }));
+        setSubmitError(`Mohon buka dan isi jawaban untuk ${sc.title}.`);
+        return;
+      }
+    }
+
+    const durationSec = startedAtMs ? Math.floor((Date.now() - startedAtMs) / 1000) : elapsedSec;
+    const mins = Math.floor(durationSec / 60);
+    const secs = durationSec % 60;
+    formData.set('testStartedAt', startedAtIso || new Date().toISOString());
+    formData.set('testDurationFormatted', `${mins} menit ${secs} detik (${formatElapsed(durationSec)})`);
+    formData.set('cv', cvFile);
+
     setSubmitting(true);
     try {
-      const formData = new FormData(e.currentTarget);
-      formData.set('cv', cvFile);
-
       const res = await fetch('/api/apply', {
         method: 'POST',
         body: formData,
@@ -110,7 +208,7 @@ export default function CareerApplyForm() {
           </p>
         ) : (
           <p className="mt-2 text-sm leading-relaxed text-slate-700">
-            Lamaran, jawaban Tes Teknis Level 2, dan file CV PDF Anda telah diterima oleh tim rekrutmen Senalogy ({result.targetEmail}). Kandidat yang sesuai akan dihubungi untuk Tahap 1 — Screening &amp; Live Case (25–30 Menit).
+            Lamaran, jawaban Tes Teknis Level 2, dan file CV PDF Anda telah diterima oleh tim rekrutmen Senalogy ({result.targetEmail}). Kandidat yang sesuai akan dihubungi untuk tahap Tes Interview.
           </p>
         )}
 
@@ -143,6 +241,7 @@ export default function CareerApplyForm() {
   return (
     <form
       onSubmit={handleSubmit}
+      noValidate
       className="space-y-8"
       toolname="apply_senalogy_it_support"
       tooldescription="Submit job application, Level 2 system integration technical test answers, and a PDF CV (max 2MB) for IT Technical Support Engineer at Senalogy."
@@ -217,7 +316,7 @@ export default function CareerApplyForm() {
 
           <div>
             <label htmlFor="experienceYears" className="block text-xs font-semibold text-slate-800">
-              Pengalaman IT Support / Integrasi *
+              Pilih Lama Pengalaman *
             </label>
             <select
               id="experienceYears"
@@ -225,13 +324,12 @@ export default function CareerApplyForm() {
               required
               className="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
             >
-              <option value="">Pilih lama pengalaman</option>
-              <option value="2 - 3 Tahun">2 – 3 Tahun</option>
-              <option value="3 - 5 Tahun">3 – 5 Tahun</option>
-              <option value="> 5 Tahun">&gt; 5 Tahun</option>
-              <option value="< 2 Tahun (memiliki pengalaman troubleshooting intensif)">
-                &lt; 2 Tahun (pengalaman troubleshooting intensif)
-              </option>
+              <option value="">Pilih Lama Pengalaman</option>
+              <option value="< 1 tahun">&lt; 1 tahun</option>
+              <option value="1-2 tahun">1-2 tahun</option>
+              <option value="2-3 tahun">2-3 tahun</option>
+              <option value="3-5 tahun">3-5 tahun</option>
+              <option value="> 5 tahun">&gt; 5 tahun</option>
             </select>
           </div>
 
@@ -243,7 +341,7 @@ export default function CareerApplyForm() {
               id="education"
               name="education"
               type="text"
-              placeholder="Contoh: SMK TKJ / D3 TI / S1 Sistem Informasi"
+              placeholder="Contoh: SMK / D3 TI / S1 Sistem Informasi"
               className="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
             />
           </div>
@@ -299,129 +397,81 @@ export default function CareerApplyForm() {
         </div>
       </div>
 
-      {/* Bagian 2: Tes Teknis Level 2 */}
+      {/* Bagian 2: Tes Teknis Level 2 (Accordion Style + Auto Timer) */}
       <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-        <div className="border-b border-slate-100 pb-4">
-          <span className="font-mono text-xs font-bold uppercase tracking-wider text-clinical-teal">
-            Bagian 2 dari 3 &bull; Durasi Anjuran: 45–60 Menit
-          </span>
-          <h3 className="mt-1 font-display text-xl font-bold text-slate-950">
-            Tes Teknis: Integrasi Sistem &amp; Troubleshooting Level 2
-          </h3>
-          <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
-            Mengukur cara kandidat menganalisis masalah integrasi antar-sistem, membaca alur data/jaringan, melakukan troubleshooting Level 2 secara sistematis, serta menyiapkan kunjungan lapangan (visit) dan eskalasi teknis.
-          </p>
+        <div className="flex flex-wrap items-start justify-between gap-4 border-b border-slate-100 pb-4">
+          <div>
+            <span className="font-mono text-xs font-bold uppercase tracking-wider text-clinical-teal">
+              Bagian 2 dari 3
+            </span>
+            <h3 className="mt-1 font-display text-xl font-bold text-slate-950">
+              Tes Teknis: Integrasi Sistem &amp; Troubleshooting Level 2
+            </h3>
+          </div>
+          <div
+            className={`rounded-lg border px-3.5 py-2 font-mono text-xs font-bold ${
+              startedAtMs !== null
+                ? 'border-cyan-300 bg-cyan-50 text-cyan-900'
+                : 'border-slate-200 bg-slate-50 text-slate-600'
+            }`}
+          >
+            {startedAtMs !== null
+              ? `Timer Berjalan: ${formatElapsed(elapsedSec)}`
+              : 'Timer: Belum Dimulai (00:00)'}
+          </div>
         </div>
 
-        <div className="mt-6 space-y-7">
-          {/* Skenario 1 */}
-          <div className="rounded-xl border border-slate-200 bg-slate-50/60 p-5">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <h4 className="font-display text-base font-bold text-slate-950">
-                Skenario 1: Data Transaksi/Order Masuk di Sistem A, tetapi Tidak Muncul di Sistem B
-              </h4>
-              <span className="rounded bg-cyan-50 px-2.5 py-1 font-mono text-xs font-bold text-cyan-800">
-                Bobot 30%
-              </span>
-            </div>
-            <p className="mt-2 text-xs leading-relaxed text-slate-700">
-              <strong>Situasi:</strong> Pengguna di bagian pendaftaran baru saja membuat order/transaksi baru di Sistem Utama. Secara tampilan di Sistem Utama transaksi berhasil tersimpan, tetapi pada aplikasi/modul tujuan di unit lain data tersebut tidak muncul.
-            </p>
-            <ul className="mt-2 list-disc space-y-1 pl-5 text-xs text-slate-600">
-              <li>Susun urutan pengecekan Anda secara runtut dari sisi pengirim data, jalur/service integrasi, database, hingga tampilan aplikasi tujuan.</li>
-              <li>Bagaimana cara Anda membedakan apakah kendala ini disebabkan oleh: (a) service/proses integrasi berhenti atau hang, (b) kesalahan mapping/format data (kode item/ID tidak cocok), atau (c) bug pada logika aplikasi?</li>
-              <li>Apa langkah kerja sementara (workaround) yang dapat Anda lakukan agar antrean operasional pengguna tidak terhambat selama investigasi berlangsung?</li>
-            </ul>
-            <textarea
-              id="testScenario1"
-              name="testScenario1"
-              required
-              rows={5}
-              placeholder="Tuliskan jawaban sistematis Anda untuk Skenario 1..."
-              className="mt-3 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
-            />
-          </div>
+        <div className="mt-4 rounded-xl border border-amber-200 bg-amber-50/80 p-4 text-xs leading-relaxed text-amber-900">
+          <strong>Keterangan Mulai Tes:</strong> Seluruh skenario soal di bawah ini awalnya dalam kondisi tertutup. <strong>Timer akan otomatis dimulai</strong> dan dihitung sebagai waktu mulai menjawab saat Anda pertama kali membuka salah satu skenario untuk melihat soal. Durasi pengerjaan akan tercatat bersama lamaran Anda.
+        </div>
 
-          {/* Skenario 2 */}
-          <div className="rounded-xl border border-slate-200 bg-slate-50/60 p-5">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <h4 className="font-display text-base font-bold text-slate-950">
-                Skenario 2: Pengiriman Data/File Gagal dan Ketidaksesuaian Identitas Data
-              </h4>
-              <span className="rounded bg-cyan-50 px-2.5 py-1 font-mono text-xs font-bold text-cyan-800">
-                Bobot 25%
-              </span>
-            </div>
-            <p className="mt-2 text-xs leading-relaxed text-slate-700">
-              <strong>Situasi:</strong> Perangkat atau aplikasi pengirim di jaringan lokal melaporkan kegagalan pengiriman paket/file data ke server tujuan (send failed / timeout). Pada kasus terpisah, ada data yang berhasil masuk ke server tujuan tetapi identitas/ID-nya tidak cocok dengan data registrasi awal.
-            </p>
-            <ul className="mt-2 list-disc space-y-1 pl-5 text-xs text-slate-600">
-              <li>Untuk kasus pengiriman gagal/timeout, aspek jaringan, konfigurasi koneksi, layanan tujuan, dan penyimpanan apa saja yang akan Anda periksa terlebih dahulu?</li>
-              <li>Untuk kasus data masuk dengan identitas/ID tidak sesuai, mengapa tindakan langsung menimpa atau menghapus data secara sembarangan berisiko tinggi, dan langkah verifikasi apa yang perlu dilakukan sebelum perbaikan data?</li>
-            </ul>
-            <textarea
-              id="testScenario2"
-              name="testScenario2"
-              required
-              rows={5}
-              placeholder="Tuliskan jawaban Anda untuk Skenario 2..."
-              className="mt-3 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
-            />
-          </div>
+        <div className="mt-5 space-y-3">
+          {SCENARIOS.map((sc) => {
+            const isOpen = Boolean(openAccordions[sc.id]);
+            return (
+              <div
+                key={sc.id}
+                className="overflow-hidden rounded-xl border border-slate-200 bg-slate-50/60 transition"
+              >
+                <button
+                  type="button"
+                  onClick={() => toggleScenario(sc.id)}
+                  aria-expanded={isOpen}
+                  className="flex w-full items-center justify-between gap-3 px-5 py-4 text-left transition hover:bg-slate-100/80"
+                >
+                  <div className="flex flex-wrap items-center gap-2.5">
+                    <span className="rounded bg-cyan-50 px-2.5 py-1 font-mono text-xs font-bold text-cyan-800">
+                      {sc.weight}
+                    </span>
+                    <span className="font-display text-sm font-bold text-slate-950 sm:text-base">
+                      {sc.title}
+                    </span>
+                  </div>
+                  <span className="shrink-0 font-mono text-xs font-semibold text-slate-600">
+                    {isOpen ? 'Tutup ▲' : 'Buka Soal ▼'}
+                  </span>
+                </button>
 
-          {/* Skenario 3 */}
-          <div className="rounded-xl border border-slate-200 bg-slate-50/60 p-5">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <h4 className="font-display text-base font-bold text-slate-950">
-                Skenario 3: Aplikasi Terasa Lambat dan Integrasi Layanan Eksternal Gagal
-              </h4>
-              <span className="rounded bg-cyan-50 px-2.5 py-1 font-mono text-xs font-bold text-cyan-800">
-                Bobot 25%
-              </span>
-            </div>
-            <p className="mt-2 text-xs leading-relaxed text-slate-700">
-              <strong>Situasi:</strong> Sejumlah pengguna melaporkan bahwa pembukaan/pemrosesan data berukuran besar di aplikasi web berjalan sangat lambat. Di saat yang sama, fitur integrasi menuju layanan eksternal/API pihak ketiga mulai sering mengembalikan error atau timeout.
-            </p>
-            <ul className="mt-2 list-disc space-y-1 pl-5 text-xs text-slate-600">
-              <li>Bagaimana cara Anda memisahkan apakah lambatnya aplikasi berasal dari jaringan lokal/LAN/bandwidth, performa server/storage/database, atau sisi perangkat/browser pengguna?</li>
-              <li>Untuk integrasi layanan eksternal yang gagal, parameter dan bukti apa saja yang Anda periksa pertama kali (kredensial/token/konfigurasi, validitas payload, koneksi keluar/DNS/firewall, atau status respons layanan eksternal)?</li>
-            </ul>
-            <textarea
-              id="testScenario3"
-              name="testScenario3"
-              required
-              rows={5}
-              placeholder="Tuliskan jawaban Anda untuk Skenario 3..."
-              className="mt-3 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
-            />
-          </div>
-
-          {/* Skenario 4 */}
-          <div className="rounded-xl border border-slate-200 bg-slate-50/60 p-5">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <h4 className="font-display text-base font-bold text-slate-950">
-                Skenario 4: Persiapan Kunjungan Lapangan (Visit) &amp; Eskalasi Level 2
-              </h4>
-              <span className="rounded bg-cyan-50 px-2.5 py-1 font-mono text-xs font-bold text-cyan-800">
-                Bobot 20%
-              </span>
-            </div>
-            <p className="mt-2 text-xs leading-relaxed text-slate-700">
-              <strong>Situasi:</strong> Integrasi di lokasi klien berjalan tidak stabil (intermittent) setelah dilakukan perubahan pada jaringan internal klien, sehingga Anda dijadwalkan melakukan kunjungan langsung (visit) dan mungkin perlu berkoordinasi dengan tim engineering internal.
-            </p>
-            <ul className="mt-2 list-disc space-y-1 pl-5 text-xs text-slate-600">
-              <li>Sebelum berangkat visit, informasi, akses, dan perlengkapan/checklist apa yang Anda siapkan atau konfirmasikan terlebih dahulu agar kunjungan efektif?</li>
-              <li>Jika masalah memerlukan eskalasi ke tim engineering senior/inti, informasi minimum apa saja yang wajib Anda sertakan dalam laporan eskalasi agar tim penerima bisa langsung menindaklanjuti tanpa mengulang investigasi dari nol?</li>
-            </ul>
-            <textarea
-              id="testScenario4"
-              name="testScenario4"
-              required
-              rows={5}
-              placeholder="Tuliskan jawaban Anda untuk Skenario 4..."
-              className="mt-3 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
-            />
-          </div>
+                <div className={isOpen ? 'border-t border-slate-200 bg-white px-5 py-4' : 'hidden'}>
+                  <p className="text-xs leading-relaxed text-slate-700">
+                    <strong>Situasi:</strong> {sc.situation}
+                  </p>
+                  <ul className="mt-2 list-disc space-y-1 pl-5 text-xs text-slate-600">
+                    {sc.questions.map((q) => (
+                      <li key={q}>{q}</li>
+                    ))}
+                  </ul>
+                  <textarea
+                    id={sc.id}
+                    name={sc.id}
+                    rows={5}
+                    placeholder={sc.placeholder}
+                    className="mt-3 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
+                  />
+                </div>
+              </div>
+            );
+          })}
         </div>
       </div>
 
@@ -474,14 +524,14 @@ export default function CareerApplyForm() {
 
         <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-slate-100 pt-5">
           <p className="text-xs text-slate-500">
-            Lamaran akan diproses oleh tim rekrutmen PT Senalogy Mitra Gemilang ({'pt@senalogy.com'}).
+            Lamaran akan diproses oleh tim rekrutmen PT Senalogy Mitra Gemilang (pt@senalogy.com).
           </p>
           <button
             type="submit"
             disabled={submitting}
             className="inline-flex min-h-[48px] items-center justify-center rounded-xl bg-clinical-teal px-7 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-clinical-teal-hover disabled:cursor-not-allowed disabled:opacity-60"
           >
-            {submitting ? 'Memvalidasi & Mengirim...' : 'Apply & Kirim Jawaban Tes'}
+            {submitting ? 'Mengirim Lamaran & Tes...' : 'Kirim Lamaran & Tes'}
           </button>
         </div>
       </div>

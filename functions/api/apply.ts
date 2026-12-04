@@ -65,6 +65,8 @@ export const onRequest = async (context: { request: Request; env: Env }) => {
   const testScenario2 = getStr('testScenario2', 8000);
   const testScenario3 = getStr('testScenario3', 8000);
   const testScenario4 = getStr('testScenario4', 8000);
+  const testStartedAt = getStr('testStartedAt', 60);
+  const testDurationFormatted = getStr('testDurationFormatted', 60);
 
   if (
     !fullName ||
@@ -113,7 +115,7 @@ export const onRequest = async (context: { request: Request; env: Env }) => {
   const subject = `Lamaran – IT Technical Support Engineer – ${fullName}`;
 
   const plainSummary = [
-    `Lamaran Baru: Junior–Middle IT Technical Support Engineer (Hybrid & Visit)`,
+    `Lamaran Baru: IT Technical Support Engineer (Hybrid & Visit)`,
     `Waktu Kirim: ${submittedAt}`,
     ``,
     `=== DATA KANDIDAT ===`,
@@ -126,6 +128,7 @@ export const onRequest = async (context: { request: Request; env: Env }) => {
     `Kesiapan Hybrid & Onsite Visit RS: ${hybridReady}`,
     `LinkedIn/GitHub/Portfolio: ${portfolioUrl || '-'}`,
     `File CV: ${fileName} (${Math.round(cvFile.size / 1024)} KB)`,
+    `Mulai Tes: ${testStartedAt || '-'} | Durasi Pengerjaan: ${testDurationFormatted || '-'}`,
     ``,
     `=== KASUS INTEGRASI / TROUBLESHOOTING MENANTANG ===`,
     troubleshootingCase,
@@ -150,6 +153,7 @@ export const onRequest = async (context: { request: Request; env: Env }) => {
     const htmlBody = `
       <h2>Lamaran Baru: IT Technical Support Engineer (Hybrid &amp; Visit)</h2>
       <p><strong>Waktu Kirim:</strong> ${escapeHtml(submittedAt)}</p>
+      <p><strong>Mulai Tes:</strong> ${escapeHtml(testStartedAt || '-')} &bull; <strong>Durasi Pengerjaan:</strong> ${escapeHtml(testDurationFormatted || '-')}</p>
       <table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse;">
         <tr><td><strong>Nama</strong></td><td>${escapeHtml(fullName)}</td></tr>
         <tr><td><strong>Email</strong></td><td>${escapeHtml(email)}</td></tr>
@@ -201,7 +205,7 @@ export const onRequest = async (context: { request: Request; env: Env }) => {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         submittedAt,
-        role: 'Junior-Middle IT Technical Support Engineer',
+        role: 'IT Technical Support Engineer',
         fullName,
         email,
         phone,
@@ -210,6 +214,8 @@ export const onRequest = async (context: { request: Request; env: Env }) => {
         education,
         hybridReady,
         portfolioUrl,
+        testStartedAt,
+        testDurationFormatted,
         troubleshootingCase,
         testScenario1,
         testScenario2,
