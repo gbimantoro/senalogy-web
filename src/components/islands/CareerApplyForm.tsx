@@ -75,6 +75,7 @@ export default function CareerApplyForm() {
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState('');
   const [result, setResult] = useState<SubmitResult | null>(null);
+  const [showModal, setShowModal] = useState(false);
 
   // Accordion state: all closed initially
   const [openAccordions, setOpenAccordions] = useState<Record<string, boolean>>({});
@@ -202,6 +203,7 @@ export default function CareerApplyForm() {
         return;
       }
       setResult(data as SubmitResult);
+      setShowModal(true);
     } catch {
       setSubmitError('Koneksi ke server gagal. Silakan coba lagi beberapa saat lagi.');
     } finally {
@@ -211,32 +213,85 @@ export default function CareerApplyForm() {
 
   if (result) {
     return (
-      <div className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-6 sm:p-8">
-        <div className="inline-flex items-center gap-2 rounded-full bg-emerald-100 px-3 py-1 font-mono text-xs font-bold text-emerald-800">
-          <span>LAMARAN TERSIMPAN</span>
-          <span>&bull;</span>
-          <span>
-            CV: {result.fileName} ({result.fileSizeKb} KB)
-          </span>
-        </div>
-
-        <h3 className="mt-4 font-display text-2xl font-bold text-slate-950">
-          Terima Kasih! Lamaran &amp; Jawaban Tes Anda Berhasil Dikirim
-        </h3>
-
-        <p className="mt-2 text-sm leading-relaxed text-slate-700">
-          Data diri, jawaban Tes Teknis Level 2, dan file CV PDF Anda (<strong>{result.fileName}</strong>) telah tersimpan di sistem rekrutmen Senalogy (ID: <code className="font-mono text-xs">{result.applicationId}</code>). Kandidat yang sesuai akan dihubungi oleh tim kami untuk tahap Tes Interview.
-        </p>
-
-        <div className="mt-6 flex flex-wrap gap-3">
-          <a
-            href="/karir/"
-            className="inline-flex min-h-[44px] items-center justify-center rounded-lg bg-clinical-teal px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-clinical-teal-hover"
+      <>
+        {showModal && (
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="apply-success-modal-title"
+            className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/70 p-4 backdrop-blur-sm"
           >
-            Kembali ke Halaman Karir
-          </a>
+            <div className="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-6 shadow-2xl sm:p-8">
+              <div className="inline-flex items-center gap-2 rounded-full bg-emerald-100 px-3 py-1 font-mono text-xs font-bold text-emerald-800">
+                <span>LAMARAN TERKIRIM</span>
+                <span>&bull;</span>
+                <span>{result.fileSizeKb} KB PDF</span>
+              </div>
+
+              <h3
+                id="apply-success-modal-title"
+                className="mt-4 font-display text-2xl font-extrabold text-slate-950"
+              >
+                Terima Kasih!
+              </h3>
+
+              <p className="mt-2.5 text-sm leading-relaxed text-slate-600">
+                Lamaran, jawaban Tes Teknis Level 2, dan dokumen pendukung Anda telah berhasil kami terima.{' '}
+                <strong className="text-slate-900">
+                  Hanya kandidat yang terpilih yang akan dipanggil untuk tahap selanjutnya.
+                </strong>
+              </p>
+
+              <p className="mt-3 rounded-lg bg-slate-50 px-3 py-2 font-mono text-[11px] text-slate-500">
+                ID Lamaran: {result.applicationId}
+              </p>
+
+              <div className="mt-6 flex flex-wrap gap-3">
+                <a
+                  href="/karir/"
+                  className="inline-flex min-h-[44px] flex-1 items-center justify-center rounded-xl bg-clinical-teal px-5 py-2.5 text-sm font-bold text-white transition hover:bg-clinical-teal-hover"
+                >
+                  Kembali ke Karir
+                </a>
+                <button
+                  type="button"
+                  onClick={() => setShowModal(false)}
+                  className="inline-flex min-h-[44px] items-center justify-center rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50"
+                >
+                  Tutup
+                </button>
+              </div>
+            </div>
+          </div>
+        )}
+
+        <div className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-6 sm:p-8">
+          <div className="inline-flex items-center gap-2 rounded-full bg-emerald-100 px-3 py-1 font-mono text-xs font-bold text-emerald-800">
+            <span>LAMARAN TERSIMPAN</span>
+            <span>&bull;</span>
+            <span>
+              CV: {result.fileName} ({result.fileSizeKb} KB)
+            </span>
+          </div>
+
+          <h3 className="mt-4 font-display text-2xl font-bold text-slate-950">
+            Terima Kasih! Lamaran &amp; Jawaban Tes Anda Berhasil Dikirim
+          </h3>
+
+          <p className="mt-2 text-sm leading-relaxed text-slate-700">
+            Data diri, jawaban Tes Teknis Level 2, dan file CV PDF Anda (<strong>{result.fileName}</strong>) telah tersimpan di sistem rekrutmen Senalogy (ID: <code className="font-mono text-xs">{result.applicationId}</code>). <strong>Hanya kandidat yang terpilih yang akan dipanggil untuk tahap selanjutnya.</strong>
+          </p>
+
+          <div className="mt-6 flex flex-wrap gap-3">
+            <a
+              href="/karir/"
+              className="inline-flex min-h-[44px] items-center justify-center rounded-lg bg-clinical-teal px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-clinical-teal-hover"
+            >
+              Kembali ke Halaman Karir
+            </a>
+          </div>
         </div>
-      </div>
+      </>
     );
   }
 
