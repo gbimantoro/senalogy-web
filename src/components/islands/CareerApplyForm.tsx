@@ -579,7 +579,7 @@ export default function CareerApplyForm() {
 
         <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-slate-100 pt-5">
           <p className="text-xs text-slate-500">
-            Lamaran akan diproses oleh tim rekrutmen PT Senalogy Mitra Gemilang (pt@senalogy.com).
+            Lamaran akan diproses oleh tim rekrutmen PT Senalogy Mitra Gemilang (job@senalogy.com).
           </p>
           <button
             type="submit"
