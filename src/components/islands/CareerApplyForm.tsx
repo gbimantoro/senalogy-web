@@ -343,7 +343,7 @@ export default function CareerApplyForm() {
               id="education"
               name="education"
               type="text"
-              placeholder="Contoh: SMK / D3 TI / S1 Sistem Informasi"
+              placeholder="Contoh: SMK / D3 TI"
               className="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
             />
           </div>
