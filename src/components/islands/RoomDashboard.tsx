@@ -12,6 +12,10 @@ interface ApplicationRow {
   education: string;
   hybrid_ready: string;
   portfolio_url: string;
+  last_salary: string | null;
+  expected_salary: string | null;
+  salary_proof_file_name: string | null;
+  salary_proof_size_bytes: number | null;
   test_started_at: string;
   test_duration: string;
   troubleshooting_case: string;
@@ -245,6 +249,16 @@ export default function RoomDashboard() {
                     >
                       Download CV ({Math.round(app.cv_size_bytes / 1024)} KB PDF)
                     </a>
+                    {app.salary_proof_file_name && (
+                      <a
+                        href={`/api/room/salary-proof?id=${encodeURIComponent(app.id)}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex min-h-[38px] items-center rounded-lg border border-cyan-300 bg-cyan-50 px-3.5 py-2 text-xs font-bold text-cyan-900 transition hover:bg-cyan-100"
+                      >
+                        Bukti Gaji ({Math.round((app.salary_proof_size_bytes || 0) / 1024)} KB)
+                      </a>
+                    )}
                     <button
                       type="button"
                       onClick={() => setExpandedId(isOpen ? null : app.id)}
@@ -258,6 +272,12 @@ export default function RoomDashboard() {
                 {isOpen && (
                   <div className="space-y-4 border-t border-slate-200 bg-slate-50/70 p-5 text-xs leading-relaxed text-slate-700">
                     <div className="grid gap-3 sm:grid-cols-3">
+                      <div>
+                        <strong>Gaji Terakhir:</strong> {app.last_salary || '-'}
+                      </div>
+                      <div>
+                        <strong>Ekspektasi Pendapatan:</strong> {app.expected_salary || '-'}
+                      </div>
                       <div>
                         <strong>Pendidikan:</strong> {app.education || '-'}
                       </div>

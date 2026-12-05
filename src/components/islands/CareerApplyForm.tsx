@@ -70,10 +70,11 @@ function formatElapsed(seconds: number): string {
 export default function CareerApplyForm() {
   const [cvFile, setCvFile] = useState<File | null>(null);
   const [cvError, setCvError] = useState('');
+  const [proofFile, setProofFile] = useState<File | null>(null);
+  const [proofError, setProofError] = useState('');
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState('');
   const [result, setResult] = useState<SubmitResult | null>(null);
-  const [copied, setCopied] = useState(false);
 
   // Accordion state: all closed initially
   const [openAccordions, setOpenAccordions] = useState<Record<string, boolean>>({});
@@ -123,9 +124,45 @@ export default function CareerApplyForm() {
     setCvFile(file);
   }
 
+  function handleProofChange(e: ChangeEvent<HTMLInputElement>) {
+    setProofError('');
+    const file = e.target.files?.[0] || null;
+    if (!file) {
+      setProofFile(null);
+      return;
+    }
+    const lower = file.name.toLowerCase();
+    const isAllowedExt =
+      lower.endsWith('.jpg') ||
+      lower.endsWith('.jpeg') ||
+      lower.endsWith('.png') ||
+      lower.endsWith('.webp') ||
+      lower.endsWith('.pdf');
+    if (!isAllowedExt) {
+      setProofFile(null);
+      setProofError('Format bukti gaji harus foto (JPG, PNG, WebP) atau PDF.');
+      e.target.value = '';
+      return;
+    }
+    if (file.size > MAX_CV_BYTES) {
+      setProofFile(null);
+      setProofError(
+        `Ukuran file ${(file.size / (1024 * 1024)).toFixed(2)} MB melebihi batas maksimal 2 MB.`,
+      );
+      e.target.value = '';
+      return;
+    }
+    setProofFile(file);
+  }
+
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setSubmitError('');
+
+    if (!proofFile) {
+      setProofError('Silakan unggah foto/file bukti gaji terakhir (maksimal 2 MB).');
+      return;
+    }
 
     if (!cvFile) {
       setCvError('Silakan unggah CV Anda dalam format PDF (maksimal 2 MB).');
@@ -151,6 +188,7 @@ export default function CareerApplyForm() {
     formData.set('testStartedAt', startedAtIso || new Date().toISOString());
     formData.set('testDurationFormatted', `${mins} menit ${secs} detik (${formatElapsed(durationSec)})`);
     formData.set('cv', cvFile);
+    formData.set('salaryProof', proofFile);
 
     setSubmitting(true);
     try {
@@ -341,6 +379,59 @@ export default function CareerApplyForm() {
               className="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
             />
           </div>
+
+          <div>
+            <label htmlFor="lastSalary" className="block text-xs font-semibold text-slate-800">
+              Gaji Terakhir (Take Home Pay / Bulan) *
+            </label>
+            <input
+              id="lastSalary"
+              name="lastSalary"
+              type="text"
+              required
+              placeholder="Contoh: Rp 5.500.000"
+              className="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
+            />
+          </div>
+
+          <div>
+            <label htmlFor="expectedSalary" className="block text-xs font-semibold text-slate-800">
+              Ekspektasi Pendapatan (Per Bulan) *
+            </label>
+            <input
+              id="expectedSalary"
+              name="expectedSalary"
+              type="text"
+              required
+              placeholder="Contoh: Rp 6.500.000"
+              className="mt-1.5 w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:border-cyan-600 focus:outline-none focus:ring-1 focus:ring-cyan-600"
+            />
+          </div>
+        </div>
+
+        <div className="mt-5">
+          <label htmlFor="salaryProof" className="block text-xs font-semibold text-slate-800">
+            Foto Bukti Gaji Terakhir (Slip Gaji / Mutasi Rekening, JPG/PNG/WebP/PDF, Maks. 2 MB) *
+          </label>
+          <input
+            id="salaryProof"
+            name="salaryProof"
+            type="file"
+            accept="image/jpeg,image/png,image/webp,application/pdf,.jpg,.jpeg,.png,.webp,.pdf"
+            required
+            onChange={handleProofChange}
+            className="mt-1.5 block w-full rounded-lg border border-slate-300 bg-slate-50 px-3 py-2 text-xs text-slate-700 file:mr-3 file:rounded-md file:border-0 file:bg-slate-900 file:px-3 file:py-1.5 file:text-xs file:font-semibold file:text-white hover:file:bg-slate-800"
+          />
+          {proofFile && (
+            <p className="mt-1 font-mono text-[11px] text-emerald-700">
+              Terpilih: {proofFile.name} ({(proofFile.size / 1024).toFixed(0)} KB)
+            </p>
+          )}
+          {proofError && (
+            <p role="alert" className="mt-1 text-xs font-semibold text-red-600">
+              {proofError}
+            </p>
+          )}
         </div>
 
         <div className="mt-5">

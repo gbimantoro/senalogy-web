@@ -54,12 +54,22 @@ const jobPostingSchema = {
       addressCountry: 'ID',
     },
   },
+  baseSalary: {
+    '@type': 'MonetaryAmount',
+    currency: 'IDR',
+    value: {
+      '@type': 'QuantitativeValue',
+      minValue: 5000000,
+      maxValue: 8000000,
+      unitText: 'MONTH',
+    },
+  },
 };
 ---
 
 <BaseLayout
   title="Karir: IT Technical Support Engineer (Hybrid & Visit) — Senalogy"
-  description="Lowongan IT Technical Support Engineer (Integrasi & Troubleshooting Level 2) di Senalogy. Skema kerja Hybrid (Remote & Onsite Visit RS). Isi Form & Tes langsung beserta upload CV PDF."
+  description="Lowongan IT Technical Support Engineer (Integrasi & Troubleshooting Level 2) di Senalogy. Range Pendapatan Rp. 5.000.000 - 8.000.000. Skema kerja Hybrid (Remote & Onsite Visit RS)."
   canonicalPath="/karir/tech-support/"
   extraSchema={jobPostingSchema}
 >
@@ -118,7 +128,11 @@ const jobPostingSchema = {
         </a>
       </div>
 
-      <div class="mt-8 grid gap-3 border-t border-white/10 pt-6 text-xs sm:grid-cols-4">
+      <div class="mt-8 grid gap-3 border-t border-white/10 pt-6 text-xs sm:grid-cols-5">
+        <div class="rounded-lg bg-white/5 p-3">
+          <p class="font-mono text-slate-400">RANGE PENDAPATAN</p>
+          <p class="mt-1 font-semibold text-cyan-300">Rp. 5.000.000 - 8.000.000</p>
+        </div>
         <div class="rounded-lg bg-white/5 p-3">
           <p class="font-mono text-slate-400">SKEMA KERJA</p>
           <p class="mt-1 font-semibold text-white">Hybrid (Remote + Visit RS)</p>
